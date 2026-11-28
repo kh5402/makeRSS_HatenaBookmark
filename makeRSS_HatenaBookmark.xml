@@ -278841,5 +278841,23 @@ June 6, 2026</description>
       <pubDate>2026/11/26 14:17</pubDate>
       <description>開発者のAlexey Fateev氏は11月26日（日本時間）、言語モデル「Qwen3-0.6B」を動かすためだけのOS「asm-llm-os.elf」をXで発表しました。PCや仮想マシンを起動すると、そのままチャット画面が立ち上がります。OS本体のサイズは2万4252バイト（約24KB）です。コードはGitHubで公開しており、ライセンスはMITです。 このOSは、LinuxもWindowsも使いません。Fateev氏はブートからドライバ、推論エンジンまでのすべてをx86-64のアセンブリ言語（NASM）で記述しました。CやRustのコードは含まず、libcなどのランタイムにも依存しません。 サポートするドライバは、シリアルポート（COM1）、80×25文字のVGAテキスト画面、PS/2キーボード、時間計測、ACPIによる電源オフだけです。ディスクのドライバは持たず、OSとモデルをすべて</description>
     </item>
+    <item>
+      <title>「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる</title>
+      <link>https://togetter.com/li/2776191</link>
+      <pubDate>2026/11/29 03:11</pubDate>
+      <description>ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 ウクライナ中部・ポルタヴァに住む高校2年生の少年が、ドローンがGPSや遠隔操縦に頼らずに目的地まで飛行することを可能にするAI支援型自動操縦システムを開発した功績を称えられ、ゼレンスキー大統領から栄養賞となる「ウクライナの未来賞」を授与されました。 ヤロスラフ・シェイコ君は今回の賞において、上記システムとともに、ドローン向けの光電子式スタビライザー技術を開発したことも併せて評価されているとのことです。 このシステムは、ドローンが電波妨害などによってGPSやその他の全地球航法サービスが利用できなくなった場合でも、予定された飛行経路を維持して飛び続けることを可能にします。地上に比較的近い低空の飛行が可能なのも特徴</description>
+    </item>
+    <item>
+      <title>なぜ、Rustは未来永劫普及しないと言えるのか？</title>
+      <link>https://zenn.dev/pdfractal/articles/b554fa07e969cc</link>
+      <pubDate>2026/11/28 20:28</pubDate>
+      <description>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it. 27 November 2026Düzgün19 min read GGUFLL</description>
+    </item>
+    <item>
+      <title>ローカルAIと人間同士のように会話できる「Haru-4B」を試す【使ってわかるAI PC】</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2159732.html</link>
+      <pubDate>2026/11/27 12:19</pubDate>
+      <description>みなさんこんにちは。@ryuzeeです。 2026年11月27日に開催されたアーキテクチャConference 2026で、「コードを書くAI、アーキテクチャーを決める組織」というテーマで登壇したので、資料を公開します（同じテーマでの社内講演依頼もお気軽にどうぞ！）。 AIがコードを書くのがあたりまえになって、コードを書くコストは大きく下がりました。でも、アーキテクチャーは自動では決まりません。どこで分けて誰が責任を持つかという判断は、人間と組織に残ります。 アーキテクチャーを決めているのは、意図していようがいまいが、チームの境界の引き方です。 これはAI以前から変わりません。 AIが変えたのはスピードで、境界の引き方がこれまでより速く、強くアーキテクチャーに表れるようになりました。さらにAIはプロダクトの進化そのものも加速するので、その境界は一度決めたら終わりではなく、繰り返し変更するこ</description>
+    </item>
   </channel>
 </rss>
