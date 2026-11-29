@@ -278859,5 +278859,77 @@ June 6, 2026</description>
       <pubDate>2026/11/27 12:19</pubDate>
       <description>みなさんこんにちは。@ryuzeeです。 2026年11月27日に開催されたアーキテクチャConference 2026で、「コードを書くAI、アーキテクチャーを決める組織」というテーマで登壇したので、資料を公開します（同じテーマでの社内講演依頼もお気軽にどうぞ！）。 AIがコードを書くのがあたりまえになって、コードを書くコストは大きく下がりました。でも、アーキテクチャーは自動では決まりません。どこで分けて誰が責任を持つかという判断は、人間と組織に残ります。 アーキテクチャーを決めているのは、意図していようがいまいが、チームの境界の引き方です。 これはAI以前から変わりません。 AIが変えたのはスピードで、境界の引き方がこれまでより速く、強くアーキテクチャーに表れるようになりました。さらにAIはプロダクトの進化そのものも加速するので、その境界は一度決めたら終わりではなく、繰り返し変更するこ</description>
     </item>
+    <item>
+      <title>「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた</title>
+      <link>https://anond.hatelabo.jp/20261129001818</link>
+      <pubDate>2026/11/29 01:31</pubDate>
+      <description>アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え…</description>
+    </item>
+    <item>
+      <title>ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁</title>
+      <link>https://www.itmedia.co.jp/business/articles/2611/27/news018.html</link>
+      <pubDate>2026/11/27 11:33</pubDate>
+      <description>価格.comのAI駆動による全面刷新の現在地と振り返り by tkyowa - Speaker Deck アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めて… 64 users Speaker Deck kana🤓okamura @UIasOntology 話題の価格.comの発表ザッと読んだけど、ここのスケジュール感が身に覚えのあるやつ過ぎて胃がキリキリなった… (どこかで辻褄合わせにないと間に合わないやつ) pic.x.com/wxJaUS7eaO x.com/terurou/status… 2026-11-28 17:36:02</description>
+    </item>
+    <item>
+      <title>ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/11/28/5843.html</link>
+      <pubDate>2026/11/28 23:00</pubDate>
+      <description>ChatGPTが一般公開された2022年を境として比較すると、2019年から2022年までのRustの利用率の上昇幅は年平均約2.03ポイントであるのに対し、2022年から2026年までの上昇幅は年平均約2.18ポイントです。Rustの利用率は着実に伸びており、C言語との差も縮まっていますが、生成AIという従来には存在しなかった強力な追い風が加わったにもかかわらず、利用率の上昇速度は、それ以前の水準と比較して劇的には加速していません。 また、2026年11月のTIOBE Indexでは、C言語が11.48%で2位であるのに対し、Rustは1.63%で11位です。前年同月からの上昇幅はC言語が1.80ポイント、Rustが0.25ポイントであり、伸び率に換算するとそれぞれ約18.6%、約18.1%です。こちらの指標においても、RustがC言語を急速に追い上げている状況にはありません。 TIOB</description>
+    </item>
+    <item>
+      <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark</title>
+      <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
+      <pubDate>2026/11/28 21:44</pubDate>
+      <description>先日のことですが、以下のNature Human Behavior掲載論文がSNSで話題になっているのを見かけました。 最初に見た時はそれほど反応が伸びていなかったんですが、後日メディアで取り上げられたことで再度バズっていたのでした。 既に様々な媒体で解説記事が出ているので何番煎じになるかもはや分からない有様ですが、自分向けの備忘録も兼ねてこのブログでも論文レビュー記事としてまとめておこうと思います。 課題意識：生成AIは真に知的労働能力を引き上げることができるのか？ 検証手法：きちんと条件統制のなされたRCTを、BCGのコンサルタントたちを被験者として行った 実験結果：確かに生成AIは知的労働能力を向上させたが、それは一時的な「ドーピング」であって「定着」したとは言えなかった 余波：生成AIで成功体験を得てしまうと、実際に可能な範囲を超えて「生成AIがあれば何でもできる」と過信する傾向が</description>
+    </item>
+    <item>
+      <title>リファクタリング再入門 - AI時代の価値考察</title>
+      <link>https://speakerdeck.com/nagise/2026-jjug-ccc-fall</link>
+      <pubDate>2026/11/28 14:40</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/4a6b87d323e3c52b9da5fd92dba36ff995d9e4cd/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2160%2F061%2F01.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>SAPが1万人削減検討、技術者や営業など全従業員の9%　AI浸透が背景 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGR277FQ0X21C26A1000000/</link>
+      <pubDate>2026/11/27 20:21</pubDate>
+      <description>Meguro River, in the uppermost reaches of the Shimanto River, Shikoku, Japan. Leica M10-P, Summilux-M 50mm f/1.4 ASPH., RAW. AIはすごい、これを感じていない人は僕の周りではもう殆どいない。 ちょっと指示を出せばメールの返信を書いてくれる。かなり面倒な分析も、こういうことをやりたいと伝えれば、それなりのものが出てくる。人間が短時間ではとても読み切れない量の資料も、一瞬で要約してくれる。 かつては知的生産の基礎技能の一つだった会議のメモ取りすら、若い人たちの間ではAIに任せるのが普通になりつつある。多くの人にとって知的負荷の高かったチャートづくりも、長年これをやってきた僕のような人間から見ればまだ物足りないところは多々あるが、ずいぶんいいところまで来ている。 僕自身、日</description>
+    </item>
+    <item>
+      <title>通勤流出入マップ</title>
+      <link>https://commuter-inflow-map.idoajob.chatgpt.site/</link>
+      <pubDate>2026/11/28 00:02</pubDate>
+      <description>人工知能（AI）が経験の少ない若者の職を奪うと言われてきた。実際には若者だけでなく、経営陣と現場をつなぐ管理職の役割もAIが担おうとしている。米テック企業トップからは「管理職はいらない」との発言が飛び出す。シリコンバレー発の激震は日本企業にも訪れる変化を先取りしている可能性がある。COOから「技術職メンバー」へ「すぐに慣れた。独自AIの開発に携わる面白い仕事ができている」。米マイクロソフトの</description>
+    </item>
+    <item>
+      <title>通勤流出入マップ</title>
+      <link>https://commuter-inflow-map.idoajob.chatgpt.site/?city=none</link>
+      <pubDate>2026/11/28 02:41</pubDate>
+      <description>アーキテクチャConference 2026の登壇資料はこちらです。</description>
+    </item>
+    <item>
+      <title>Claudeによるリーマン予想の形式証明、コード約7万6000行に短縮。独立検証も通過</title>
+      <link>https://joho-todai.com/claude-riemann-hypothesis-formal-proof-76000-lines/</link>
+      <pubDate>2026/11/26 23:07</pubDate>
+      <description>ソーシャルVRプラットフォーム「VRChat」で開催された音楽フェス「ESPERA -AdHoc Live Festival 2026-」のオフィシャルレポートが公開された。 「ESPERA」は、RIOT MUSICとカルチュア・エンタテインメントが共同企画したバーチャル音楽フェス。11月20日から22日までの3日間、VRChatを舞台に開催された。 最終日となる11月22日には、Kizuna AI（キズナアイ）さん、春猿火さん、VESPERBELLのヨミさんら9組のバーチャルアーティストが出演。有料の昼・夜公演を通じて、それぞれのパフォーマンスを披露した。 今回到着したオフィシャルレポートでは、各アーティストのステージに加え、観客と出演者がアバターを介して交流する様子や、複数のVRChat会場にアーティストの姿を立体的に同時中継する仕組みも紹介されている。 文：浅田カズラ　写真：Yuta</description>
+    </item>
+    <item>
+      <title>アメリカの規制当局がSpaceXの宇宙AIデータセンター設置計画を承認</title>
+      <link>https://gigazine.net/news/20261126-fcc-approves-spacex-plan-ai-data-centers-space/</link>
+      <pubDate>2026/11/26 11:34</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/ad3dc3bc82c3b41d823a8c44f32efe699e367bca/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2159%2F782%2Fcopilot.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>NVIDIAのスキャンダルを巡るトランプ大統領の言動にスティーブン・キングが「国家安全保障を犠牲に株式市場を守っている」と非難</title>
+      <link>https://gigazine.net/news/20261126-stephen-king-trump/</link>
+      <pubDate>2026/11/26 13:22</pubDate>
+      <description>ごーとんカップとは なぜ今年は AI 禁止にしたのか 出した問題の紹介 GitHub Actions のシークレット問題 WAF ログ × プロンプトインジェクション問題 その他 当日の様子 結果 参加者の声 終わったあとに起きたこと 最後に カミナシでセキュリティエンジニアをしているいちび (@itiB_S144) です。 みなさん、最後に AI なしでコードやコマンドを書いたのはいつでしょうか。ここ数年の AI ツールの成長は凄まじく、もうなくてはならないものとなりました。 そんな AI に浸かりきった社内メンバーに活を入れるべく、AI デトックスをする 3 時間半を企画しました。カミナシのエンジニア向けセキュリティ競技会「ごーとんカップ 2026」です。毎年開催しており、今年で 4 回目の開催になります。 過去の開催の様子はこちらの記事で紹介しています。 2023: カミナシのセキュ</description>
+    </item>
   </channel>
 </rss>
