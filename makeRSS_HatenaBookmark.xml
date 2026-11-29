@@ -279000,5 +279000,35 @@ June 6, 2026</description>
       <pubDate>2026/11/27 11:33</pubDate>
       <description>南太平洋に浮かぶオーストラリア領のノーフォーク島で携帯電話網を運営する通信技術者のニック氏らが、中古の公衆電話機をアメリカから調達し、島に設置しました。公衆電話の設置から既存の通信網への接続、AIを活用した独自のサービスの実装までの一連の経緯を、ニック氏が自身のブログで公開しています。 Deploying a payphone on a tiny Pacific Island for fun and zero profit | Nick vs Networking https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/ オーストラリアの大手通信事業者であるTelstraは、国内の公衆電話からサンタクロースに無料で電話をかけられるクリスマスキャンペー</description>
     </item>
+    <item>
+      <title>Cryptography Incident Review Group</title>
+      <link>https://cirg.org/</link>
+      <pubDate>2026/11/29 22:35</pubDate>
+      <description>はじめに 僕は普段、ちょっとした調べ物やタスク管理、開発作業であれば要件定義から開発までパーソナルエージェントに任せていて、現在は Muse をメインで使っています。パーソナルエージェントを使う中で、活用のコツや事例がいろいろと溜まってきたので、まとめてみました。 タイトルには Muse を入れていますが、この記事では パーソナルエージェントに全ての生活を任せるとどうなるのか、どういったタスクを任せられるのか をお伝えしたいと思っています。 通常のチャット AI とパーソナルエージェントの違いを知りたい方や、主要ツールを比べたい方、Muse の活用事例や注意点を押さえておきたい方は、ぜひご覧ください。 パーソナルエージェントとは？ パーソナルエージェントは、一言でいうと 自分専用の AI 秘書 です。文脈や記憶を持ち続け、先回りして動いてくれます。メール・カレンダー・Notion などのツ</description>
+    </item>
+    <item>
+      <title>ジャイアンツの納会の写真が生成AIすぎた「逆にAIじゃないのか…」「こんな光景令和で見れるんや」</title>
+      <link>https://togetter.com/li/2776318</link>
+      <pubDate>2026/11/29 10:29</pubDate>
+      <description>Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.</description>
+    </item>
+    <item>
+      <title>日本人女性のファッションで『北欧・丁寧な暮らし系』ってあるけど、北欧在住の日本人でそういう服の人を見たことがない…どこから作り出されたテイストなんだろう？</title>
+      <link>https://togetter.com/li/2776312</link>
+      <pubDate>2026/11/29 11:15</pubDate>
+      <description>CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを淹れに席を立ち、数分後に戻ると、画面には 「0001.sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示されていました。 それを見た瞬間カッとなりましたが、握ったこぶしの行き先がわからず、とりあえず深呼吸 スーハー、すぅーはぁ〜 あんなにハッキリ「触るな」と書いたのにどうして無視するのかと頭を抱え、悔しくて設定を見直すと、CLAUDE.mdが参照していた@docs/conventions.mdはとっくにリンク切れになっていたのです。 AIがミスをするたびに、私たちはついCLAUDE.mdやAGENTS.mdを開いて「〇〇するな」と1行書き足してしまいます。しかし、Markdownに書いた禁止事項はあ</description>
+    </item>
+    <item>
+      <title>125万円のAIミニPCが登場！　同価格帯のRTX 5090カードには約5万円の1300W電源がオマケで付属</title>
+      <link>https://www.itmedia.co.jp/pcuser/articles/2611/28/news012.html</link>
+      <pubDate>2026/11/28 06:15</pubDate>
+      <description>先日のことですが、以下のNature Human Behavior掲載論文がSNSで話題になっているのを見かけました。 最初に見た時はそれほど反応が伸びていなかったんですが、後日メディアで取り上げられたことで再度バズっていたのでした。 既に様々な媒体で解説記事が出ているので何番煎じになるかもはや分からない有様ですが、自分向けの備忘録も兼ねてこのブログでも論文レビュー記事としてまとめておこうと思います。 課題意識：生成AIは真に知的労働能力を引き上げることができるのか？ 検証手法：きちんと条件統制のなされたRCTを、BCGのコンサルタントたちを被験者として行った 実験結果：確かに生成AIは知的労働能力を向上させたが、それは一時的な「ドーピング」であって「定着」したとは言えなかった 余波：生成AIで成功体験を得てしまうと、実際に可能な範囲を超えて「生成AIがあれば何でもできる」と過信する傾向が</description>
+    </item>
+    <item>
+      <title>ブラックフライデーとAI：Adobeを解約しようとしたら、年額8万円が3万5000円になった話 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/11/27/5834.html</link>
+      <pubDate>2026/11/27 12:47</pubDate>
+      <description>人間の声色と変わらないAI音声が登場したことで、警察への虚偽通報が相次いでいることがアメリカで問題視されていると、海外メディアのNPRが報じています。 Swatting calls using AI means fake 911 calls are harder to detect : NPR https://www.npr.org/2026/11/11/nx-s1-6034449/ai-911-calls-swatting アメリカでは虚偽通報が深刻化しています。2026年8月にはカリフォルニア州ユバ郡のウィートランド・ユニオン高校に爆弾を仕掛けたという通報があり、学校は安全のため授業を中止しました。後の捜査でこの通報にはAI音声が使われたことが分かり、爆弾も見つかりませんでした。 ユパ郡の警察当局は「以前は虚偽通報の声は比較的簡単に識別できました。しかし、今では自然な音声になっています</description>
+    </item>
   </channel>
 </rss>
