@@ -278931,5 +278931,74 @@ June 6, 2026</description>
       <pubDate>2026/11/26 13:22</pubDate>
       <description>ごーとんカップとは なぜ今年は AI 禁止にしたのか 出した問題の紹介 GitHub Actions のシークレット問題 WAF ログ × プロンプトインジェクション問題 その他 当日の様子 結果 参加者の声 終わったあとに起きたこと 最後に カミナシでセキュリティエンジニアをしているいちび (@itiB_S144) です。 みなさん、最後に AI なしでコードやコマンドを書いたのはいつでしょうか。ここ数年の AI ツールの成長は凄まじく、もうなくてはならないものとなりました。 そんな AI に浸かりきった社内メンバーに活を入れるべく、AI デトックスをする 3 時間半を企画しました。カミナシのエンジニア向けセキュリティ競技会「ごーとんカップ 2026」です。毎年開催しており、今年で 4 回目の開催になります。 過去の開催の様子はこちらの記事で紹介しています。 2023: カミナシのセキュ</description>
     </item>
+    <item>
+      <title>ソフトウェアファクトリーを構築する Mastra Factory を試してみた</title>
+      <link>https://azukiazusa.dev/blog/mastra-factory-software-factory/</link>
+      <pubDate>2026/11/29 19:58</pubDate>
+      <description>Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.</description>
+    </item>
+    <item>
+      <title>米国で広がる「バックドアエコノミー」　AI時代、生身の人間に価値再び - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/</link>
+      <pubDate>2026/11/29 14:43</pubDate>
+      <description>Ai🇸🇪 @_aipe_ リアル北欧に住んでいるが、北欧在住日本人でこの「北欧・丁寧な暮らし系」のファッションの人見たことないし、こちらの現地人40代でこの格好してる人も見たことない。でも日本にいるのは知ってる🤔どこから作り出されたテイストのファッションなんだろう？誰がファッションリーダー？ x.com/kaijun99/statu… 2026-11-28 11:35:32</description>
+    </item>
+    <item>
+      <title>価格.comのAI駆動による全面刷新の現在地と振り返り</title>
+      <link>https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41</link>
+      <pubDate>2026/11/28 13:48</pubDate>
+      <description>ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁（1/3 ページ） ボタンを押せば、融資稟議に使用する書面の下書きが出てくる――広島銀行を中核とする金融グループ、ひろぎんホールディングス（HD）は生成AIを使ったこの仕組みを内製し、2025年9月から全営業店で使えるようにした。 ところが、これを「みんな使わない」とDX統括部長の石原和幸氏は明かす。汎用（はんよう）的な対話型AIは社員の5～6割が使用しているのに、だ。融資業務のAI活用において、何がハードルとなっているのか。 ボタン1つで「副申書」作成　AIの業務への「組み込み」 ――生成AIの活用はどこまで進んでいますか。 石原氏　当社では、3つの軸で生成AI活用を進めています。1つ目は社員一人一人が対話型AIを使う「AIの民主化」、2つ目は業務の中に生成AIを組み込むこと、3つ目は</description>
+    </item>
+    <item>
+      <title>GitHub - google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos</title>
+      <link>https://github.com/google-gemini/demolab</link>
+      <pubDate>2026/11/28 09:12</pubDate>
+      <description>GGUF Radar checks LLM model files for hidden malware and poisoned chat templates. It never runs the model or its template. If it finds something in a GGUF file, it can also build a clean copy of that file with the same model weights. It works on GGUF files on your disk and on models hosted on Hugging Face. For Hugging Face models it downloads only the small parts it needs, so a scan takes seconds</description>
+    </item>
+    <item>
+      <title>Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで | Google Cloud 公式ブログ</title>
+      <link>https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops</link>
+      <pubDate>2026/11/28 09:22</pubDate>
+      <description>ChatGPTが一般公開された2022年を境として比較すると、2019年から2022年までのRustの利用率の上昇幅は年平均約2.03ポイントであるのに対し、2022年から2026年までの上昇幅は年平均約2.18ポイントです。Rustの利用率は着実に伸びており、C言語との差も縮まっていますが、生成AIという従来には存在しなかった強力な追い風が加わったにもかかわらず、利用率の上昇速度は、それ以前の水準と比較して劇的には加速していません。 また、2026年11月のTIOBE Indexでは、C言語が11.48%で2位であるのに対し、Rustは1.63%で11位です。前年同月からの上昇幅はC言語が1.80ポイント、Rustが0.25ポイントであり、伸び率に換算するとそれぞれ約18.6%、約18.1%です。こちらの指標においても、RustがC言語を急速に追い上げている状況にはありません。 TIOB</description>
+    </item>
+    <item>
+      <title>「Gemini」のスキル機能が拡張、共有や「Google ドライブ」等からのファイル追加が可能に／</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2160061.html</link>
+      <pubDate>2026/11/27 18:04</pubDate>
+      <description>テクノエッジの編集長と運営元のテクノコアの代表取締役。インプレス、アイティメディアといったテック系メディアを渡り歩き、2013年にEngadget日本版の編集長に。その後、SmartNewsにてメディア事業開発に従事し、独立。2022年にテクノエッジ創刊時の発起人の一人。著書に『オウンドメディアの作り方』など。2024年からPRTIMES公認のプレスリリースエバンジェリスト。 編集者になって30年近く、Adobeの各製品にはお世話になりっぱなしでした。IllustratorやPhotoshopなどです。 ところが生成AIの発展によってこうしたソフトの利用頻度が減ってきたのです。Illustratorでやっていたチラシや名刺のデザインは、今ではほとんどAIにやってもらっています。Photoshopでやっていたフォトレタッチも、ほぼAIに頼んでいます。こちらは仕上がりが甘いときがあるので、最終</description>
+    </item>
+    <item>
+      <title>データサイエンティストの Claude Code 活用術-Claude Code にデータ分析をさせる方法論</title>
+      <link>https://speakerdeck.com/yossyds/deta-saientisuto-no-claude-code-katsuyoujutsu</link>
+      <pubDate>2026/11/28 12:03</pubDate>
+      <description>「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から手を付ければいいかを、順に書きます。 今どこまでサポートされているか 2026 年 11 月 28 日時点の公式の情報です。 PHP セキュリティ修正の期限</description>
+    </item>
+    <item>
+      <title>作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け</title>
+      <link>https://zenn.dev/nextbeat/articles/b0ccca979da06b</link>
+      <pubDate>2026/11/27 17:17</pubDate>
+      <description>【ブリュッセル=杜師康佑】ソフトウエア大手の独SAPが世界で1万人規模の人員削減を検討していることが27日までにわかった。全従業員の9%に相当する。人工知能（AI）の活用を組織に浸透させており、エンジニアや営業部門などが影響を受ける。米ブルームバーグ通信や複数のドイツメディアが伝えた。報道によると、人員削減はソフトウエアの開発やテストを担うエンジニアのほか、営業や管理部門などが対象になる。削減</description>
+    </item>
+    <item>
+      <title>業務向け「Copilot」アプリに「Office」を統合、人とエージェントが協働する「Workspaces」も【Ignite 2026】／「Home」は一般提供、自律型の「Autopilot」はFrontier向けに展開開始</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2159782.html</link>
+      <pubDate>2026/11/27 16:28</pubDate>
+      <description>アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え…</description>
+    </item>
+    <item>
+      <title>理解と集中を手放さないため、紙とペンを使ってAIと対話する - 詩と創作・思索のひろば</title>
+      <link>https://motemen.hatenablog.com/entry/2026/11/scribe-loop</link>
+      <pubDate>2026/11/27 13:54</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/a2cc8c9f316aa9f313374d108d6d36b136b407b9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2159%2F894%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>NumPyroで混合正規分布モデリング - ドワンゴ教育サービス開発者ブログ</title>
+      <link>https://blog.nnn.dev/entry/2026/11/27/110000</link>
+      <pubDate>2026/11/27 11:33</pubDate>
+      <description>南太平洋に浮かぶオーストラリア領のノーフォーク島で携帯電話網を運営する通信技術者のニック氏らが、中古の公衆電話機をアメリカから調達し、島に設置しました。公衆電話の設置から既存の通信網への接続、AIを活用した独自のサービスの実装までの一連の経緯を、ニック氏が自身のブログで公開しています。 Deploying a payphone on a tiny Pacific Island for fun and zero profit | Nick vs Networking https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/ オーストラリアの大手通信事業者であるTelstraは、国内の公衆電話からサンタクロースに無料で電話をかけられるクリスマスキャンペー</description>
+    </item>
   </channel>
 </rss>
