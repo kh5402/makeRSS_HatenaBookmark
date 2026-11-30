@@ -279030,5 +279030,53 @@ June 6, 2026</description>
       <pubDate>2026/11/27 12:47</pubDate>
       <description>人間の声色と変わらないAI音声が登場したことで、警察への虚偽通報が相次いでいることがアメリカで問題視されていると、海外メディアのNPRが報じています。 Swatting calls using AI means fake 911 calls are harder to detect : NPR https://www.npr.org/2026/11/11/nx-s1-6034449/ai-911-calls-swatting アメリカでは虚偽通報が深刻化しています。2026年8月にはカリフォルニア州ユバ郡のウィートランド・ユニオン高校に爆弾を仕掛けたという通報があり、学校は安全のため授業を中止しました。後の捜査でこの通報にはAI音声が使われたことが分かり、爆弾も見つかりませんでした。 ユパ郡の警察当局は「以前は虚偽通報の声は比較的簡単に識別できました。しかし、今では自然な音声になっています</description>
     </item>
+    <item>
+      <title>店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった</title>
+      <link>https://togetter.com/li/2776710</link>
+      <pubDate>2026/11/30 10:36</pubDate>
+      <description>OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されています。 OpenAI may be in cost control mode | micjm https://micjm.com/blog/openai-is-in-cost-control-mode/ 以下はGPT-6からGPT-6.2へのコスト変動の概要を示すグラフです。グラフのX軸はBottomlessの開発した対戦型コーディングエージェントバトルAgent DuelでのGPTモデルの支出額と対戦相手の支出額の比率を示しています。Y軸は Agent Duel</description>
+    </item>
+    <item>
+      <title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ - Qiita</title>
+      <link>https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090</link>
+      <pubDate>2026/11/30 07:16</pubDate>
+      <description>米スペースXが宇宙から人工知能（AI）の会社に変貌している。実態はAI計算設備を貸し出す「ネオクラウド」だ。データセンターへの重い先行投資を通信部門の稼ぎと社債による借金で支える。高成長の道筋を示せなければ、株価は米テスラ統合の「秘策」頼みとなる。AI半導体を載せた人工衛星100万基の配備を認める――。スペースXは25日、米連邦通信委員会（FCC）から「宇宙データセンター」の構築に向けたゴーサ</description>
+    </item>
+    <item>
+      <title>ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita</title>
+      <link>https://qiita.com/k2_naka/items/7ae283ff0157c35aee60</link>
+      <pubDate>2026/11/29 22:23</pubDate>
+      <description>Lean による数学の形式化の研究の流れを，小さな研究室の新しいメンバーとして疑似体験するブラウザゲーム．AI の「Lean で証明しました」という報告を，信じてよいか確かめる．日本語と英語．</description>
+    </item>
+    <item>
+      <title>1枚も自分で書かずAIで提案書を作る方法｜田中 亨</title>
+      <link>https://note.com/leal_impala1812/n/nacc7c05362a2</link>
+      <pubDate>2026/11/29 18:13</pubDate>
+      <description>2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」と確信して解決のためのリソースを減らしてしまうことが判明しています。 Fable 5.2 Tries Less on Some Hard Tasks When a Shortcut is Available — Goodhart Labs https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available G</description>
+    </item>
+    <item>
+      <title>GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.</title>
+      <link>https://github.com/Root0ne/gguf-radar</link>
+      <pubDate>2026/11/28 16:31</pubDate>
+      <description>価格.comのAI駆動による全面刷新の現在地と振り返り by tkyowa - Speaker Deck アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めて… 64 users Speaker Deck kana🤓okamura @UIasOntology 話題の価格.comの発表ザッと読んだけど、ここのスケジュール感が身に覚えのあるやつ過ぎて胃がキリキリなった… (どこかで辻褄合わせにないと間に合わないやつ) pic.x.com/wxJaUS7eaO x.com/terurou/status… 2026-11-28 17:36:02</description>
+    </item>
+    <item>
+      <title>「屋根から飛び降りろ」と助言するロボットも　子供と会話するAI玩具を米NY州が禁止</title>
+      <link>https://japan.cnet.com/article/35255505/</link>
+      <pubDate>2026/11/27 15:43</pubDate>
+      <description>「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から手を付ければいいかを、順に書きます。 今どこまでサポートされているか 2026 年 11 月 28 日時点の公式の情報です。 PHP セキュリティ修正の期限</description>
+    </item>
+    <item>
+      <title>AIが暗号技術を揺るがす発見？　著名コンピューター科学者が「ほぼ確信」</title>
+      <link>https://ascii.jp/elem/000/004/453/4453592/</link>
+      <pubDate>2026/11/27 01:07</pubDate>
+      <description>2020年の国勢調査に基づき、市区町村間の通勤者（15歳以上、男女計）を表示します。「同じ市区町村内で通勤」は、住んでいる市区町村内の自宅以外の職場で働く人の数です。 ランキングと矢印 流入は他の市区町村から選んだ市区町村に通勤する人数、流出は選んだ市区町村から他の市区町村に通勤する人数です。差分は流入から流出を引いた値です。収録済みの1人以上の市区町村間データを集計し、収録のない組み合わせは計算上0人とします。政令指定都市は市単位、東京都の特別区は区単位です。 矢印の太さ 人数設定は地図の矢印にだけ適用され、設定した人数以上を表示します。差分ランキングは、流入が多い市区町村と流出が多い市区町村に分け、それぞれ人数差が大きい順に表示します。地図の人数条件は差の大きさに適用し、差分0人の矢印は表示しません。矢印の太さは表示対象の合計に占める各矢印の割合で決まります。線の太さは「1＋12×√割</description>
+    </item>
+    <item>
+      <title>はじめての Lean</title>
+      <link>https://unaoya.github.io/lean-intro/</link>
+      <pubDate>2026/11/27 20:19</pubDate>
+      <description>公開者によればLeanのコードと付属文書を書いたのはClaude。旧版の証明方法を踏襲しながら多くの中間段階で異なる証明を採用している。コードの整理に加えて数学的な論証そのものにも手が入った。 両版が証明するのは従来版と一致する5つの数学的命題。リーマンゼータ関数の自明でない零点（関数の値が0になる点）の実部が1/2に等しいというリーマン予想に加え、ディリクレL関数に関する一般化リーマン予想も含まれる。 証明の正しさをどう確かめたか旧版は既に複数の独立した検証を通過している。今回は書き直された証明について改めて数学的命題の一致と論理的な正しさが検査された。 米マサチューセッツ工科大学（MIT）の数学者アンドリュー・サザーランド（Andrew Sutherland）氏は両版の独立検証結果を公開した。Lean 4.35.0と数学ライブラリーのMathlibを使い、可読性重視版の803モジュール</description>
+    </item>
   </channel>
 </rss>
