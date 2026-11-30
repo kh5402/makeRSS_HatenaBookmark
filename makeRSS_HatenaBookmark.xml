@@ -279078,5 +279078,152 @@ June 6, 2026</description>
       <pubDate>2026/11/27 20:19</pubDate>
       <description>公開者によればLeanのコードと付属文書を書いたのはClaude。旧版の証明方法を踏襲しながら多くの中間段階で異なる証明を採用している。コードの整理に加えて数学的な論証そのものにも手が入った。 両版が証明するのは従来版と一致する5つの数学的命題。リーマンゼータ関数の自明でない零点（関数の値が0になる点）の実部が1/2に等しいというリーマン予想に加え、ディリクレL関数に関する一般化リーマン予想も含まれる。 証明の正しさをどう確かめたか旧版は既に複数の独立した検証を通過している。今回は書き直された証明について改めて数学的命題の一致と論理的な正しさが検査された。 米マサチューセッツ工科大学（MIT）の数学者アンドリュー・サザーランド（Andrew Sutherland）氏は両版の独立検証結果を公開した。Lean 4.35.0と数学ライブラリーのMathlibを使い、可読性重視版の803モジュール</description>
     </item>
+    <item>
+      <title>第14回 日経「星新一賞」公式ウェブサイト</title>
+      <link>https://hoshiaward.nikkei.co.jp/topic.html?id=post_261130</link>
+      <pubDate>2026/11/30 19:32</pubDate>
+      <description>はじめに こんにちは！いかがお過ごしでしょうか？ GMOコネクト 執行役員CTO 菅野 哲（かんの さとる）でございます。 さて、「AIが暗号を破った」と聞くと、暗号好きとしては「どの暗号が、どんな条件で破られたんじゃろ？」と気になります。見出しだけだとそこが分からないので、元の発表をたどってみました。 2026年11月末、「AIを開発する企業や研究機関が暗号を破る成果を抱えているらしい」という噂が広がり、同じ時期に CIRG（Cryptography Incident Review Group）という暗号研究者のグループが立ち上がりました。 CIRG のサイト（2026年11月30日に筆者が取得）1 この記事を書いたのは、議論が熱くなりすぎていると感じたからです。 暗号の安全性は、ある計算問題が難しいという仮定のもとで示されます。たとえば NIST は、ML-KEM の安全性を Modu</description>
+    </item>
+    <item>
+      <title>ネット支える「RSA暗号」、AIが解読の可能性浮上　英ネイチャー指摘 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC282FC0Y6A121C2000000/</link>
+      <pubDate>2026/11/30 18:37</pubDate>
+      <description>「メモリ不足」が顕在化した理由 AIシステムは、複数の「データの保管場所」を備えている。GPUがAI処理を実行する際に「AIモデルの情報」「計算に使うデータ」などを一時的に保管する「メインメモリ」、各種データを中長期に保管する「ストレージ」、処理結果を再利用するために保持する「KVキャッシュ」、AIが参照するデータを格納する「RAGサーバ」などだ。 データの読み取り速度がAI処理の性能を左右するため、メインメモリの性能が特に重要とされる。現在は、GPUと直結する「DRAM」（Dynamic Random Access Memory）や、DRAMを積み重ねて大容量かつ超高速なデータ伝送を可能にした「HBM」（High Bandwidth Memory）を採用するのが一般的だ。 しかし、DRAMは容量を増やしにくいため「メモリ不足」という課題に直面している。福田氏は「HBMは容量に限りがあり、</description>
+    </item>
+    <item>
+      <title>バーチャルペットはなぜ死ぬのか？　不在のメカニクスと死の商人たち｜遊星歯車機関</title>
+      <link>https://note.com/planetary_gear/n/nb12974c141b8</link>
+      <pubDate>2026/11/30 18:11</pubDate>
+      <description>ソフトウェアエンジニアの北原です。 今回は、AIエージェントの登場によるPR数の増加、テストの肥大化によるCI上のテスト速度の低下という問題にAIエージェントと一緒に取り組んだ事例について共有します。 直近でも 「純粋リファクタリング」をAIに証明させて自動マージする のような取り組みや Stacked pull requests(前段がmergeされた場合後段はrebaseされCIが再度走るため、回数が増える傾向になるはずです。)の影響もあり、PR数が増えテストが完了するまでの時間が気になるシーンが増えてきました。 PR数は9月は前月の40%, 10月はさらに前月の15%ほど増えています。 ある程度整備されているCIがあればAIエージェントにとってはテストの高速化はテストが通る範囲で色々と試行錯誤がしやすい題材でしょう。 もちろん「CIを速くして」と依頼をしても色々試行錯誤をしてくれます</description>
+    </item>
+    <item>
+      <title>AIに実装を任せるなら、人間は何を書くのか？ ― SoutherによるExample駆動開発</title>
+      <link>https://speakerdeck.com/gishi_yama/jjugccc26f</link>
+      <pubDate>2026/11/30 12:57</pubDate>
+      <description>AIモデルの検閲解除ツール「Heretic」の開発停止が日本時間の2026年11月28日に発表されました。同日にGitHubリポジトリがアーカイブ状態に移行しています。 GitHub - p-e-w/heretic: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more · GitHub https://github.com/p-e-w/heretic GoogleのGemmaシリーズやAlibabaのQwenシリーズなど数多くのAIモデルがオープンウェイトモデルとして無償公開されていますが、これらのモデルは「生物兵器の開発に関する質問」「犯罪の実行計画に関する相談」「性的・暴力的な応答を求める入力」などへの返答が抑制されています。こう</description>
+    </item>
+    <item>
+      <title>SQiP 2026で論文の賞を2つ受賞：QAの判断を、どうAIに教えるか - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/sqip-2026-tabelog-qa</link>
+      <pubDate>2026/11/30 16:00</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/553b019b5b92e336e79b2186b6495bdd0cd61ba8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2160%2F294%2Fimage1.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>グーグルの逆襲が始まった　「Gemini 4 Neon」に動画、ゲーム、3D制作をまかせてわかった実力 (1/5)</title>
+      <link>https://ascii.jp/elem/000/004/455/4455991/</link>
+      <pubDate>2026/11/30 08:19</pubDate>
+      <description>RSAは公開鍵暗号で最も一般的な手法の一つで、銀行アプリやWebブラウザのセキュリティなどを支えている。2つの大きな素数を掛け合わせるのは簡単だが、掛け合わせた数から元の2つの素数を割り出すには非常に時間がかかるという性質を利用し、安全を保っている。 Natureの11月26日の記事によると、「OpenAIやAnthropicといったAI研究所が、RSA暗号をはじめとした公開鍵暗号を効率的に破ることができるアルゴリズムを発見した」との話を複数のコンピュータ科学者が聞いているという。 この記事で紹介された科学者の一人・テキサス大学オースティン校のスコット・アーロンソン氏は、翌日付のブログ記事で、「AI研究所が、理論的な暗号解読における大きなブレークスルーを発表するという具体的な情報があるが、現在使われている暗号システムに差し迫った危険をもたらすものではない」と述べた。 また、米スタンフォード</description>
+    </item>
+    <item>
+      <title>AIエージェントの横暴が原因？ レストラン予約がオンラインから電話へと回帰する兆候【やじうまWatch】 - INTERNET Watch</title>
+      <link>https://internet.watch.impress.co.jp/docs/yajiuma/2160355.html</link>
+      <pubDate>2026/11/30 12:30</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/56d8df06249ec778cfc1f22382462a7cff907b7f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2160%2F456%2Fg01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AIエージェントのためのオントロジーとFDEの現在地</title>
+      <link>https://speakerdeck.com/kazuhitogo/hitachi-it-yuzakai-to-fde-no-genzaichi-upcjpaa00050899</link>
+      <pubDate>2026/11/30 12:59</pubDate>
+      <description>Hugging Faceで配布されているAIモデルの中には「無検閲」をアピールするものも多く含まれています。セキュリティ研究者のDüzgün氏が300万件以上のリポジトリをスキャンした結果、5種類の無検閲モデルにマルウェアが仕込まれていることが判明しました。 GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark https://malspark.com/blog/malicious-gguf-models-hugging-face/ Hugging FaceはAIモデルやデータセットなどを公開できるサービスで、GoogleやAlibabaなどのAI研究組織による公式モデルだけでなく、有志が追加学習や調整を施したモデルが多数公開されています。ほとんどの公式モデルは「化学兵器の開</description>
+    </item>
+    <item>
+      <title>日本ファクトチェックセンターの党首討論検証記事の誤りについてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/11/30/113306</link>
+      <pubDate>2026/11/30 11:43</pubDate>
+      <description>こんにちは、前田です。 先日、副社長の誕生日会が開催されました。 お祝いの動画を撮影し、副社長に喜んでもらえたので、準備した甲斐がありました。 詳しくは、こちらのブログで紹介しているため、気になる方は見てみてください。 さて今回は、Amazon Bedrock AgentCore Harness（以下、AgentCore Harness と示します）を利用して、ノーコードで作ったAIエージェントを、さらにエクスポートして改修する、ということをやってみました。 実務だと、作ってすぐ動かすだけではなく、要件に応じて拡張などをしていく必要があり、上記のような流れが必要になったりしますよね。 1. AgentCore Harness とは 2. 今回実施すること 3. AgentCore Harness を作成する 4. 改修前の挙動を確認する 5. コードをエクスポートする 6. コードを改修す</description>
+    </item>
+    <item>
+      <title>AIがコードを書く時代のPRレビュー再設計</title>
+      <link>https://speakerdeck.com/zozotech/ai-era-pr-review-redesign</link>
+      <pubDate>2026/11/30 08:34</pubDate>
+      <description>こんにちは！11 月に join した @kimukei です。 AI のおかげで、新しい分野や仕組みを学ぶハードルがかなり下がりました。これは新しいチームに入ったときのオンボーディングにもそのまま当てはまると思っていて、せっかくなら AI 時代ならではの進め方を試してみたいと考えました。 そこで今回は、オンボーディングの時間を「説明を聞くだけの場」ではなく「理解のすり合わせの場」にするために、私が実際に試してみた進め方を紹介します！ こんな感じでやってみました↓ 自分の認知特性に合う概要教材を AI で作り、「未知の未知」を「既知の未知」にする（事前テスト効果を使うための下準備） 情報を一通り頭に入れて、脳のバックグラウンド処理に任せながら仮説や疑問を溜める（孵化効果の活用） 説明会では自分の理解や疑問をチームメンバーとすり合わせる（事前テストの答え合わせ） 1. 事前テスト効果を使うた</description>
+    </item>
+    <item>
+      <title>AI Slop登壇を、温かく見守ると状況が良くなるのだろうか</title>
+      <link>https://zenn.dev/watany/articles/c71f53f8c99002</link>
+      <pubDate>2026/11/30 11:54</pubDate>
+      <description>産経ニュース @Sankei_news 「ロボタクシー」普及を議論、「士業」の在り方見直しも　政府が規制改革へ作業部会新設 sankei.com/article/202611… 中司宏規制改革担当相は記者会見で「どの規制を変えるかの前に、どんな暮らしを実現したいかを問う。改革の成果を早く届ける」と意気込んだ。 2026-11-27 20:14:51 「ロボタクシー」普及を議論、「士業」の在り方見直しも　政府が規制改革へ作業部会新設 - 産経ニュース 政府は27日、規制改革推進会議を首相官邸で開き、自動運転の実用化に向けた規制見直しを集中的に議論する作業部会新設を決めた。人工知能（AI）活用の障害となる規制見直しにも着手する。来年5月をめどに答申… 3 users 産経新聞：産経ニュース</description>
+    </item>
+    <item>
+      <title>AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成</title>
+      <link>https://gigazine.net/news/20261130-do-ai-crack-internet-encryption/</link>
+      <pubDate>2026/11/30 11:37</pubDate>
+      <description>自民党の国家サイバーセキュリティ戦略本部長を務める平氏は、科学誌Natureが記事を紹介したXの投稿を引用した。平氏は自身の投稿で、米国などの同盟国・同志国や、最先端のAIを開発する企業、国際社会と危機感を共有し、連携を強めるよう政府に求めた。 RSAは、データの暗号化や電子署名に使われる公開鍵暗号方式の一つだ。大きな整数を素数の積に分解するのが難しいことを利用する。暗号化や署名の仕組みは、RSAの仕様書に定められている。 仮に現在使われているRSAを容易に破れるようになれば、RSAに依存するシステムでは、ネット銀行やネット通販の正規サイトへのなりすましによってパスワードやクレジットカード情報が盗まれたり、電子契約の署名が偽造されたりするおそれがある。 Natureが引用した米テキサス大学オースティン校の計算機科学者、スコット・アーロンソン氏は、25日付のブログで、複数の情報源から暗号研究</description>
+    </item>
+    <item>
+      <title>AIチャット経由のサイト訪問、1位は「ChatGPT」ではなかった　日本と世界で調査</title>
+      <link>https://japan.cnet.com/article/35255561/</link>
+      <pubDate>2026/11/30 06:59</pubDate>
+      <description>OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されています。 OpenAI may be in cost control mode | micjm https://micjm.com/blog/openai-is-in-cost-control-mode/ 以下はGPT-6からGPT-6.2へのコスト変動の概要を示すグラフです。グラフのX軸はBottomlessの開発した対戦型コーディングエージェントバトルAgent DuelでのGPTモデルの支出額と対戦相手の支出額の比率を示しています。Y軸は Agent Duel</description>
+    </item>
+    <item>
+      <title>戦争、関税…波乱の経済救ったAI投資　ブーム終焉？今後のシナリオ：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCT44K3VCTULFA02CM.html</link>
+      <pubDate>2026/11/29 22:54</pubDate>
+      <description>本稿は筆者個人の分析であり、所属組織等の公式見解ではありません。記述は基準日（2026年11月29日）時点の情報に基づきます。引用・判断の前に、原典（各一次資料）をご確認ください。 はじめに 2026年11月26日、日経クロステックが、ゆうちょ銀行の勘定系システムのオープン化をNTTデータが2,574億円で落札したと報じました。[1] 現在の勘定系システムは富士通製メインフレーム上で稼働しており、次期システムの稼働予定は2033年とされています。 この記事の要点（2026年11月29日時点） 落札金額：ゆうちょ銀行の「6次業務システムの更改」をNTTデータが2,574億円（税込、税抜相当額2,340億円）で落札したことが公示されています（第1節）。[3] 費用内訳や契約期間は確認できていません。 背景と時期：富士通はメインフレームの販売を2030年度、保守を2035年度に終了する方針を公表</description>
+    </item>
+    <item>
+      <title>No goals: ある Lean 実験室の記録</title>
+      <link>https://kihara-logic.github.io/math-lean-game/</link>
+      <pubDate>2026/11/30 00:14</pubDate>
+      <description>児童精神科医の賀来誠司氏が、noteに「知識はもう、学校には、ない」という論考を掲載しています［1］。 ICTや生成AIによって学校の知識伝達機能が相対化されるなか、これからの学校には、理不尽さや退屈さに耐える経験を提供する場としての価値がある、という趣旨の論考です。そこで重視されているのが、ネガティブ・ケイパビリティという概念です。 不確実な時代にあって、答えを急がず、容易には解決できない問題を抱え続ける力が重要だという指摘には共感します。しかし、そこから導かれる学校教育の意義については、教育学の研究に携わる者として、明確に異議を唱えておきたいと思います。 多様性や包摂性を重視し、個人と社会のウェルビーイングを追求する今日の国際的な教育議論を踏まえると、学校教育が長年にわたり克服しようとしてきた課題を、子どもの成長に必要な教育資源として意味づけることには、大きな問題があると考えるからです</description>
+    </item>
+    <item>
+      <title>Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！ - Qiita</title>
+      <link>https://qiita.com/yuyanz/items/293c2da6563e53cce85d</link>
+      <pubDate>2026/11/29 08:59</pubDate>
+      <description>単体のコーディングエージェントと、Issue から PR マージまでを継続的に回すソフトウェアファクトリーでは求められる基盤が異なります。この記事ではオープンソースの Mastra Factory を実際に構築し、GitHub Issue から PR 作成・レビュー・ハーネス改善までを紹介します。 AI エージェントとワークフローを組み合わせてソフトウェア開発ライフサイクル全体をパイプライン化する「ソフトウェアファクトリー」という考え方が注目を集めています。ソフトウェアファクトリーは、開発者がタスクごとにターミナルやエディタから対話的に指示を出すのではなく、GitHub Issue の受け付けから調査、設計、実装、検証、Pull Request レビューまでをチームの継続的な開発プロセスとして非同期に回し続ける仕組みです。人間は計画の承認やマージといった要所の判断だけを担い、それ以外の工程</description>
+    </item>
+    <item>
+      <title>Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists</title>
+      <link>https://www.nature.com/articles/d41586-026-03875-6?utm_source=x&amp;amp;utm_medium=social&amp;amp;utm_campaign=nature&amp;amp;linkId=64515430</link>
+      <pubDate>2026/11/28 12:40</pubDate>
+      <description>筆者の息子の大学の同級生は、卒業を前に1000社に履歴書を送ったが、1社からも内定を得られなかった。今は職を探しながら、ニューヨークのレストランでウエーターをしている。もう一人の同級生は、母親の知人が勤める会社1社に履歴書を送り、面接を経て就職を決めた。2人の就職活動の明暗を分けるキーワードが、「フロントドア」と「バックドア」だった。後者は正面から求人に応募するのではなく、知人という個人的なネ</description>
+    </item>
+    <item>
+      <title>プロ漫画家はみんなとっくにAIを使っている？「プロ漫画家だけど使ってないです」「紙原稿の人もいるし」 - posfie</title>
+      <link>https://posfie.com/@s1yu/p/su8s3eg</link>
+      <pubDate>2026/11/29 02:52</pubDate>
+      <description>Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて読みたい</description>
+    </item>
+    <item>
+      <title>Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists</title>
+      <link>https://www.nature.com/articles/d41586-026-03875-6</link>
+      <pubDate>2026/11/29 01:57</pubDate>
+      <description>米Googleが11月18日（現地時間）に発表したAIモデル「Gemini 4 Neon」（以下、Neon）の性能の高さが話題だ。難度の高い長期プロジェクト向けのGemini 4 Carbonと、高速な日常作業向けのGemini 4 Hydrogenの中間に当たるモデルとされるが、一部性能が米Anthropicの最上位モデル「Claude Fable 5.2」と同等とする第三者評価もある。 以下では、Googleが同日に公式ブログで公開したNeonの利用例をまとめて紹介する。モデルの性能を評価する参考にしてほしい。 エージェント、開発性能を示す5つの利用例 Googleがまず強調するのは、Neonのエージェント性能だ。Geminiのモデル名を元素で表現した実験台の3Dシーンの生成デモでは、Neonが「Google Antigravity」の「/swarm」機能を使って複数のエージェントを統</description>
+    </item>
+    <item>
+      <title>『ウマ娘』のパチモンゲーム、海外Google Playで増殖…AIらしき“なんか違うスぺやキタサト”がどんどん増える | インサイド</title>
+      <link>https://www.inside-games.jp/article/2026/11/27/191689.html</link>
+      <pubDate>2026/11/27 22:31</pubDate>
+      <description>Tech predictions for 2027 and beyondNovember 24, 2026 • 3990 words Many areas are converging to power a golden era of innovation: robotics, artificial intelligence, space exploration, biotech, and more. When we direct these advances at some of the world’s hardest problems, we have an opportunity to make incredible progress. Yes, I am a techno optimist. I honestly believe that technology can play a</description>
+    </item>
+    <item>
+      <title>「AIが買い物」は実現するか? エージェントコマースに必要な12カ月の助走【鈴木淳也のPay Attention】</title>
+      <link>https://www.watch.impress.co.jp/docs/series/suzukij/2158785.html</link>
+      <pubDate>2026/11/27 11:44</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/4a6b87d323e3c52b9da5fd92dba36ff995d9e4cd/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2160%2F061%2F01.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Connectors - Obsidian Help</title>
+      <link>https://obsidian.md/help/connectors</link>
+      <pubDate>2026/11/26 15:22</pubDate>
+      <description>アーキテクチャConference 2026の登壇資料はこちらです。</description>
+    </item>
+    <item>
+      <title>AIエージェント中心アーキテクチャ―人の判断を仕組みに移し、チームの役割を変えるまで / architecture-con2026</title>
+      <link>https://speakerdeck.com/visional_engineering_and_design/architecture-con2026</link>
+      <pubDate>2026/11/27 16:38</pubDate>
+      <description>NYTがPhotoshop2027（ver.28）使用禁止を通達したってお話なんですけど、報道系では配信する画像に事実と異なることが紛れ込んでいると致命的な結果を招きかねないというのはご存知のとおりなのですけど、では、実際にPhotoshopでどう操作すれば情報が付加されるのかということを見てみましょう。 まず、以下はFireflyで生成したそのまんまのデータです。 AdobeのContent Authenticityを通すとバッチリ情報が見えます。 次にふつうのJPGデータ。デジタル一眼レフで撮影されたものです。 AIやContent Credenstialsが無かった頃のものですので、当然タグ付けされていません。 次にPhotoshopでレベル補正やトーンカーブ調整等の従来からある補正作業を行った場合 当然ですが、ContentCredenthialsは付加されません。 つづいて、生成</description>
+    </item>
   </channel>
 </rss>
