@@ -279654,5 +279654,239 @@ June 6, 2026</description>
       <pubDate>2026/11/30 14:09</pubDate>
       <description>11/19 日立ITユーザー会登壇</description>
     </item>
+    <item>
+      <title>AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ</title>
+      <link>https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html</link>
+      <pubDate>2026/12/03 07:55</pubDate>
+      <description>フィジカルAIに「結局、何を任せたらいい？」　デモに惑わされず、本質を見抜け：TechLIVE「月刊フィジカルAI」（1/2 ページ） AIはもはや、完全にビジネスや日常生活の一部になった。日頃の業務の中で使いこなしていても、次々に出てくる新しい用語に「正直、理解が追いついていない」という読者も多いのではないか。 そんな中で最近、注目のワードとされるのが「フィジカルAI」だ。「ああ、製造業で期待されているという、アレね……」と、薄ぼんやりとロボットアームのようなものを思い浮かべる方もいるかもしれない。 なんとなくのイメージは持っている一方で、「フィジカルAIとは何か？」と問われると、答えに窮するのではないだろうか。従来のロボットとの違いは何だろうか？ アイティメディアの動画メディア「TechLIVE by ITmedia」編集部は、そうした素朴な疑問を、参議院議員の山田太郎氏に直接ぶつける</description>
+    </item>
+    <item>
+      <title>XのリコメンドAI「さっき訃報をしっかり見た君はきっと訃報が好きなんだね！こっちの最新訃報も見てね！」って感じなのでここ数日全然知らん人の死亡情報を見せられてる</title>
+      <link>https://togetter.com/li/2777851</link>
+      <pubDate>2026/12/03 05:09</pubDate>
+      <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for agents」のプレビュー公開を発表しました。 AIエージェントを把握し管理する手段がない 企業内でAIエージェントの導入が進むにつれて、AIエージェントがもたらすセキュリティリスクにも警戒が必要になります。 ところが現在、どのようなAIエージェントが社内全体で稼働しているかを把握、識別する手段は事実上存在しません。 しかも稼働しているそれぞれのAIエージェントがどのような権限を備えているのかを把握し、あるいはAIエージェント自身が何らかの脆弱性を抱えていないのか、などを把握する手段もありません。 AIエージェントを把握し、脆弱性に対処 こうしたAIエ</description>
+    </item>
+    <item>
+      <title>AIと、それを使う企業に勤める身と、サステナビリティと - 層の狭間で</title>
+      <link>https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000</link>
+      <pubDate>2026/12/03 00:24</pubDate>
+      <description>はじめに Copilotに日程調整メールを書いてもらう。 ⇒「あ、候補日には曜日も入れてほしい」とダメ出しをする。 ⇒その場では直る。 ⇒次に別のチャットでメールを頼んだ際、また同じことを指摘する。 ・・・面倒ですよね。 これを解決する方法の１つとして、「いいなぁ」と思った記事を検証したので紹介します。 その場のダメ出しをListsに貯めて、それを活用しSkillに落とし込むというやり方です。 Copilot ChatからListsに直接書き込めるので、会話の途中で「今の指摘、残しておいて」と頼むところから始めることができます。 0. Microsoft Listsを準備する まず、こちらの記事では、Microsoft Listsに2つのリストを作っています。 AI改善ログ：Copilotへの「ここを直してほしい」を貯めるリスト。依頼文と回答の該当箇所も一緒に残します。 AI運用ノウハウ：</description>
+    </item>
+    <item>
+      <title>KV Cache Deep Dive</title>
+      <link>https://speakerdeck.com/nttcom/kv-cache-deep-dive</link>
+      <pubDate>2026/12/02 18:41</pubDate>
+      <description>Findy のイベント『事例で学ぶAI駆動開発のハーネス設計』における講演資料です LLM の進化に対してハーネスが追従していくために必要な活動についてお話しています イベント概要：https://findy.connpass.com/event/410444/ 講演はドットロフトの提供で…</description>
+    </item>
+    <item>
+      <title>playground/2026-12-01-software-factory-hackathon-recap/article.md at main · mizchi/playground</title>
+      <link>https://github.com/mizchi/playground/blob/main/2026-12-01-software-factory-hackathon-recap/article.md</link>
+      <pubDate>2026/12/02 21:22</pubDate>
+      <description>NVIDIAが宇宙空間でAIの演算処理を行うためのプラットフォーム「NVIDIA Space Computing」を2026年12月1日に発表しました。プラットフォームの中核となる「NVIDIA Kyber Galaxy」はSpaceXと共同で設計されたもので、AIコンピューティングシステム「Vera Rubin NVL72」を宇宙空間で運用できるようにしたものです。 Space Computing: On-Orbit AI &amp;amp; Accelerated Computing | NVIDIA https://www.nvidia.com/en-us/edge-computing/space-computing/ NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX | NVID</description>
+    </item>
+    <item>
+      <title>世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上</title>
+      <link>https://gigazine.net/news/20261202-crowdgpt/</link>
+      <pubDate>2026/12/02 18:13</pubDate>
+      <description>本稿は、米Microsoft公認の専門家「Microsoft MVP」の浅田和明氏による、2026年の年次イベント「Microsoft Ignite」の参加レポートだ。同氏によれば「今年は驚きが少なかった」そうだが、それはなぜか。「Microsoft Copilot」関連のアップデート情報を中心にお届けする。 Microsoftの年次イベント「Microsoft Ignite」（以下、Ignite）は、IT担当者や開発者、パートナー企業などに向けた旗艦イベントです。AIやクラウド、セキュリティなど、同社の法人向け製品の最新動向やロードマップがまとめて発表されるため、「Microsoft Copilot」（以下、Copilot）の今後の方向性を知る上でも欠かせない場となっています。 2026年は11月17～20日（現地時間）の4日間、米国サンフランシスコの会場とオンラインで開催されました。</description>
+    </item>
+    <item>
+      <title>AI検索のクリック数がついに見える！Search Consoleの4大新機能</title>
+      <link>https://www.suzukikenichi.com/blog/ai-search-clicks-are-finally-visible-4-major-search-console-updates/</link>
+      <pubDate>2026/12/02 07:36</pubDate>
+      <description>はじめに こんにちは、AI Shift AIチームの林崎 (@u_hyszk) です。 筆者は新卒でAI Shiftに入社し、お客様向けに構築したLLMアプリケーションの評価全般を担当しています。ここでの「評価」とは、LLMの入出力だけでなく、ユーザーの行動ログやフィードバックも利用して、品質を確認する取り組み全般を指します。 評価の進め方はお客様の業務やデータによって大きく異なるため、「成功パターン」を定義することは難しいと感じています。一方で、経験を重ねるうちに、評価が形骸化する・次の意思決定や行動に活かされないなど「失敗しやすいアンチパターン」は見えてきました。 そこで本記事では筆者が経験した、あるいは一般に公開されている記事を元に整理した内容から、LLMアプリケーションの評価が失敗する確率が高くなるアンチパターンを列挙します。 評価を始める前や、評価が思うように進まない時の確認項目</description>
+    </item>
+    <item>
+      <title>ソニー、写真がAIではなく実写だと証明できるサービス　個人にも開放</title>
+      <link>https://japan.cnet.com/article/35255709/</link>
+      <pubDate>2026/12/02 14:59</pubDate>
+      <description>【ニューヨーク=石坪真衣】米オープンAIが競合・米アンソロピック上場後の資金調達で苦戦していることが1日、わかった。英フィナンシャル・タイムズ（FT）が関係者の話として報じた。巨額赤字を抱えるオープンAIに投資家から厳しい視線が注がれている。オープンAIは当初300億ドル（約4兆8000億円）としていた調達目標額を最大200億ドルに引き下げた。評価額も少なくとも1兆4000億ドルとしていたが、</description>
+    </item>
+    <item>
+      <title>人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2161046.html</link>
+      <pubDate>2026/12/02 17:29</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/d9e1876cc91fab956dd3a0f125a4bd851c80759f/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2161%2F229%2F01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/02/2000003635/</link>
+      <pubDate>2026/12/02 15:00</pubDate>
+      <description>コンピュータを買ったら、まず何をするか。 必要なアプリケーションをインストールする。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし、誰かがあらかじめ書いたプログラムを入手して実行するという、コンピュータの基本的な使い方は変わっていないのである。 ところが、この前提を根本的に覆すOSが登場した。 Zero-App OSという。 https://huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B このOSにはアプリケーションが一本も入っていない。 それどころかファイルシステムすらない。 では何が入っているのかというと、AIが入っている。 テトリスがやりたけ</description>
+    </item>
+    <item>
+      <title>AIの向こう側の分かってない人に説明するのは嫌だよなぁ</title>
+      <link>https://karino2.github.io/2026/11/19/dislike_explanation_to_clueless_behaind_ai.html</link>
+      <pubDate>2026/12/02 09:34</pubDate>
+      <description>2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2 香港大学に所属する研究者らが発表した論文「When Less Is More: Managing AI Adoption with Adaptive Incentive Design」は、従業員に社内AIの利用ノルマを与えた場合、現場の利用実態や業績がどう変化するかを分析した研究報告だ。 調査対象となった中国の大手医療機器メーカーは、社内向けAIアシスタントを公開したものの、最初の1カ月の自発的な利用率が14.8％と低迷していた。 そこで経営陣は、営業や</description>
+    </item>
+    <item>
+      <title>エヌビディアCEO、スパイ疑惑の女性との不倫で機密漏えい否定</title>
+      <link>https://www.afpbb.com/articles/-/3665197</link>
+      <pubDate>2026/12/02 09:26</pubDate>
+      <description>2019年の開始以来、多様な最新論文を取り上げている連載「Innovative Tech」。ここではその番外編として“ちょっと昔”に発表された世界中の個性的な研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2 パスワード管理ツール「1Password」のセキュリティ研究チーム「Off-by-1 Labs」が8月に発表した論文「LLM-Generated Patches for Complex, Novel Vulnerabilities are Often F.L.A.W.E.D.」は、AIが生成する修正パッチが、脆弱性をどこまで正しく塞げるかを検証した研究報告だ。 脆弱性の発見から修正までをAIエー</description>
+    </item>
+    <item>
+      <title>Amazon、1.1TのDeepSWE全米最強オープンウェイト「Ergo」無償公開</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2161064.html</link>
+      <pubDate>2026/12/02 11:11</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/640d062aea421e6a6498dd3eda275d5631aeb7fd/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2159%2F130%2F00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した</title>
+      <link>https://zenn.dev/happy_elements/articles/ba33693ccc1228</link>
+      <pubDate>2026/12/02 04:17</pubDate>
+      <description>こんにちは。志柿です。 Hacker Newsというサイトがあります。シリコンバレーのスタートアップ・インキュベーターY Combinatorが運営する掲示板で、テクノロジー・科学・教育などの記事が投稿され、エンジニアや研究者が議論する場所です。英語圏のIT・アカデミア界隈では最も影響力のあるフォーラムの一つ。 そのHacker Newsで、「AI Is Destroying the University and Learning Itself」という記事が話題になっていました。サンフランシスコ州立大学のRonald Purser教授がCurrent Affairs誌に寄稿したもので、AIが大学教育を壊している、学生は存在しない文献を引用し、大学は「最適化」の名のもとに学びを犠牲にしている、という主張です。 コメント欄は大荒れで、「学生を信頼しろ」「AIに対応できない大学は大学を名乗る資格</description>
+    </item>
+    <item>
+      <title>非エンジニアでも簡単にAI知識を共有できる仕組み「AIスコープフォルダ」をつくった - Nature Engineering Blog</title>
+      <link>https://engineering.nature.global/entry/2026/12/ai-scope-folder</link>
+      <pubDate>2026/12/02 14:56</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/e11f5448c3d02bf172ce8f7f146e8baa937d3fd0/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2161%2F132%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/02/2000003627/</link>
+      <pubDate>2026/12/02 11:51</pubDate>
+      <description>この記事は 食べログアドベントカレンダー2026 の2日目の記事です🎅🎄 はじめに こんにちは。飲食店向けのモバイルオーダーシステム「食べログオーダー」の開発で、QAチームに所属している池田です。 AIに任せる工程を増やしたのに、人の手間が減らない。工程をつなぐ前の私たちのチームは、そういう状態でした。テスト設計の工程ごとに、AIのプロンプトはありました。それでも、AIの出力を人が読み、次のAIに入力していました。AIに任せる工程を増やすほど、人が前工程の出力の結果を次のAIへの入力として運ぶ回数も増えていたのです。 そこで、工程ごとにあったAIを1本につなぎました。つないでみると、流れの中に人が残っている所が見えました。その1つが、AIのレビューが出した指摘の採否を決める所です。 人がそこで何をしているのかを知るために、同じ指摘の採否を、人とAIのそれぞれに判断させて、比べました。A</description>
+    </item>
+    <item>
+      <title>世界が乗り換えを急ぐ耐量子暗号に早くも理論上の弱点か、AIが変えつつある暗号技術の寿命 【生成AI事件簿】米アンソロピックのAI「Claude」が導いた数学的発見、専門家が検証を重ねてきた耐量子暗号に何が？ | JBpress (ジェイビープレス)</title>
+      <link>https://jbpress.ismedia.jp/articles/-/98337</link>
+      <pubDate>2026/12/02 07:52</pubDate>
+      <description>そーだいなるアドベントカレンダー 1日目です。 この記事は職人が一文字一文字、タイピングしています。 adventar.org 突然ですが、表題の件は真理です。 ということで40歳を超え*1、今年も色んな体調不良を乗り越えてきたのでみんなにも対処法も含めて共有する。 若者たちは将来の知識として覚えておいてほしい。 四十肩 格ゲーは体に悪いことを表す代表。 デスクワークで数時間PCの前にいるのがデフォルトの自分は一度なるとなかなか治らない。 リハビリ行くのとラジオ体操が大事です。 肩痛い人、実は整形外科にいってリハビリしたほういいです。 寝るときに肩を下にしている人（俺）は危なくて四十肩になりやすいらしい。 でもデブは仰向けだと無呼吸リスクなるから横になるのわかる。 自覚症状がある人はラジオ体操しましょう。 ラジオ体操は実はめちゃくちゃすごい。 人類の発明なので運動不足解消の初手にはラジオ体</description>
+    </item>
+    <item>
+      <title>オックスフォード大が選んだ「今年の言葉」は「スロパガンダ」、AI生成の政治的誤情報</title>
+      <link>https://www.cnn.co.jp/fringe/35255698.html</link>
+      <pubDate>2026/12/02 11:17</pubDate>
+      <description>はじめに カミナシの認証認可チームのmanaty（@manaty0226）です。今年もラスベガスにて11月30日から12月4日まで開催されているAWS re:Inventに参加しています。初日から面白いセッションがめじろおしで充実したスタートをきっています。本記事では以下のセッションのレポートを書きます。 INV517: Inside the engine that powers Bedrock inference at scale AWSの大規模推論エンジンの裏側 発表者は13年間AWSに在籍して元々EC2チームにいたVP of Distinguished Engineerの方でコンピューティングサービスの大ベテランです。そんな方がAmazon Bedrockの推論エンジンのチームでLLMを運用する中で得たノウハウを話すのがこのセッション。スライドがアドベンチャーゲーム形式で遊び心もあり</description>
+    </item>
+    <item>
+      <title>AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話</title>
+      <link>https://zenn.dev/koukyosyumei/articles/c12422d128b9c6</link>
+      <pubDate>2026/12/02 09:16</pubDate>
+      <description>TL;DR: ty is an extremely fast Python type checker and language server, written in Rust, and designed as an alternative to tools like mypy, Pyright, and Pyrefly. Today, we&amp;#39;re announcing the 1.0 release of ty. ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x s</description>
+    </item>
+    <item>
+      <title>突撃！隣の自律型AIエージェント環境 2026 - freee Developers Hub</title>
+      <link>https://developers.freee.co.jp/entry/remote-2026</link>
+      <pubDate>2026/12/02 10:28</pubDate>
+      <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共同創業者 Hannes Mühleisen氏は、数十から数千ものDuckDBによる大規模分散処理によりペタバイト級の大容量データの分析にも対応する「Duck Scales」を発表しました。 DuckDBはシングルバイナリで実現される高速なデータ分析用データベースソフトウェアです。SQLiteのようにシングルバイナリで簡単にローカルマシンにインストールして実行できる一方で、カラム型データベースエンジンを搭載し非常に高速にデータ分析や抽出が可能となっています。 SQLでクエリを記述できるだけでなく、Python、Java、Node.js、Rust、Go、C/</description>
+    </item>
+    <item>
+      <title>【AWS re:Invent 2026】自動推論チェックで構築する、正しさを証明可能なゼロトラスト AI エージェント - カミナシ エンジニアブログ</title>
+      <link>https://kaminashi-developer.hatenablog.jp/entry/2026/12/02/082023</link>
+      <pubDate>2026/12/02 08:20</pubDate>
+      <description>この記事は GMOインターネットグループ Advent Calendar 2026 2日目の記事です。 動画の仕上がりは、誰が作るかでけっこう変わります。この記事ではFigmaにデザインシステム、Notionに判断の記録、Claudeに制作の中心を置いて、誰が作っても同じトンマナの映像になる組み方を紹介します。ただし、その基準をつくり育てていくのはクリエイターです。 動画の品質が「作る人」でブレてしまう問題 同じブランドの動画なのに、作る人が変わると仕上がりに差が出てしまう。テロップのタイミング、カットの間、BGMの音量バランス……。ひとつひとつは小さな違いでも、並べて見るとトンマナがバラバラになってしまいます。 最近は動画制作ツールやAIの進化もあり、普段はビジネスサイド（※マーケ・CS・企画・営業などの総称）・コーポレートなどを担う人が、自分で動画をつくる機会も増えてきました。普段とは</description>
+    </item>
+    <item>
+      <title>長期低迷のHDD、AI需要で再起動　ソニーやレゾナックが大容量技術 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC170TT0X11C26A1000000/</link>
+      <pubDate>2026/12/02 07:15</pubDate>
+      <description>フジテレビジョンは新番組の企画に人工知能（AI）を導入した。年齢や性別の違う「仮想視聴者」が企画書を採点する。過去データの分析が得意なAIは、王道ジャンルばかりを高い評価にしてしまった。どのようにして活用できるレベルまで改善したのか。「定番番組だらけじゃないか」。新番組を決めていく立場にある上原寿一・コンテンツ戦略本部企画策定部長は落胆した。AIの評価が高かった企画書を眺めると、グルメなどを扱</description>
+    </item>
+    <item>
+      <title>[スタパ齋藤のApple野郎] AIがきっかけでATOKに戻った話</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2161039.html</link>
+      <pubDate>2026/12/02 06:21</pubDate>
+      <description>こんにちは、ニーリーの宮内です。 ※この記事は「ニーリー Advent Calendar 2026」の2日目の記事です。 今年の 10 月、SET（Software Engineer in Test。テストの仕組みを作るエンジニア）からプロダクトエンジニア（PdE）に転向しました。 今日はその近況報告です。ニーリーに興味を持ってくださっている方や、勉強会・イベントでお会いした方に向けて書いています。 ざっくり経歴を書くと、開発エンジニアを 8 年、QA エンジニアを 3 年やってから、2024 年にニーリーに QA/SET として入社しました。 開発から QA に移った話は入社エントリに書いています。 SET になったばかりのころの話は、2 年前のアドカレ「人生3度目のE2Eテスト自動化への挑戦」に書きました。よければそちらもどうぞ。 note.nealle.com nealle-dev.</description>
+    </item>
+    <item>
+      <title>［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
+      <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
+      <pubDate>2026/12/02 06:29</pubDate>
+      <description>著作物を前提とするライセンスの構造的限界 AIモデルのウェイトを公開する際にApache License 2.0(以下、Apache-2.0)がライセンスに選ばれることは多い。ソフトウェアの分野で広く使われ、企業にとっても受け入れやすく、そして特許の許諾が明示されていることを考えれば、その選択には十分な理由がある。しかし、そのように利用が広がっていても、Apache-2.0の条文がモデルウェイトを扱う上で適切な構造になっているかは、もう少し慎重に考える必要がある。学習済みのウェイトが通常のソフトウェアと同じように人間が記述した表現であるとは限らず、そもそも何が著作権で保護され、誰が何を許諾できるのかという前提が明らかではないからである。 著作物を前提として組み立てられたApache-2.0の条文に、著作物性が不明確な数値パラメータをそのまま当てはめることには構造的な問題があるとも言え、その</description>
+    </item>
+    <item>
+      <title>組織のコンテキストをスキルにしたら、共有の問題になった：AIエージェント時代のエンジニアリング組織 - Insight Edge Tech Blog</title>
+      <link>https://techblog.insightedge.jp/entry/org-context-as-skills</link>
+      <pubDate>2026/12/01 09:39</pubDate>
+      <description>Why we’re introducing a Voluntary Departure and Support Programme, and what this means for our products and customers. Today we’re introducing a Voluntary Departure and Support Programme that gives eligible JetBrains employees the option to leave the company with a separation package. It’s up to each eligible colleague to decide whether to pursue the offer. I know that deciding whether to leave Je</description>
+    </item>
+    <item>
+      <title>【保存版】政策より「脳」をハックせよ。AIが導き出した2026年衆院選・動画戦略マニュアル｜株式会社キャピトルシンク</title>
+      <link>https://note.com/capitolthink/n/n8cb537ac5ddf</link>
+      <pubDate>2026/12/02 00:35</pubDate>
+      <description>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? Springer から 2026 年に Handbook of Military Sciences という本が出ています。全50章、オープンアクセスで、ライセンスは CC BY 4.0 です。この本を Claude に全章読ませて、SOC や CSIRT、脅威分析、セキュリティ組織の運営で使える Claude のスキルを9本作りました。できたものは GitHub に置いています。 私は元陸上自衛隊の幹部で、いまはセキュリティエンジニアとして働いています。現職のころに戦術を学んだとき、戦術と戦略をつなぐ作戦術（operational ar</description>
+    </item>
+    <item>
+      <title>AI時代に（技術）発信を続ける理由｜shu223</title>
+      <link>https://note.com/shu223/n/n4e2beea9448a</link>
+      <pubDate>2026/12/01 23:50</pubDate>
+      <description>官民ファンドの海外需要開拓支援機構（クールジャパン機構）を巡り、経済産業省の有識者会議が2034年の設置期限を待たずに廃止を求める方向で調整していることがわかった。リスク管理の甘い投資で累積損失は540億円にのぼる。経産省が7月に立ち上げた有識者会議は、統廃合を前提に今後の方向性を議論してきた。近く公表する最終とりまとめに「新規投資の停止」を盛り込む方向で調整している。既存の出資事業の売却を数</description>
+    </item>
+    <item>
+      <title>GLITCH WITCH - 第３話　Epilogue | ヤンマガWeb</title>
+      <link>https://yanmaga.jp/viewer/comics/GLITCH_WITCH/f83a7ae9bf615ddbebda106b8187b417?cid=06A0000000001057768U</link>
+      <pubDate>2026/12/02 00:36</pubDate>
+      <description>2025 年から 2026 年にかけて、AI とサイバー攻撃の見出しが相次ぎました（AI は善意？悪意？過失？）。2026 年 7 月以降は、日本の Web システムからの情報漏えいが「火の海」と言われるほど相次ぎ、攻撃者が AI を使って攻撃を速めていたことも確認されました（「火の海」を冷静にみよう！）。そして 2026 年 11 月 17 日、Google は、攻撃者が LLM（大規模言語モデル）を使い、脆弱性を見つけてから悪用するまでを、人の手を介さずに回していた例を初めて確認したと発表しました。 攻撃を AI がこなす時代に、AI は人間の敵なのでしょうか。それとも、守る側の味方になるのでしょうか。IT連携マップ編集部は、AI の開発元・Google・各国の機関が公表した報告を読み、AI エージェントの報告が本当かを自分たちで実験しました。8 つの問いと答えを、先に 1 枚にまとめ</description>
+    </item>
+    <item>
+      <title>Project c2</title>
+      <link>https://aws.amazon.com/ai/agentic-ai/c2/</link>
+      <pubDate>2026/12/01 17:10</pubDate>
+      <description>ValveのPCゲームプラットフォームであるSteamは、発売前の新作ゲームの無料体験版をまとめて遊べるオンラインイベントとして「Steam Nextフェス」を定期開催しています。しかし、2027年2月に予定されていたSteam Nextフェスが中止となりました。 Steam :: Steamworks Development :: Steam Nextフェス：2027年2月エディションに関するお知らせ https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392 Steam Nextフェスの目標は、プレイヤーが新たなお気に入りゲームを見つける手助けをすることおよび、開発者がリリースに向けて準備を進める中でオーディエンスとつながる機会を持てるようにすることだそうです。この目標を達成す</description>
+    </item>
+    <item>
+      <title>フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話</title>
+      <link>https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7</link>
+      <pubDate>2026/12/01 05:44</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/e10a52eb4fd14d99a1342468e8af957555ce32e6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2160%2F915%2Fimage1.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AI をつかってみて思うこと (2026年12月1日)</title>
+      <link>https://member.ipmu.jp/yuji.tachikawa/misc/ai2026-bis.html</link>
+      <pubDate>2026/12/01 13:11</pubDate>
+      <description>AI「Claude」の開発元であるAnthropicのダリオ・アモデイCEOが2026年11月30日にAIの安全性を確保するための法規制に盛り込むべき5つの原則を発表しました。アモデイCEOはAIを用いた次世代AIの性能向上に速度制限を設けるべきと主張しているほか、Anthropicが安全性の向上を目的に次世代AIモデルの学習を延期したことも明かしています。 Dario Amodei — We Must Pace the Frontier, Part 2 https://darioamodei.com/post/we-must-pace-the-frontier-part-2 In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to kee</description>
+    </item>
+    <item>
+      <title>AmazonがMicrosoftやGoogleに対抗すべくAIエージェントと共同編集できるオフィスアプリを「AWS Quick」に追加</title>
+      <link>https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/</link>
+      <pubDate>2026/12/01 11:03</pubDate>
+      <description>最先端AIモデルは3Dモデルや3DCGゲームを作成することもできます。Artificial Analysisが公開している「AA-3D Explorer」では、OpenAIやAnthropicなどのAIモデルに同一の指示を与えて3Dコンテンツを作成させた結果が多数公開されており、各モデルの性能を垣間見ることができます。 AA-3D Explorer | Artificial Analysis https://artificialanalysis.ai/3d/explorer Announcing the AA-3D Showcase, an interactive section on our website with complex 3D experiences generated by frontier language models. It’s not a benchmark, bu</description>
+    </item>
+    <item>
+      <title>A Visual Guide to Agent Harnesses</title>
+      <link>https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses</link>
+      <pubDate>2026/12/01 12:57</pubDate>
+      <description>AIコードエディタ「Cursor」の名称が「Grok Build」に変わる。米SpaceX傘下でAI事業を手掛けるSpaceX Super Intelligence（旧xAI、以下SpaceXSI）は11月30日（現地時間）、Cursorと、同社が提供してきたAIコードエディタ「Grok Build」の名前とブランドを、Grok Buildに一本化すると発表した。名称は変わるものの、Cursorの基本的な機能は維持する。 Cursorは、米Anysphereが開発した、米Microsoftのコードエディタ「Visual Studio Code」（VS Code）ベースのAIエディタ。SpaceXは8月にAnysphereを完全子会社化し、自社のチームに統合していた。今回の改名で、ブランドの面でも両社の製品をまとめる。 従来のCursorは、デスクトップアプリとWeb版の「Grok Buil</description>
+    </item>
+    <item>
+      <title>MuseがXを読めるようになった</title>
+      <link>https://blog.reinforce-lab.com/posts/muse-reads-x/</link>
+      <pubDate>2026/12/01 16:49</pubDate>
+      <description>OpenAIで働くAppleの元従業員が、Appleの機密情報を盗んだとして両社は法廷闘争を繰り広げています。新たに、OpenAIのハードウェア担当最高責任者であるタン・タン氏は、Appleから退職する直前に社用PCや機密ファイルを私用PCにコピーしていたとAppleが主張したことが分かりました。 Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving - 9to5Mac https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/ OpenAIでハードウェア担当最高責任者を務めるタン・タン</description>
+    </item>
+    <item>
+      <title>LLM-poweredなCVE哨戒システムを運用してみた結果 / LLM-powered CVE patrol system</title>
+      <link>https://speakerdeck.com/moznion/llm-powered-cve-patrol-system</link>
+      <pubDate>2026/11/30 17:38</pubDate>
+      <description>ソフトウェアエンジニア・エンジニアリングマネージャーとして複数のメガベンチャーやスタートアップにて、Webアプリケーション・モバイルアプリの開発やエンジニア組織のマネジメントに従事。2020年2月に株式会社kickflowを共同創業。デザイナーやプロダクトマネジメント組織の立ち上げや全体のマネジメントを担当。 エンプラ向けの高水準なセキュリティを、さらに深化させるために ――まずは、現在の事業・プロダクトの展開状況について教えてください 小林： 当社は稟議ワークフローSaaSの「kickflow」を軸に事業を展開しています。おかげさまで順調に成長を続けており、現在は1→10から次の10→100のフェーズを見据える時期に入っています。2026年9月には新しくタレントマネジメントシステム「Talentify」をリリースしました。今後もエンタープライズ企業向けにプロダクトを拡大していく予定です。</description>
+    </item>
+    <item>
+      <title>Geminiは「誤答率が低い」、ClaudeとGPTは「正答率が高い」。主要AIの個性の話 | ギズモード・ジャパン</title>
+      <link>https://www.gizmodo.jp/article/2611-ai-personalities-gemini-claude-gpt/</link>
+      <pubDate>2026/12/01 06:41</pubDate>
+      <description>米Googleは11月30日（現地時間）、Google検索やGoogleマップ、Googleショッピングなどの利用履歴を、生成AIモデルのトレーニングに利用させないようにする新たな設定を追加すると発表した。今後数カ月かけて、世界で段階的に提供する。 これまでは、これらのサービスの利用履歴をAIのトレーニングに使われたくない場合、履歴の保存自体を無効にする必要があった。そのため、過去の検索内容を確認したり、AIモードでの会話を再開したりするといった機能の利用にも影響があった。今回の変更により、履歴は保存しつつ、AIのトレーニングへの利用だけを拒否（オプトアウト）できるようになる。 新機能が利用可能になると、Googleアカウントにログインした状態で「検索サービス履歴の設定」ページにアクセスし、生成AIモデルのトレーニングへの利用を無効にする。対象となるのは設定変更後の利用データで、過去に収集</description>
+    </item>
+    <item>
+      <title>「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全 - Qiita</title>
+      <link>https://qiita.com/kikuziro/items/580da6efb303b01d9ec0</link>
+      <pubDate>2026/12/01 10:46</pubDate>
+      <description>※本記事にはアフィリエイトリンク（PR）が含まれます。 ※本記事は個人の実践記録であり、医療アドバイスではありません。疾患のある方、服薬中の方は、サプリメントの導入前に医師・薬剤師にご相談ください。 人生で最も劇的だった体質改善はまさかのサプリメント服用でした。本記事では、私の人生を最も変えた（しかも非常に簡単に）プロセスについて紹介しています。 「歳を取ると体調が完璧な日の方が少ない」 なんだかよく聞くフレーズでその通りだなと、自分の不調はあるものとして付き合っていくものだとさえ考えていました。 しかし本プロセスの実行後には月に1度あるかないか分からなかった「絶好調だぜ！」と感じられる日が連続し、まるで10年以上も若返ったような感覚でした。私はあまりの体質改善具合に感動して、友人知人におススメしまくっていたのですが、そろそろ口頭で説明するのも飽きてきました。 そして慢性的な体調不良に悩ん</description>
+    </item>
   </channel>
 </rss>
