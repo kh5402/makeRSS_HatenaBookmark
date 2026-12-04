@@ -280346,5 +280346,134 @@ June 6, 2026</description>
           &lt;p class="entrylist-contents-thumb"&gt;
           </description>
     </item>
+    <item>
+      <title>Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる</title>
+      <link>https://gigazine.net/news/20261204-winhance/</link>
+      <pubDate>2026/12/04 23:07</pubDate>
+      <description>『月刊住職』編集部 @GEKKANJUSHOKU 12/3『朝日新聞』第１面広告。『月刊住職』12月号（1,980円）発売中！ネット書店では１冊からご注文可能です。そして待望の『本当の仏教　第６巻』（鈴木隆泰著）がついに発売になりました。３年ぶり反響続々。#月刊住職　#鈴木隆泰 pic.x.com/nTltHvp5oW 2026-12-03 08:43:46</description>
+    </item>
+    <item>
+      <title>EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表</title>
+      <link>https://gigazine.net/news/20261204-openeurollm-prelude-9b/</link>
+      <pubDate>2026/12/04 18:47</pubDate>
+      <description>はじめに 松尾研究所のデータサイエンスチームのマネージャーをしております、長谷です。 データサイエンスチームのメインの業務はAIの先端技術を理解・活用し、顧客の課題解決を行うことで、技術戦略などの上流からR&amp;amp;Dからプロダクト開発など様々なフェーズの開発を担っております。その中で私の業務は複数の技術開発プロジェクトのディレクション、開発補助、新規プロジェクトの提案、組織運営、育成、社内R&amp;amp;D等の社内プロジェクトの推進など多岐にわたります。 2024年4月に松尾研究所に入社してから私は常にAIを活用しながら業務を行ってきたわけなのですが、特にこの一年で私の仕事でのAI活用は大きく変わりました。1年前はChatGPTと壁打ちするのがAI活用のほぼすべてでしたが、今はコーディングや情報収集はもちろん、タスク管理や資料作成も、AIエージェントをメインに据えて進めています。 この記事では、私自身の業務</description>
+    </item>
+    <item>
+      <title>AIの性能や利用料金を比較して最適なモデルを自動選択するオープンソースのAIルーティングシステム「Tokedex」が登場</title>
+      <link>https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/</link>
+      <pubDate>2026/12/04 16:58</pubDate>
+      <description>AI開発企業のBlack Forest Labsが画像生成AI「FLUX 3.1 Image」を現地時間の2026年12月3日にリリースしました。 Introducing FLUX 3.1 Image | Black Forest Labs https://bfl.ai/blog/flux-3-1 FLUX 3.1 Imageは画像生成と画像編集に対応するAIで、Google製画像生成AI「Nano Banana 2.1」より高品質な画像を短時間で生成できることがアピールされています。 既存の画像生成AIは画像の編集時に指定箇所以外も微妙に変化させてしまいますが、FLUX 3.1 Imageは指定箇所のみに変更を加えることが可能。また、色をカラーコードで指定することもできます。 複数の参照画像を入力して1枚の画像に仕上げることもできます。この際、参照画像の特徴を高い精度で引き継げるのが特徴</description>
+    </item>
+    <item>
+      <title>責任から検証へ ― AI 時代のレビューを考える - Qiita</title>
+      <link>https://qiita.com/pyto86pri/items/6b4bf4589d302aa90c11</link>
+      <pubDate>2026/12/04 13:56</pubDate>
+      <description>AIの内部構造や安全性を研究するRuxyTraceが、人間の脳活動データを大規模言語モデル「Qwen2.5-7B」の内部に直接入力し、被験者が頭の中で唱えた文章を復元する実験に成功したと2026年12月3日に発表しました。大規模言語モデル自体に追加学習を施すことなく、小規模なニューラルネットワークを介して人間の脳からAIへ情報を伝達できたとのことです。 Transferring human thoughts into Qwen — RuxyTrace https://ruxytrace.com/research/thought-transfer/ 人間の脳とコンピューターを接続するブレイン・コンピューター・インターフェース(BCI)の研究では、脳の神経活動から人間が話そうとしている言葉を読み取る技術の開発が進められています。RuxyTraceは2025年に学術誌「Cell」で発表された研究</description>
+    </item>
+    <item>
+      <title>世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に</title>
+      <link>https://togetter.com/li/2778513</link>
+      <pubDate>2026/12/04 15:57</pubDate>
+      <description>スマートフォンの画面上で、人工知能（AI）というフォルダーにまとめられた各種AIアプリのアイコン/Matteo Della Torre/NurPhoto/Getty Images （CNN） 米アマゾン、アップル、グーグルなど世界最大手のテック企業が、異例の共同声明を発表し、最先端の暗号技術を「できるだけ早く」採用するよう呼びかけた。人工知能（AI）研究機関から非公開で、サイバーセキュリティー対策の根幹を脅かし得る最先端の研究結果が報告されたことを受けた措置。 声明はアマゾン、アンソロピック、アップル、クラウドフレア、グーグル、マイクロソフト、オープンAI、オラクルの8社が2日遅くに共同で発表。米国家安全保障局（NSA）が出した勧告を「強く支持する」と表明した。 この警告についてクラウドフレアのマシュー・プリンス最高経営責任者（CEO）はSNSにも「無視してはいけない」と投稿した。 NSA</description>
+    </item>
+    <item>
+      <title>ウォーレン・バフェットが「最後の投資先」に選んだ“AI企業”の実名【保有額は6兆円を超えた】</title>
+      <link>https://diamond.jp/articles/-/404958</link>
+      <pubDate>2026/12/04 09:54</pubDate>
+      <description>日本に拠点を置くAI開発企業のhigurashiが音声会話AI「Haru-122B-A10B-Preview」を公開しました。 Haru-122B-A10B-Preview | higurashi株式会社 https://www.higurashi.ai/ja/haru122b/ higurashiは音声言語基盤モデルや全二重音声対話(Full-duplex Spoken Dialogue)モデルを開発している企業で、2026年11月には日本語対応のリアルタイム会話AIモデル「Haru-4B」を公開しました。Haru-4Bは人間の発話終了を待たずに、発話中に相づちを打ったり返答したりできます。 日本語でリアルタイム会話可能なAI「Haru-4B」がオープンモデルとして公開される、電話で話せるデモもあり - GIGAZINE 今回登場したHaru-122B-A10B-PreviewはHaru</description>
+    </item>
+    <item>
+      <title>総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成</title>
+      <link>https://gigazine.net/news/20261204-minimax-m4/</link>
+      <pubDate>2026/12/04 12:04</pubDate>
+      <description>富岳の運用は11月14日から停止中。「AIを活用した最先端のセキュリティ対策」などを講じた上で、再開を判断するとしている。 ダッシュボード足がかりに運用系内部ネットワークに不正アクセス 不正アクセスは11月10日～13日に発生。インターネット上に公開していた富岳の稼働状況を表示するダッシュボードを足がかりに、運用系内部ネットワークが不正アクセスを受け、内部の複数のサーバが不正に操作され、不正なスクリプトなどが配置された。 当初は「ソフトウェアの脆弱性が悪用された」としていたが、実際は、複数の個別設定の組み合わせを突かれて攻撃されたという。 SSH秘密鍵漏えい　認証情報の一部悪用される 不正アクセルにより漏えいした可能性があるのは、「富岳」の利用者4222人の氏名、メールアドレス、住所、所属、電話番号などの連絡先、本人確認で使った書類の種類、利用者ID。「理究」利用者最大375人の氏名とメー</description>
+    </item>
+    <item>
+      <title>半年間の挑戦の集大成。未踏ジュニア成果報告会をGMO Yours・フクラスで開催 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/events/89054/</link>
+      <pubDate>2026/12/04 07:29</pubDate>
+      <description>中国の大手テクノロジー企業であるAlibabaがAIモデル「Qwen4-35B-A3B」を公開しました。 Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉 ⚡ Qwen4-35B-A3B: - A native multimodal MoE model (35B total, 3B activated), 1M-token native context. - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size. -… pic.twitter.com/gecz8qTvFZ— Qwen (@Alibaba_Qwen) December 4, 2026 Qwen4-</description>
+    </item>
+    <item>
+      <title>ドローンを人手不足の解消に、インフラ点検から宅配まで　KDDIスマートドローンが描く「空のフィジカルAI」</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2161468.html</link>
+      <pubDate>2026/12/04 07:34</pubDate>
+      <description>中国でAIを搭載した人型ロボットが介護・育児などの分野に浸透し始めていること受け、中国当局が人型ロボットに対する規制案を提案しました。厳格な倫理規定を求め、人間が感情的に依存しないような規制を求めるものです。 我国拟制定标准规范人形机器人伦理设计要求-新华网 https://www.news.cn/20261202/7f09109049264d8aaa8a5003807d8d86/c.html China proposes ‘emotions kill switch’ for robot companions | Robots | The Guardian https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions 中国工業情報化部が行</description>
+    </item>
+    <item>
+      <title>Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2161928.html</link>
+      <pubDate>2026/12/04 12:11</pubDate>
+      <description>高川朋子 @darkmatter_tomo 私の子どもは２人とも息子なので、私のミトコンドリアDNAはここで途絶えるのか、と寝る前に悲しくなってAIに相談したら、「あなたは、女性から女性へと何万年も途切れることなく続いた奇跡的なリレーのアンカーを務めているんですよ」と壮大な感じで慰められた。 2026-12-03 19:27:11 高川朋子 @darkmatter_tomo 数万年間のほとんどの先祖は知らないからどうでもいいけど、私も私の母もきょうだいは弟だけなので、祖母のミトコンドリアDNAがここで終わり、と考えると感傷的になるのです。 2026-12-03 19:30:52</description>
+    </item>
+    <item>
+      <title>Rex. The magical, modern terminal.</title>
+      <link>https://www.superlogical.com/rex</link>
+      <pubDate>2026/12/04 07:14</pubDate>
+      <description>A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server. Forma replaces headless Blender&amp;#39;s 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language (Forma-Pipe), semantic edge/face sele</description>
+    </item>
+    <item>
+      <title>カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003704/</link>
+      <pubDate>2026/12/04 01:06</pubDate>
+      <description>佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 12 時間走らせると、スコアは 65.8 点にとどまりました。ワーカーはまとめ役の指示待ちになり（平均 6.4 体のうち実際に動いていたのは 2.8 体だけ）、84 回の並列マージのうち 47 回でコンフリクトが起きて合計 405 行のコードが失われ、初期 issue が片付いたあとは 158 分間も手持ち無沙汰で止まってしまいました。 後編では、まず比較に使ったベンチマークの仕組みを説明し、続いてこれらのボトルネックを解消した 3 つのルールとスウォームの見える化、そして Antigravity</description>
+    </item>
+    <item>
+      <title>2026年の仕事を振り返る - 大西ブログ</title>
+      <link>https://onishi.hatenablog.com/entry/2026/12/02/191247</link>
+      <pubDate>2026/12/02 19:14</pubDate>
+      <description>米政府の3機関は米国時間12月2日、先端AIを開発する米企業から、現在使われている一部の暗号の安全性に影響する発見について報告を受けたとする共同声明を発表した。現時点では「差し迫った広範な脅威」はないと評価する一方、産業界と連携し、耐量子暗号への移行を急ぐ方針を示した。 声明を出したのは、米国家サイバー長官室（ONCD）、国家安全保障局（NSA）、サイバーセキュリティ・インフラ安全保障庁（CISA）。最新のAIモデルが、これまで未解決だった難解な数学問題を解く能力を示しており、通信などのデジタルインフラを守る暗号技術にも影響が及んでいると説明した。報告を寄せた企業名や、影響を受ける暗号方式は明らかにしていない。 同日、NSAは別の声明で、AIによるこうした発見は、量子コンピューターを巡る従来の懸念と合わせて、機密情報を守る暗号システムにとって重大な脅威になると指摘。米国の国家安全保障に関わ</description>
+    </item>
+    <item>
+      <title>NVIDIAのAIチップが中国に横流しされたことをジェンスン・フアンCEOが認める、公聴会では「覚えていない」「知らなかった」を連発</title>
+      <link>https://gigazine.net/news/20261203-nvidia-jensen-huang-diverted-ai-chip-china/</link>
+      <pubDate>2026/12/03 11:58</pubDate>
+      <description>2024 年の IVRy にはデータエンジニアがおらず、データ基盤は BigQuery に集めて簡易なレポートを作るだけでした。その後は課題にぶつかるたびに作り直し、いまは Databricks が基盤の中心です。社員の約 8 割が日々これを使っています。この資料では、その過程を 4 つのテーマに分けて…</description>
+    </item>
+    <item>
+      <title>Xで流れてきた Muse Tips まとめ（公開版 v1.1）</title>
+      <link>https://nira.poi.jp/x-muse-tips/</link>
+      <pubDate>2026/12/03 06:04</pubDate>
+      <description>私はAI時代の大学不要論に強く反対しています。むしろAI時代にこそ大学が必要なのだと言いたいのです。AIが大学を壊すと言えば威勢は良いもののAIは本当にSaaS is Deadを起こしましたか？一部の強いSaaSが生き残っただけですよね。大学 is Deadも同様です。大学は幾度となく死を乗り越えて今に至るのであり、今後も一部の強い大学が生き残るだけです。 生成AIの普及とともに「もう大学は要らないのではないか」という議論をよく目にするようになりました。要約や下調べ・基礎的な分析なら人間よりAIの方が速く、わからないこともAIに聞けばその場で噛み砕いた説明が返ってきます。AIがここまで賢くなったのなら、4年間も大学に通う意味はないと感じる人が増えるのも無理はありません。AIを引っ提げてきた大学院生が注目を浴びた頃からその論調は日に日に強まる一方です。 ただ、そうした議論の多くはAIに過度な</description>
+    </item>
+    <item>
+      <title>Google、音声対話モデル「Gemini 4 Live」発表　応答開始まで0.39秒に　70以上の言語の同時通訳モデルも</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003657/</link>
+      <pubDate>2026/12/03 08:36</pubDate>
+      <description>FORT MEADE, Md. — NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). Delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems. Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the s</description>
+    </item>
+    <item>
+      <title>ヤンマー、1000億円でサーモン養殖設備大手を買収　北欧の技術展開へ - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUF307TD0Q6A131C2000000/</link>
+      <pubDate>2026/12/03 06:17</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/9f7845f1c50483206ce1dd5adb69a00825e557c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2161%2F413%2Fd02.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>@addyosmani のポスト on X（2026-12-02 16:19） / X</title>
+      <link>https://x.com/addyosmani/status/2128026328871952420</link>
+      <pubDate>2026/12/02 17:39</pubDate>
+      <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCEOがゲストとして登場し、AWS CEOのマット・ガーマン氏と共にAWSとOpenAIの協業について発表しました。 AWSとOpenAIが協力してFDEを展開へ 今回発表された協業では、OpenAIとAWSが協力して顧客と共にコードベースに向き合い、顧客のAWSアカウントにおいてコードの本番稼働までを支援する、いわゆる「Foward Deployed Engineering」を共同で展開することが発表されました。 また、今後はOpenAIのサイバー向けAIモデルについてOpenAI本家と同日にAWS Bedrockへも提供することが発表されました。次の最新</description>
+    </item>
+    <item>
+      <title>チェスAIに時計を見せたら、「残り時間に焦ってミスする傾向」まで学習した。強さよりも“人間くささ”を追究するAI研究 - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261202-482224/</link>
+      <pubDate>2026/12/02 22:04</pubDate>
+      <description>フィジカルAIに「結局、何を任せたらいい？」　デモに惑わされず、本質を見抜け：TechLIVE「月刊フィジカルAI」（1/2 ページ） AIはもはや、完全にビジネスや日常生活の一部になった。日頃の業務の中で使いこなしていても、次々に出てくる新しい用語に「正直、理解が追いついていない」という読者も多いのではないか。 そんな中で最近、注目のワードとされるのが「フィジカルAI」だ。「ああ、製造業で期待されているという、アレね……」と、薄ぼんやりとロボットアームのようなものを思い浮かべる方もいるかもしれない。 なんとなくのイメージは持っている一方で、「フィジカルAIとは何か？」と問われると、答えに窮するのではないだろうか。従来のロボットとの違いは何だろうか？ アイティメディアの動画メディア「TechLIVE by ITmedia」編集部は、そうした素朴な疑問を、参議院議員の山田太郎氏に直接ぶつける</description>
+    </item>
+    <item>
+      <title>Sakana AIのAIチャットがスマホアプリに　無料で利用可能、有料プランも予定　</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003655/</link>
+      <pubDate>2026/12/03 00:35</pubDate>
+      <description>エス @neonightlife XのリコメンドAI、「さっき訃報をしっかり見た君はきっと訃報が好きなんだね！こっちの最新訃報も見てね！」くらいのバカになってるのでここ数日全然知らん人の死亡情報をいっぱい見せられてる 2026-12-02 14:47:41</description>
+    </item>
+    <item>
+      <title>ラピダス、主力AI半導体量産を先送り 先行顧客向けは27年度計画維持 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC243100U6A121C2000000/</link>
+      <pubDate>2026/12/03 05:34</pubDate>
+      <description>VRChat未経験者がVRChat対応を歌うAI商品を売った時の「3つのホラー」結論から言うと、VRChatを遊んでもいないのに「AIで手軽に稼げる副業」としてBOOTHにVRChat向け商品を出すのは、法的なリスクだけが高く、見返りが期待できない「AI使用量の無駄」です。 【2026年12月4日 追記・重要なお知らせ】 本記事をきっかけに、AIエージェント等でBOOTHショップへ特商法照会を自動・大量送信する動きが話題になっているのを見かけました。購入意思のない自動・大量送信は明らかな濫用であり、送った側が業務妨害罪などの刑事罰に問われるおそれがあります。法的リスクと、万が一被害に遭ったショップオーナー向けの対処法・公的相談先を続編にまとめました。 https://note.com/sechiro_vrc/n/n9c34189ed2ca AIに「少額で稼ぐ方法」を相談してBOOTH販売を</description>
+    </item>
   </channel>
 </rss>
