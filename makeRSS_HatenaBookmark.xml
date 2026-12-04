@@ -280104,5 +280104,247 @@ June 6, 2026</description>
       <pubDate>2026/12/02 13:55</pubDate>
       <description>こんにちは。志柿です。 Hacker Newsというサイトがあります。シリコンバレーのスタートアップ・インキュベーターY Combinatorが運営する掲示板で、テクノロジー・科学・教育などの記事が投稿され、エンジニアや研究者が議論する場所です。英語圏のIT・アカデミア界隈では最も影響力のあるフォーラムの一つ。 そのHacker Newsで、「AI Is Destroying the University and Learning Itself」という記事が話題になっていました。サンフランシスコ州立大学のRonald Purser教授がCurrent Affairs誌に寄稿したもので、AIが大学教育を壊している、学生は存在しない文献を引用し、大学は「最適化」の名のもとに学びを犠牲にしている、という主張です。 コメント欄は大荒れで、「学生を信頼しろ」「AIに対応できない大学は大学を名乗る資格</description>
     </item>
+    <item>
+      <title>ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→けっこう間違っていたらしく人間の税理士に私が怒られています「現代の寓話」</title>
+      <link>https://togetter.com/li/2778630</link>
+      <pubDate>2026/12/04 20:39</pubDate>
+      <description>CNNは十数人のアーティストを取材し、AIが創作活動にもたらす影響について話を聞いた/Ekaterina Goncharova/Moment RF/Getty Images via CNN Newsource （CNN） 英国の水彩画家マティ・バーナムさんが、自身のイラストに見せかけた作品を宣伝しているピンタレストのアカウントを発見したのは2024年だった。バーナムさんの水彩画が人工知能（AI）で加工され、偽プロフィルを使ってショッピファイやフェイスブック、インスタグラムに掲載されていたという。 問題のアカウントをたどった結果、ベトナムのホーチミン市まではたどり着いたものの、背後の人物までは分からなかった。 AIで生成したアート作品が、次々にクリエーター本人から仕事を奪っている。特に米メタ傘下のインスタグラムとフェイスブックではそうした行為が横行する。CNNはバーナムさんをはじめ十数人のア</description>
+    </item>
+    <item>
+      <title>自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達</title>
+      <link>https://gigazine.net/news/20261204-ai-play-slay-the-spire/</link>
+      <pubDate>2026/12/04 15:15</pubDate>
+      <description>EUのデジタル・ヨーロッパ計画の支援を受けて2025年に発足した、全公用語および社会・経済的に重要な言語に対応した完全オープンソースの基盤大規模言語モデル(LLM)群を開発するヨーロッパの官民共同プロジェクトが「OpenEuroLLM」です。そんなOpenEuroLLMが、初のオープンモデルとなる「Prelude 9B」を発表しました。 Prelude 9B: the first open model from OpenEuroLLM 🎶 | OpenEuroLLM https://openeurollm.eu/blog/prelude-announcement Prelude 9BはQwen3アーキテクチャを忠実に踏襲したモデルで、36層デンスデコーダー専用モデルで、入力埋め込みと出力層の重みは共有せず、RoPEと学習率の最適化手法のひとつであるWSDを採用しています。 モデルのトレー</description>
+    </item>
+    <item>
+      <title>この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった</title>
+      <link>https://zenn.dev/mkj/articles/deaf2850ac7e69</link>
+      <pubDate>2026/12/04 09:42</pubDate>
+      <description>AIモデルの性能評価を行う独立機関のArtificial Analysisが、複数のAIモデルを用途に応じて使い分けるためのオープンソースのAIルーティングシステム「Tokedex」を発表しました。TokedexではArtificial Analysisが蓄積してきたAIモデルの性能や応答速度、利用料金などのデータを基に、条件に合ったAIモデルを自動で選択することができます。 Tokedex — multi-provider token router https://tokedex.artificialanalysis.ai/ GitHub - ArtificialAnalysis/Tokedex: Open-source router and token management gateway · GitHub https://github.com/ArtificialAnalysis/T</description>
+    </item>
+    <item>
+      <title>画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能</title>
+      <link>https://gigazine.net/news/20261204-flux-3-1-image/</link>
+      <pubDate>2026/12/04 16:24</pubDate>
+      <description>はじめに こんにちは。ソーシャル経済メディア「NewsPicks」のエンジニアの荒井です。 今年は AI が一気に広がり、そして進化した年でした。とくにエンジニアの仕事の仕方は大きく変わりました。もうコードはほとんど書いていないという方も多いと思いますし、レビューも徐々に AI に任せつつあるのではないでしょうか。 かくいう私のチームも、最近はコードをほぼ自分で書かず、レビューも徐々に AI に任せつつありました。ふと気づくと、AI がレビューをして、それに AI が返答している。そんな世界になっていました。私は何をしているんだろう……と思う日もありました。 そんなある日、チームの振り返りで「このままレビューを AI に任せていいのか」という話になりました。 このまま AI にレビューを任せていいのか。 この記事は、この問いを考えた記録です。 そもそもレビューとは何か レビューはコードレビ</description>
+    </item>
+    <item>
+      <title>人間の脳活動データを大規模言語モデルに直接入力して思考を文章化する技術が登場</title>
+      <link>https://gigazine.net/news/20261204-thought-transfer-into-qwen/</link>
+      <pubDate>2026/12/04 10:59</pubDate>
+      <description>。枕 @910mkr 世の中の理系学部生は、どれだけ頑張っても月1000円のAIに何もかも負けているという事実にどう折り合いをつけているのか気になる 俺は化学系だからまだ研究の道に行けば人である理由が出来るけど学部卒なら文字通りの属人性が全くないし、情報系とか数学系の人はもう院にすら意味なさそう 2026-12-04 11:05:04 。枕 @910mkr 意味の大きさは理系院＞文系院≫文系学部≧理系学部だと思う 研究と学習には致命的な程の差があるし、学習するにしても文系の方が実生活に活かせると思える 文系なら知識がある一発で生活に価値出せるけど、理系は知識があってかつ計算しないといけなくて、その上で価値が出ない 2026-12-04 11:21:03</description>
+    </item>
+    <item>
+      <title>「無視してはいけない」　AI進化で現代の暗号に迫る脅威、最先端技術へ移行加速を　IT大手が異例の声明</title>
+      <link>https://www.cnn.co.jp/tech/35255833.html</link>
+      <pubDate>2026/12/04 12:08</pubDate>
+      <description>「投資の神様」ウォーレン・バフェット氏が生前最後の大型投資先に選んだのは、あるAI関連企業でした。同氏のCEO退任後もバークシャーは買い増しを続け、保有額は6兆円規模に。AIバブルの崩壊が懸念される中、なぜAI投資を仕掛けたのか。バフェット氏が貫いた3つの投資原則から、AI時代に勝ち残る企業の条件を読み解く。（百年コンサルティングチーフエコノミスト　鈴木貴博） バフェットが最後に選んだ株 3つの投資原則から読み解く 投資の神様と呼ばれたウォーレン・バフェット氏が96歳で亡くなりました。 バフェット氏は世界最大の投資家です。彼が率いたバークシャー・ハサウェイは、アメリカのS&amp;amp;P500で時価総額10位前後の巨大企業です。バフェット氏はアップルやエヌビディアなどのマグニフィセント7に次ぐ地位に投資で辿り着いたのです。 そのバフェット氏が生前最後の大型投資先に選んだAI企業があります。 ここ数カ月</description>
+    </item>
+    <item>
+      <title>日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される</title>
+      <link>https://gigazine.net/news/20261204-haru-122b-a10b-preview/</link>
+      <pubDate>2026/12/04 12:04</pubDate>
+      <description>中国の上海に拠点を置くAI開発企業のMiniMaxが2026年12月4日に新型AIモデル「MiniMax-M4」を発表しました。MiniMax-M4は総パラメーター数が2兆7400億に達する巨大なAIモデルで、プログラミングやAIエージェントとしての性能を高めつつ、高価なメモリへの依存を減らすための新たな仕組みが導入されています。 MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research | MiniMax https://www.minimax.io/blog/m4 GitHub - MiniMax-AI/MiniMax-M4 · GitHub https://github.com/MiniMax-AI/MiniMax-M4 Introducing MiniMax M4: Scal</description>
+    </item>
+    <item>
+      <title>「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる　「AIを活用した最先端の対策」後に再開へ</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/04/2000003715/</link>
+      <pubDate>2026/12/04 12:02</pubDate>
+      <description>半年間の制作の成果を発表 成果報告会の会場となったのは、GMOインターネットグループ グループ第2本社 GMO Yours・フクラス。広々としたホールには、参加クリエータや発表を見守る関係者など、約130名が集まりました。 成果報告会は10:00にスタートし、作品発表、授賞式、懇親会、作品展示と、一日がかりのプログラムで進行。半年間の制作を終えたクリエータたちが、次々と開発の成果を発表しました。 半年間の制作を終えたクリエータの発表に、多くの来場者が聞き入りました また、発表の様子は未踏ジュニア公式YouTubeでもライブ配信されていました。（アーカイブ映像はこちらから） 手に取って試せる作品展示 発表のあとは、作品展示の時間です。会場にはブースがずらりと並び、各ブースにはポスターが掲示されていました。 クリエータが自分の作品を来場者に直接紹介する場面では、説明に耳を傾けるだけでなく、実際</description>
+    </item>
+    <item>
+      <title>ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能</title>
+      <link>https://gigazine.net/news/20261204-qwen4-35b-a3b/</link>
+      <pubDate>2026/12/04 12:55</pubDate>
+      <description>公聴会のテーマは「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」（米国のAI優位性を守る：米国の輸出規制の監督）。フアン氏は冒頭声明で、9歳で渡米し、高校時代には週末にレストランのDenny&amp;#39;sで皿洗いをしていたという自身の経歴を紹介した上で、世界のAIインフラが米国の技術で構築されることが米国の利益になるという従来の持論を展開した。 一方で、これまで30年以上にわたって技術の進歩と企業の成長に注力してきたが、最近まで地政学におけるNVIDIAの立ち位置を十分に認識していなかったと認めた。不倫問題については、自身の行動が家族を傷つけ、会社に混乱をもたらしたとして謝罪した。質疑応答では、NVIDIAの幹部社員との別の不倫関係についても初めて公に認めた。 質疑応答で焦点となったのは、フアン氏の不倫相手で</description>
+    </item>
+    <item>
+      <title>中国が人型ロボット向けに「感情停止スイッチ」を提案、「親密な身体的接触」にユーザーの承認を求める案も</title>
+      <link>https://gigazine.net/news/20261204-china-humanoid-robot-kill-switch/</link>
+      <pubDate>2026/12/04 11:42</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/2288732207087138a2765e23a3a3562fa0d62dca/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2161%2F928%2F01.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/04/2000003711/</link>
+      <pubDate>2026/12/04 10:10</pubDate>
+      <description>※この記事は、2026 Speee Advent Calendar4日目の記事です。 昨日の記事はこちら こんにちは、不動産DX事業部でエンジニアをしている林崎です。 Speeeには2023年に新卒入社し、今年で4年目になります。この4年間はAIの登場によってソフトウェア開発が大きく進歩した期間でもありますし、エンジニアの仕事のあり方が変化して混乱した期間でもありました。 AIの登場によってエンジニアの業務は変化しましたが、AIとどう向き合っていくかのプラクティスはまだ十分に定まっていない段階だと感じています。 この記事では、私たちのチームがぶつかった3つの失敗を題材に、AIで開発が速くなったときに何を変えるべきだったのかについて、私なりの考えを共有します。 私自身もそうですが、AI時代に漠然とした不安を感じる方は多いかと思います。これからのエンジニアの役割を考えるにあたって少しでも参考に</description>
+    </item>
+    <item>
+      <title>「サイバーパンク2077」をクリアできるAIがローカルで動く。汎用ゲームエージェント「Lumine 2」【使ってわかるAI PC】</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2161799.html</link>
+      <pubDate>2026/12/04 09:14</pubDate>
+      <description>この写真にはショッキングな表現、または18歳以上の年齢制限の対象となる内容が含まれます。 ご覧になる場合にはご了承の上、クリックしてください。 【12月4日 AFP】米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）は3日、米上院の公聴会で証言し、同社の高性能半導体が海外に密輸されていることを公に認めた。出席した議員からは安全保障や汚職に関する疑惑について厳しい追及を受けた。 ホワイトハウスも巻き込んだ不倫と安全保障を巡るスキャンダルが先月発覚して以来、フアン氏が公の場で証言するのは初めて。 フアン氏は上院銀行委員会で「残念ながら、当社の半導体を搭載したコンピューターが密輸されていると考えている」と語った。 フアン氏は「非常に複雑な」サプライチェーンに原因があるとし、エヌビディアはコンピューターメーカーに半導体を販売し、メーカーが他社の部品と組み合わせて製造したコンピュー</description>
+    </item>
+    <item>
+      <title>「今までのやり方」を手放して、AIの工場を建てはじめた1年 - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261204</link>
+      <pubDate>2026/12/04 09:45</pubDate>
+      <description>AnthropicでClaude Codeの開発に携わるAddy Osmani氏が、「Your Ambition is your Agent&amp;#39;s Bottleneck」（あなたの野心がエージェントのボトルネックだ）と題した長文の論考をXで公開しました。投稿は日本時間2026年12月2日16時19分。12月4日8時半時点で表示回数は約334万回に達しています。 論考の主張は2つあります。AIエージェントに任せる仕事の大きさは、人間の側が小さく見積もりすぎている。そして目標を大きくしたときに制約となるのは、作る工程ではなく、確かめる・決める・やめる工程だというものです。 動力を替えても、工場が同じなら成果は同じOsmani氏が冒頭に置いたのは、20世紀初頭の米国の工場の話です。動力を蒸気機関から電動モーターに替えても、建物の配置を蒸気機関の時代のままにした工場では生産性がほとんど伸びませんでし</description>
+    </item>
+    <item>
+      <title>ビットコイン15%急落、5万ドル割れ迫る　AIの暗号解読リスク浮上 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGN03CVL0T01C26A2000000/</link>
+      <pubDate>2026/12/04 07:36</pubDate>
+      <description>AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能 Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now supports database branching. You and your agents can test migrations on real data without touching prod https://t.co/tnv0ujOdFR — AWS Developers (@awsdevelopers) December 2, 2026 開発中のアプリケーションの動作テストなどを行う場合、一般にアプリケーションが利</description>
+    </item>
+    <item>
+      <title>WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表</title>
+      <link>https://gigazine.net/news/20261204-post-quantum-wireguard-v2/</link>
+      <pubDate>2026/12/04 07:07</pubDate>
+      <description>2026年12月2日、Unit 42が、実行する攻撃をLLMに選ばせるWindows向けのリモートアクセス型マルウェア「Neural Override」の解析結果を公表しました。ここでは関連する情報をまとめます。 Neural Overrideとは何か Unit 42の解析によれば、Neural OverrideはPythonで書かれたWindows向けのRAT。Telegramのbotで操作され、運用者が不在でもLLMが攻撃を選び、RAT自身が実行する自律実行(autopilot)を備える(出典: 1)。また、解析した検体のコードから、ランサムウェア、DDoS、認証情報の窃取、持続化のコードに加え、SCADAへの攻撃を呼び出す枠組みを確認したとしている(出典: 1)。 解析の対象はPythonソース(.py)、コンパイル済みバイトコード(.pyc)、単体の実行ファイル(PE)の検体。特定</description>
+    </item>
+    <item>
+      <title>【西川和久の不定期コラム】 メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html</link>
+      <pubDate>2026/12/04 08:31</pubDate>
+      <description>Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか 佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実際の実行を、Antigravity の Swarm UI の Hive ビューで再生したもの（15 分間の 15 件の投稿を早送り）。 AI コーディングエージェントを使うとき、いま主流のやり方は大きく 2 つあります。エディタやターミナルでエージェントと 1 問 1 答のチャットを繰り返すか、Antigravity の /goal のようにゴールを渡してテストが通るまで自律ループで走らせるかです。どちらも 1 つの機能やバグを片付けるには便利ですが、プロダクトのバックログを丸ごと進めようとする</description>
+    </item>
+    <item>
+      <title>AI使った詐欺広告巡り、メタにDSA違反　欧州委が暫定見解 | 毎日新聞</title>
+      <link>https://mainichi.jp/articles/20261203/k00/00m/030/263000c</link>
+      <pubDate>2026/12/03 23:51</pubDate>
+      <description>Rex is a new terminal built for seamless connectivity between devices, flexibility in your workflow, and speed. Use it to manage and orchestrate complex processes and agent workflows across any device. Programs can restore after restart. You can customize it and script it. All wrapped in a beautiful, native app. Make any machine in the world feel like localhost. Your work runs on more than one mac</description>
+    </item>
+    <item>
+      <title>GitHub - wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</title>
+      <link>https://github.com/wrong-nebula/forma</link>
+      <pubDate>2026/12/03 09:40</pubDate>
+      <description>映像制作に対するAIのアプローチは2つある。1つはAIによる動画生成のみで映像制作を行うという方向性。効果音や音楽もAIで生成し、実際の俳優や声優、音楽家を使うことなく、また撮影機材もなしでどこまで映像作品が製作可能なのか、多くのプロダクションがトライし、実際に多くの商業作品が作られている。 もう1つのアプローチは、人間のクリエイターをAIでサポートするという方向性。制作の中で単純作業や繰り返し作業といった非クリエイティブな作業をAIにまかせることで、人間がクリエイティブに集中できるようにする。これは米Adobeや豪Blackmagic Designなど、編集ソリューション提供会社が業界をリードしてきたところだが、昨今はベンチャーも参入し、いよいよAIアシスタント時代の幕が開けようとしている。 動画生成AIの大手「Kling AI」は、今年10月に新モデル4.0を公開、従来通りプロンプトに</description>
+    </item>
+    <item>
+      <title>AIによって現実になった形式仕様駆動開発 / AI Makes Formal Specification–Driven Development a Reality</title>
+      <link>https://speakerdeck.com/nrslib/ai-makes-formal-specification-driven-development-a-reality</link>
+      <pubDate>2026/12/03 19:57</pubDate>
+      <description>パナソニックホールディングス（HD）は3日、人がカメラを装着して動き回ることで、人の動きそのものや周囲の空間を3Dデータ化する技術を開発したと発表した。工場などで熟練者の作業を人工知能（AI）に学習させるためのデータ取得に活用する。スマートグラスなど人が頭に取り付けたカメラの映像から、体の動きと周囲にあるものの形をデータ化する。従来こうしたデータを取得するには複数のカメラやセンサーが必要だっ</description>
+    </item>
+    <item>
+      <title>アマゾン、グーグル、OpenAIなど8社がそろって米政府の耐量子暗号移行指針を支持</title>
+      <link>https://www.sbbit.jp/article/cont1/188994</link>
+      <pubDate>2026/12/03 15:27</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/e11f8dc1bfa88e7c22ae0e3cd82ae014e57abf81/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2161%2F546%2Fexcel.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Cloudflare CEO「RSA暗号が破られるよりマズいことが起きる」米政府機関の非公開説明とテック大手8社の共同声明にネット騒然「インターネットが壊れる？」</title>
+      <link>https://togetter.com/li/2778225</link>
+      <pubDate>2026/12/03 23:53</pubDate>
+      <description>2026年12月2日、アメリカ国家安全保障局(NSA)が、量子コンピューターによる暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。この呼びかけはどう解釈すべきなのか、そもそもNSAが言う「耐量子暗号」とは一体何を指すのかについて、暗号工学エンジニアが解説しています。 What to Make of the NSA Advisory https://words.filippo.io/nsa-advisory/ 量子コンピューターは、1ビットのデータが同時に0と1の値を取ることができるような量子の特性を利用して、従来のコンピューターでは困難または不可能な計算を行えるコンピューターです。量子コンピューターによって既存の暗号が解かれてしまうという将来の懸念に備えるため、解読に高い耐性を持つ耐量子暗号の開発が進められています。 暗号の方式にもさまざまな種類があります</description>
+    </item>
+    <item>
+      <title>ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る</title>
+      <link>https://gigazine.net/news/20261203-ai2-molmoweb-2/</link>
+      <pubDate>2026/12/03 17:48</pubDate>
+      <description>Anthropicが2000人のClaudeユーザーを対象にした幸福度調査の結果を2026年12月2日に公開しました。AIと幸福度の関連を調査する長期的な研究の第一歩として位置付けられています。 Wellbeing and AI use: a study of 2,000 Claude users \ Anthropic https://www.anthropic.com/research/wellbeing-ai-use 以下のグラフはClaudeユーザー(青)、アメリカ人(赤色)、世界の人々(緑)の生活満足度の自己評価を示したものです。生活満足度を1～10の10段階で自己評価させた場合、Claudeユーザーの評価分布はアメリカ全体や世界全体の調査結果と比べて顕著な違いは確認されませんでした。 2026年3月と2026年9月に同じユーザーに対して「自分の能力の自己評価」を尋ねた結果が以下</description>
+    </item>
+    <item>
+      <title>表面をなぞるだけでは終わらせないAIリサーチのためのスキル、&amp;quot;grove-insight&amp;quot;と&amp;quot;grove-search&amp;quot;を開発しました。</title>
+      <link>https://zenn.dev/holy_fox/articles/016f9efb4eb4d6</link>
+      <pubDate>2026/12/02 22:17</pubDate>
+      <description>AWSとAnthropicは12月2日（米国時間）、AIモデル「Claude」を顧客自身のデータセンター内で実行できる提供形態を発表しました。AWSの「AWS AI Factories」上で、Amazon Bedrockを通じて利用します。Claudeをオンプレミスで提供するのは初めてです。対象は、データを自国内や自社内にとどめる必要がある金融機関、公共機関、規制の厳しい業界の企業です。 仕組みは次のとおりです。顧客はデータセンターの場所と電力を提供します。AWSはそこに、自社開発のAIチップ「Trainium」やNVIDIAのGPU、ネットワーク、ストレージ、データベースを含む専用の設備を設置し、運用まで担います。運用はAWSのリージョンと同じセキュリティ・運用基準に従い、サービスレベル契約の対象です。設備は、その顧客か、顧客が指定した組織（国のAIプログラムに参加する複数の政府機関など</description>
+    </item>
+    <item>
+      <title>Perplexityが自律型AIエージェントによる攻撃の全容を公表、13分で4万8000リクエスト | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/03/5883.html</link>
+      <pubDate>2026/12/03 07:23</pubDate>
+      <description>現地時間の2026年12月2日、Instagramがプラットフォームに投稿されるAI生成コンテンツへのラベル付け方法をアップデートすると発表しました。InstagramはAIであることをラベル付けしていないリアルなAIコンテンツや、そのようなコンテンツを投稿するプロフィールを「おすすめ」に表示しないようにすると発表しています。 InstagramでのAIコンテンツラベル | Instagram for Creators https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content この投稿をInstagramで見る Instagram’s @Creators(@creators)がシェアした投稿 2024年以降、InstagramではクリエイターがAIを使用したことを明ら</description>
+    </item>
+    <item>
+      <title>わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場</title>
+      <link>https://gigazine.net/news/20261203-ai2-dr-tulu-2/</link>
+      <pubDate>2026/12/03 14:31</pubDate>
+      <description>A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. We strongly support the guidance issued⁠(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are wor</description>
+    </item>
+    <item>
+      <title>「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003702/</link>
+      <pubDate>2026/12/03 17:37</pubDate>
+      <description>高市早苗政権の戦略17分野に関する5年間の投資計画案が3日、判明した。政府が支援する投資案件にかかわる建設で人工知能（AI）によるトランスフォーメーション（AX）を要件とする。建設分野の供給力不足が国内投資の重荷となっており、成長の制約解消を急ぐ。政府は来週にも開く日本成長戦略会議で「日本成長戦略実行計画」の原案を公表する。2040年度までの370兆円超の官民投資に向け、集中投資期間である27</description>
+    </item>
+    <item>
+      <title>「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003592/</link>
+      <pubDate>2026/12/03 12:05</pubDate>
+      <description>OpenAIは公式Xアカウントで、両社のチームが新たな合意に向けて尽力し、技術面でも重要な進展があったことで、開発者が日常的に使うツールへのモデル提供を継続できるようになったと説明した。 Grok Buildも公式Xアカウントで、Astraや「GPT-6.2 Sol」を含むGPT-6ファミリーの全モデルが利用可能になると発表した。今後も多様なサードパーティ製モデルに対応し、ユーザーが使うモデルを選べるようにする方針だ。Grok Buildでは、SpaceXの「Grok」に加え、米Anthropicや米Googleのモデル、オープンウェイトモデルも選べる。 Cursorは、米Anysphereが開発するAIコードエディタだ。SpaceXは6月に同社を600億ドルで買収すると発表し、8月に完全子会社化した。 OpenAIは8月28日、Cursorへのモデル提供を11月12日に終了する方針をSp</description>
+    </item>
+    <item>
+      <title>刷ったもんだ！ - 染谷みのる / 第１０１刷　ＡＩと生きる | モーニング・ツー</title>
+      <link>https://comic-days.com/episode/2551460909859039983</link>
+      <pubDate>2026/12/03 15:03</pubDate>
+      <description>本人の同意なく服を脱がせたり児童ポルノを生成したりするAIツールを禁止する法案が、2026年12月2日よりEUで発効されました。ヌード化に特化したツールでなくとも「ヌード化が技術的に可能」というだけで規制の対象になります。 Lead MEPs comment as new EU ban on “nudification” apps takes effect | News | European Parliament https://www.europarl.europa.eu/news/en/press-room/20261127IPR49146/lead-meps-comment-as-new-eu-ban-on-nudification-apps-takes-effect 2026年12月2日以降、同意のない親密な画像・映像や児童性的虐待コンテンツ(CSAM)の生成に使用されるAIツール</description>
+    </item>
+    <item>
+      <title>Netflixが低品質な映像を映画制作レベルの4K・16bit HDR映像に変換するAI「GlowNet」を開発</title>
+      <link>https://gigazine.net/news/20261203-netflix-glownet/</link>
+      <pubDate>2026/12/03 13:42</pubDate>
+      <description>社内のエンジニアリングマネージャ(以下EM)同士でこんな会話をしておもしろかったのでまとめておく。 ソフトウェア開発の現場ではAIによって「生産性100倍！！*1」のような非連続な飛躍が比較的容易に到達可能なものになったと感じる。これはまぁ、AIという手札を使ったらやれる、ということであって現実にそれをやるアイデアをひねり出すのは当然難しいのではあるが。 ただ、これをやるためには、自分たちの常識を疑うとか、既存の敷設されたレールをぶち壊すなどの足元から根こそぎ作り変えるような発想の転換が必要である。しかし我々EMには、自分の仕事としてのマネージメントの基盤でもある常識とかバランスを取るといった生来の枠組みが備わってしまっている。そうしたものが、飛躍の前提として必要な破壊にブレーキをかけてしまうのだ。 このブレーキそのものを破壊するには、頭のネジを外すとかある種の「狂気」のようなものが必要な</description>
+    </item>
+    <item>
+      <title>ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に　モバイルアプリも刷新</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003674/</link>
+      <pubDate>2026/12/03 11:12</pubDate>
+      <description>2026年12月 現在の onishi の今年の仕事を振り返ります。 コンテンツ本部 toitta はてなCMS お話、聞かせてください 組織・基盤開発本部 / 人事部 / ドキュメントチーム 人事部 ドキュメントチーム 取締役 / コーポレート本部 管掌役員 2027年に向けて コンテンツ本部 昨年の 株式会社はてなのコンテンツ本部長になっていました で紹介したとおり、引き続きコンテンツ本部を統括しています。 onishiの管掌範囲も広がる中、それぞれの開発・営業チームが主体となり、お客様の課題への対応や事業の成長に取り組んでもらいました。副本部長・部長・プロデューサー・ディレクターほかメンバーのみなさんに感謝です。 2026年のコンテンツ本部各事業の取り組みを紹介します。 toitta toitta では、インタビュー分析にとどまらず、顧客の声を組織の意思決定に活かすための機能や支援を</description>
+    </item>
+    <item>
+      <title>AI Readyなデータ基盤を目指して 課題解決しながら基盤を築き、磨いてきた軌跡</title>
+      <link>https://speakerdeck.com/nek0128/20261130-findy-ai-ready</link>
+      <pubDate>2026/12/02 15:02</pubDate>
+      <description>【修正履歴：2026年12月3日17時40分　18歳以上が提供対象であることを明記し、タイトルと本文の一部表現を修正しました】 米OpenAIは12月2日（現地時間）、常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。同社は11月にPlusプランの一部ユーザー向けにdotsの提供を開始していた。</description>
+    </item>
+    <item>
+      <title>2027年、AI をどう捉えるか</title>
+      <link>https://zenn.dev/google_cloud_jp/articles/how-to-think-about-ai-in-2027</link>
+      <pubDate>2026/12/02 20:13</pubDate>
+      <description>NTTデータは、COBOLなどで開発されたレガシーシステムを生成AI（人工知能）を使ってモダナイズするサービス「クリーンモダナイゼーション」を提供開始した。AIで既存システムの業務仕様を復元し、保守しやすい構造へ再設計したうえでJavaアプリケーションを生成する。NTTデータAI事業本部の岡田譲二AIテクノロジー事業部部長は「ゴールはJava化ではない。その後も変化し続けられる『可変状態』を作ることが重要」と狙いを話す。アプリ以外にも、インフラや運用プロセス、組織体制のモダナイゼーションも支援する。2026年11月17日に発表した。 AIでレガシーシステムをリビルド 同サービスの最大の特徴は、アプリケーション領域においてAIがレガシーシステムのCOBOLコードや設計書からシステムを再設計し、それを元にJavaに書き換える「リビルド」方式を採ることだ。COBOLをそのままJavaへ単純変換す</description>
+    </item>
+    <item>
+      <title>Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える</title>
+      <link>https://gigazine.net/news/20261203-gemini-4-live-translate/</link>
+      <pubDate>2026/12/03 12:49</pubDate>
+      <description>Amazon Web Services(AWS)が2026年12月2日、AnthropicとOpenAIのAIモデルを顧客自身のデータセンター内で実行できるようになったと発表しました。AWSがAI向けの専用インフラを構築・運用するサービス「AWS AI Factories」を通じて提供されるもので、厳しい法規制やセキュリティ要件を抱える企業や政府機関でも、機密情報を外部に送信することなく最先端のAIモデルを活用できます。 AWS and Anthropic bring Claude on-premises via AI Factories https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents Run Claude on premises via AWS AI Factorie</description>
+    </item>
+    <item>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
+      <pubDate>2026/12/03 12:51</pubDate>
+      <description>作成: 2026-11-23（公開版 v1、Tip 1〜103 を収録） 更新: 2026-12-02（公開版 v1.1、Tip 104〜156 を追加して全156件に） 公開版は、正本（非公開の作業版）から個人が特定される情報や環境固有の値を除いて公開用に整えたもの。更新は節目ごとにまとめて行う 出典は原則として公開ポスト。Tip 48・81・84・85・107 は出典が公開ポストではなく Niratama の実践記録で、その旨を各 Tip に明記して収録した このまとめでは、出典ポストの著者を「筆者」、まとめの作成者を「Niratama」と書き分ける。各 Tip には、Niratama が自分の環境でその Tip を実際にどう扱っているか（採用・見送り・保留とその理由や、運用で得た注意点）を一般化した「Niratamaの環境での扱い」を付けた。個人名・メールアドレス・ドメイン名・具体的</description>
+    </item>
+    <item>
+      <title>【やじうまミニレビュー】 Alexa+の実力をEcho Timeで検証。強力なAmazon連携、AIは成長に期待</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161387.html</link>
+      <pubDate>2026/12/03 06:15</pubDate>
+      <description>概要 管理職の仕事には、メンバーの提出物が漏れなく出しているか確認し、必要に応じてリマインドすることもあると思います。 これ自体は必要な動きですが、確認やリマインド自体は新しい価値を生んではいません。 しかし、管理職としての管理責任からいって、完全に放っておくわけにもいきません。 「提出物くらいちゃんと出すのが社会人の務め」というのは正論ですが、人間誰だって忘れることくらいあります。 というわけで、AIを使って提出物の確認やリマインドをはじめとした「やらないといけないけど、やっても価値があるわけではない仕事」を減らすことを考えます。 対象読者 メンバーの提出物の確認やリマインドに時間を取られている管理職 組織の定型的な仕事をAIで見直したい人 最初にまとめ 管理表への転記や一斉リマインドは、管理のための仕事を増やすことがあるのでオススメしない 仕事のきっかけから申請、報告までを一連の流れと</description>
+    </item>
+    <item>
+      <title>Run Claude on premises via AWS AI Factories</title>
+      <link>https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</link>
+      <pubDate>2026/12/03 09:10</pubDate>
+      <description>同日、米国家サイバー長官室（ONCD）、NSA、米サイバーセキュリティ・インフラセキュリティ庁（CISA）は共同声明を発表。英国家サイバーセキュリティセンター（NCSC）も移行を急ぐよう促した。 耐量子暗号は、将来の量子コンピュータでも解読が困難とされる暗号方式の総称だ。現在広く使われている公開鍵暗号の多くは、高性能な量子コンピュータが実現すれば破られる恐れがあり、各国で移行の準備が進んでいる。 NSAは勧告の背景として、最先端のAI（声明では「SI」と表現）を開発する企業が、現在使われている一部の暗号システムの安全性に影響する研究成果を米政府に開示したことを挙げた。また、攻撃者は将来の解読に備え、暗号化されたデータを既に収集していると指摘した。 NSAは、国家安全保障向け暗号アルゴリズム群「CNSA 2.0」の導入を優先し、既存システムで使われている暗号方式の洗い出しや、調達要件の見直し</description>
+    </item>
+    <item>
+      <title>開栓で訪問したお客さんのビルトインコンロが点火せず、20年以上前のコンロで修理不可…取替の見積りの話になりお客さんがAIで調べた結果、ウチのコンロはボッタクリ扱いに</title>
+      <link>https://togetter.com/li/2777975</link>
+      <pubDate>2026/12/03 09:52</pubDate>
+      <description>Gemini 4 Liveの大きな改善点は応答速度だ。音声での応答を開始するまでの時間は、従来の1秒超から0.39秒と、3分の1以下に短縮した。複数の手順が必要な依頼でも、まずユーザーに返事をし、バックグラウンドでツールの呼び出しなどを並行して処理することで、会話の流れを維持できるという。 開発者はタスクの難易度に応じて思考レベルを調整できる。音声エージェントのタスク遂行能力を測るベンチマーク「Tau Voice v2」のスコアは、思考レベルを高く設定した場合、79.6％と、Gemini 3.8 Liveの65.1％を上回った。 カメラや画面共有の映像をリアルタイムで分析し、状況の変化に応じて、ユーザーからの問い掛けがなくてもモデルが自発的に話し掛ける「プロアクティブビデオ」機能も追加した。開発者は「Google AI Studio」の設定で有効にでき、「Gemini Live API」で</description>
+    </item>
+    <item>
+      <title>OpenAI、常時稼働AIエージェント「dots」をChatGPT Plusに開放　機能も強化</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2161413.html</link>
+      <pubDate>2026/12/03 07:56</pubDate>
+      <description>こんにちは。SmartHRで学習管理機能の開発を担当しているronです。 この記事では、私たちのチームにおけるAI駆動開発の変化を、2つの期間に分けて振り返ります。一つは2025年10月から2026年10月中旬にかけての約1年間で、もう一つは2026年10月下旬からの約1か月間です。 1年かけて緩やかに伸びてきた開発指標が、この1か月で非連続に跳ね上がりました。その要因となった「開発プロセスの徹底的な自動化」と「要件定義工程への越境」、2つに共通する「制御の反転」、そしてそれを支えた摩擦への向き合い方と組織の土壌について書きます。 この記事の構成は次のとおりです。 対象のチーム —— 学習管理機能の開発体制 成果 —— ベロシティは5倍に、リリースも大幅に高速化 最初の1年間 —— スキルを整備し、緩やかに速度が上がった 2026年10月下旬からの非連続な変化 —— 自動化と越境、2つの転</description>
+    </item>
+    <item>
+      <title>ソニーは「プロ文系」、NECは「異動できる人」を重宝　AI時代に必須な“小さな学び直し”</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/03/news017.html</link>
+      <pubDate>2026/12/03 07:34</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
   </channel>
 </rss>
