@@ -279888,5 +279888,221 @@ June 6, 2026</description>
       <pubDate>2026/12/01 10:46</pubDate>
       <description>※本記事にはアフィリエイトリンク（PR）が含まれます。 ※本記事は個人の実践記録であり、医療アドバイスではありません。疾患のある方、服薬中の方は、サプリメントの導入前に医師・薬剤師にご相談ください。 人生で最も劇的だった体質改善はまさかのサプリメント服用でした。本記事では、私の人生を最も変えた（しかも非常に簡単に）プロセスについて紹介しています。 「歳を取ると体調が完璧な日の方が少ない」 なんだかよく聞くフレーズでその通りだなと、自分の不調はあるものとして付き合っていくものだとさえ考えていました。 しかし本プロセスの実行後には月に1度あるかないか分からなかった「絶好調だぜ！」と感じられる日が連続し、まるで10年以上も若返ったような感覚でした。私はあまりの体質改善具合に感動して、友人知人におススメしまくっていたのですが、そろそろ口頭で説明するのも飽きてきました。 そして慢性的な体調不良に悩ん</description>
     </item>
+    <item>
+      <title>AIエージェントのセッション履歴が長くなると性能が低下する「コンテキスト腐敗」とは？</title>
+      <link>https://gigazine.net/news/20261204-ai-agent-context-rot/</link>
+      <pubDate>2026/12/04 08:00</pubDate>
+      <description>ルネサスエレクトロニクスはシャープの液晶パネル生産を担った亀山第2工場（三重県亀山市）を買収する方針を固めた。買収額は700億円前後とみられる。人工知能（AI）向けに需要が伸びる幅広い半導体の供給拠点へと転換する。シャープ亀山工場は「世界の亀山モデル」と呼ばれた液晶テレビを生産していた。10月末に操業を停止し、巨大なクリーンルームを持つ工場建屋の活用方法が焦点になっていた。今回の売却でシャー</description>
+    </item>
+    <item>
+      <title>MiniMax-M4/docs/MiniMax_M4_Technical_Report.pdf at main · MiniMax-AI/MiniMax-M4</title>
+      <link>https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf</link>
+      <pubDate>2026/12/04 07:36</pubDate>
+      <description>映像制作に対するAIのアプローチは2つある。1つはAIによる動画生成のみで映像制作を行うという方向性。効果音や音楽もAIで生成し、実際の俳優や声優、音楽家を使うことなく、また撮影機材もなしでどこまで映像作品が製作可能なのか、多くのプロダクションがトライし、実際に多くの商業作品が作られている。 もう1つのアプローチは、人間のクリエイターをAIでサポートするという方向性。制作の中で単純作業や繰り返し作業といった非クリエイティブな作業をAIにまかせることで、人間がクリエイティブに集中できるようにする。これは米Adobeや豪Blackmagic Designなど、編集ソリューション提供会社が業界をリードしてきたところだが、昨今はベンチャーも参入し、いよいよAIアシスタント時代の幕が開けようとしている。 動画生成AIの大手「Kling AI」は、今年10月に新モデル4.0を公開、従来通りプロンプトに</description>
+    </item>
+    <item>
+      <title>パナソニックHD、カメラ装着者の動きデータ化　AIの作業学習に活用 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUF0355L0T01C26A2000000/</link>
+      <pubDate>2026/12/04 00:50</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/e11f8dc1bfa88e7c22ae0e3cd82ae014e57abf81/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2161%2F546%2Fexcel.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>アマゾン、グーグル、OpenAIなど8社がそろって米政府の耐量子暗号移行指針を支持（ビジネス＋IT） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966</link>
+      <pubDate>2026/12/03 17:27</pubDate>
+      <description>OpenAI @OpenAI Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration</description>
+    </item>
+    <item>
+      <title>NSAによる耐量子暗号への移行勧告は一体何を意味するのか？</title>
+      <link>https://gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/</link>
+      <pubDate>2026/12/03 19:24</pubDate>
+      <description>アメリカのアレン人工知能研究所(Ai2)が、ウェブサイトの画面を読み取って人間と同じようにブラウザを操作するAIエージェント「MolmoWeb 2」を発表しました。実際のウェブサイトを操作しながら学習することで従来よりも複雑なタスクをこなせるようになったほか、モデルの重みや学習データ、学習用のコードなども公開されています。 Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning | Ai2 https://allenai.org/blog/molmoweb2 Ai2は2026年3月、ブラウザのスクリーンショットを基にウェブサイトを操作するAIエージェント「MolmoWeb」を公開しました。MolmoWebは人間が目にする画面からボタンや入力欄の位置を把握し、クリックやテキスト入</description>
+    </item>
+    <item>
+      <title>AnthropicがAIユーザーの幸福度を調査した結果を公開、自分からAI使用に至ったユーザーは幸福度が高い</title>
+      <link>https://gigazine.net/news/20261203-anthropic-ai-wellbeing/</link>
+      <pubDate>2026/12/03 17:47</pubDate>
+      <description>表面をなぞるだけでは終わらせないAIリサーチのためのスキル、&amp;quot;grove-insight&amp;quot;と&amp;quot;grove-search&amp;quot;を開発しました。 はじめに 最近、ディープリサーチを使っていますか？ 一時期あれだけ話題になったAIのディープリサーチですが、自分の実感では今は廃れてしまい、ほとんど誰も使っていません。何度か試して「表面をさっとなでただけの結果しか返ってこない」と感じ、離れてしまった人が多いように思います。（それに普通に使用するモデルも十分に強いですし...） それでも、情報の奥にある一次資料や本当に強い選択肢まで見る必要は今も変わっていません。多くの人は、浅さの原因がやり方にあることに気づいていないか、そもそもAI自体の限界だと受け止めている節があります。 しかし、原因はAIの限界ではなく、やり方にある主に2つの問題です。その2つを解決するために、今回 grove-search（グロー</description>
+    </item>
+    <item>
+      <title>AI生成のリアルな画像をInstagramが規制対象に、「AIラベル付けがないリアルなAIコンテンツ」はおすすめに表示されなくなる</title>
+      <link>https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/</link>
+      <pubDate>2026/12/03 14:49</pubDate>
+      <description>アメリカの非営利AI研究機関であるアレン人工知能研究所(Ai2)が2026年12月1日にディープリサーチ向けのオープンなAIモデル「DR Tulu 2」を発表しました。わずか40億パラメーターながら約100倍のパラメーターを備えた大型AIモデルに匹敵する調査能力を有しており、学習時の検索コストも大幅に削減されています。 Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments | Ai2 https://allenai.org/blog/dr-tulu2 ChatGPTやGeminiなどのAIサービスには、ユーザーから与えられた質問に基づいてウェブ検索を繰り返し、複数の情報源から得た情報をまとめてレポートを作成する「ディープリサーチ」と呼ばれる機能が搭載されていま</description>
+    </item>
+    <item>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://openai.com/index/joint-statement-post-quantum-cryptography/</link>
+      <pubDate>2026/12/03 16:58</pubDate>
+      <description>8社が支持を示した勧告は、米国家サイバー長官室（ONCD）、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CISA）の3機関が共同声明として出したもの。 米企業が開発した最先端AIモデルにより、未解決だった高度な数学問題の一部が解かれ、現在使われている一部の暗号技術の安全性に影響を与える発見が報告されたことなどを受けた勧告だ。 勧告では、AIの進歩が「すぐに広く脅威になるわけではない」としながらも、官民が協力してサイバーセキュリティ能力を迅速に強化する必要があると指摘している。 米国家安全保障局（NSA）単独でも2日、耐量子暗号への移行をただちに加速するよう、国家安全保障システムの所有者・運用者・ベンダーに対して勧告を出している。 「耐AI暗号と呼ぶ方が適切かもしれない」CloudflareのCEO 米Cloudflareのマシュー・プリンスCEOはXで声明を</description>
+    </item>
+    <item>
+      <title>政府投資案件の建設「AI活用」要件、4.8万人分を省力化　成長戦略計画 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUA035NJ0T01C26A2000000/</link>
+      <pubDate>2026/12/03 17:40</pubDate>
+      <description>分析の結果、個人が自分の裁量でコントロールできる領域では、AIへの委任が機能していた。文書作成やプログラミングの時間が圧縮される「作業時間の短縮」、AIにまずたたき台を作らせて人間が評価・修正に回る「作業順序の逆転」、浮いた時間を高度な設計業務や休息へと振り向ける「時間の再配分」が見られた。 一方で、会議のスケジュールや取引先の納期、労働契約など、他者や組織と共有する制度的なリズムまではAIで動かせないことも判明した。 業務が早く終わるとさらなる仕事を詰め込まれるため、AIの使用を隠す労働者が他社にいるという話も、回答者の1人から伝聞として語られている。 さらに、時間を節約するためのAIが、新たな時間的コストを生んでいるという逆説も浮き彫りになった。プロンプト技術の習得や次々と登場する新ツールの把握に加え、最も多くの回答者に共通していたのが、AIの出力結果を精査する検証作業だった。 コード</description>
+    </item>
+    <item>
+      <title>OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003683/</link>
+      <pubDate>2026/12/03 13:22</pubDate>
+      <description>（CNN） 米歌手テイラー・スウィフトは、世間に自分のことを誤解されても構わないと言い切る。しかしそうした誤解が人工知能（AI）に助長されることを許すつもりはない。 米芸能誌ハリウッド・レポーターに掲載された女優ジュリア・ロバーツとの対談には、スウィフトのそんな思いが表れていた。人前に出る仕事と私生活とのバランスを取るという難題に向き合ってきた2人は「プライバシーのプリンセス」ともいえる存在だ。 「自分の音楽をAIや他人による不正利用から守るためにはどんなことでもする」。AIをどう見ているかとロバーツから尋ねられ、スウィフトはそう語った。「私たちは自分の音楽や声、コミュニケーションの取り方、そして言ってもいない言葉を守る方法を模索し続けなければならない」 スウィフトは今年に入り、音声2本と画像1本について商標登録を出願した。弁護士によれば、AIが投げかける脅威から守ることが目的だった。過去</description>
+    </item>
+    <item>
+      <title>「AIヌード化アプリ」に対するEUの新禁止措置が発効される</title>
+      <link>https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/</link>
+      <pubDate>2026/12/03 14:19</pubDate>
+      <description>Netflixが、低品質な画像や映像を映画制作に利用できる高品質なHDR素材に変換するAIモデル「GlowNet」を開発しました。GlowNetは圧縮によって生じたノイズの除去や4Kへのアップスケーリング、8bitから16bitへの変換、ダイナミックレンジと色域の拡張を一括で実行できるもので、すでに一部の映像制作現場で試験導入が進められています。 How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet | by Netflix Technology Blog | Dec, 2026 | Netflix TechBlog https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hd</description>
+    </item>
+    <item>
+      <title>生産性を100倍にするために足りないのは狂気である - だいくしー(@daiksy)のはてなブログ</title>
+      <link>https://daiksy.hatenablog.jp/entry/2026/12/03/151916</link>
+      <pubDate>2026/12/03 15:34</pubDate>
+      <description>米OpenAIは12月2日（現地時間）、AIアシスタント「ChatGPT」の常駐型AIエージェント「dots」の提供対象を、日本を含む世界の「Plus」（月額20ドル）ユーザーに拡大すると発表した。対象は18歳以上で、同日から順次提供する。併せて、各プランの提供地域を欧州経済領域（EEA）、英国、スイスにも広げる。 dotsは、同社が9月29日に発表したAIエージェント機能だ。当初は「Pro」と「Business Premium」などの上位プラン向けに提供していた。通常のChatGPTがユーザーからの指示に応じて回答するのに対し、dotsは会話していない間もバックグラウンドで作業を続け、必要に応じて自発的にユーザーに連絡する。専用のクラウドコンピュータとブラウザを持ち、ユーザーが接続したメールやカレンダーなどの外部サービスも利用できる。 例えば、購入した商品の値下がりを検知し、販売店の価格</description>
+    </item>
+    <item>
+      <title>AIが暗号の安全性を揺るがす発見、米政府が認める　耐量子暗号への移行急ぐ　テック8社も支持</title>
+      <link>https://japan.cnet.com/article/35255768/</link>
+      <pubDate>2026/12/03 14:52</pubDate>
+      <description>by Open Grid Scheduler / Grid Engine NVIDIAのジェンスン・フアンCEOが、これまで長らく否定してきた「NVIDIA製のAIチップが中国に横流しされた件」を、ついに認めました。 Top Five Takeaways From Jensen Huang&amp;#39;s Transcribed Interview With The House Foreign Affairs Committee | Republican Foreign Affairs Committee https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-commi</description>
+    </item>
+    <item>
+      <title>OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/</link>
+      <pubDate>2026/12/03 10:28</pubDate>
+      <description>Google Cloud Japan Advent Calendar 2026 の 1 日目の記事です！まずは 1 日目ということで、ちょっと肩の力を抜いて「2027年、AI をどう捉えるか」というテーマで、今の自分が感じていることを書いてみたいと思います。 ※この記事の内容は筆者個人の見解であり、所属組織の公式見解を代表するものではありません。 これまで AI は「L7 / L8」として捉えられていた ネットワークの話をするときによく出てくる OSI 参照モデルに例えるなら、これまでの生成 AI は完全に L7（アプリケーション層）〜なんなら L8（人間と対話する魔法のレイヤー） として捉えられてきました。 「チャット画面を開いて、すごいモデルに話しかける」のが AI 活用の主役だったわけです。 だからこそ、ここ数年はみんなめちゃくちゃモデルを比較していました。「A 社の新モデルがベンチ</description>
+    </item>
+    <item>
+      <title>NTTデータ、AIでCOBOLをJavaにリビルド　「可変状態」の保持が重要</title>
+      <link>https://xtech.nikkei.com/atcl/nxt/column/18/00001/12205/</link>
+      <pubDate>2026/12/03 10:00</pubDate>
+      <description>Googleがリアルタイムでユーザーと会話できる音声会話AI「Gemini 4 Live」と、リアルタイムで音声を翻訳可能な通訳AI「Gemini 4 Live Translate」をリリースしました。 Gemini 4 Live &amp;amp; Gemini 4 Live Translate: Real-time AI https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ Gemini 4 Liveはユーザーの発話に続いて自然に応答できる音声会話AIです。応答の速さを大きな特徴としており、2026年9月に登場した「Gemini 3.8 Live」と比べて最初の音声認識までの時間が3分の1に短縮されているとのこと。 各種音声会話AIの「</description>
+    </item>
+    <item>
+      <title>AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に</title>
+      <link>https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/</link>
+      <pubDate>2026/12/03 12:34</pubDate>
+      <description>A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organiza</description>
+    </item>
+    <item>
+      <title>AI時代に大学は必要だ｜Pogo / gmoriki</title>
+      <link>https://note.com/pogohopper8/n/n3374ae2d8a7c</link>
+      <pubDate>2026/12/03 09:02</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/3afe398317fc3bd6f16df56af522d072d3ea0853/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2161%2F387%2Fecho_01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AIエージェントと34,039サイトを調査した裏側 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/technology/88109/</link>
+      <pubDate>2026/12/03 07:28</pubDate>
+      <description>概要 管理職の仕事には、メンバーの提出物が漏れなく出しているか確認し、必要に応じてリマインドすることもあると思います。 これ自体は必要な動きですが、確認やリマインド自体は新しい価値を生んではいません。 しかし、管理職としての管理責任からいって、完全に放っておくわけにもいきません。 「提出物くらいちゃんと出すのが社会人の務め」というのは正論ですが、人間誰だって忘れることくらいあります。 というわけで、AIを使って提出物の確認やリマインドをはじめとした「やらないといけないけど、やっても価値があるわけではない仕事」を減らすことを考えます。 対象読者 メンバーの提出物の確認やリマインドに時間を取られている管理職 組織の定型的な仕事をAIで見直したい人 最初にまとめ 管理表への転記や一斉リマインドは、管理のための仕事を増やすことがあるのでオススメしない 仕事のきっかけから申請、報告までを一連の流れと</description>
+    </item>
+    <item>
+      <title>AI時代に担当領域を越えて学んだこと。モバイルアプリエンジニアのバックエンド開発への挑戦 - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261203</link>
+      <pubDate>2026/12/03 11:16</pubDate>
+      <description>Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS. Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security</description>
+    </item>
+    <item>
+      <title>米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告　AIによる暗号研究の進展受け</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/03/2000003670/</link>
+      <pubDate>2026/12/03 10:08</pubDate>
+      <description>まっちゃん @wdntqd3937 今日、開栓で訪問したお客さんのビルトインコンロ（天板75cm）が点火しなかった。 20年以上前のコンロで修理不可、取替の話になったけど突如お客さんがAIに聞いて調べた結果が天板75cmの同サイズで工事費込みで8〜10万円と導き出され、ウチのコンロはめでたくボッタクリ扱いされました。 おしまい。 2026-12-02 21:47:28</description>
+    </item>
+    <item>
+      <title>NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+      <pubDate>2026/12/03 02:38</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/9f7845f1c50483206ce1dd5adb69a00825e557c2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2161%2F413%2Fd02.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AI駆動開発で、ベロシティは1年かけて2倍、そこから1か月で5倍に —— 開発プロセスの自動化と、要件定義工程への越境 - SmartHR Tech Blog</title>
+      <link>https://tech.smarthr.jp/entry/2026/12/02/170145</link>
+      <pubDate>2026/12/03 07:25</pubDate>
+      <description>ソニーは「プロ文系」、NECは「異動できる人」を重宝　AI時代に必須な“小さな学び直し”（1/6 ページ） 会社の号令でPythonのeラーニングを完走し、データ分析の資格まで取った。なのに研修を終えた翌週、自分の机の上の仕事は何ひとつ変わっていない──。 学んだスキルを使う場もなければ、部署も役割も以前のまま。結局、研修は「受講済み」のスタンプが押されて終わる。政府が「人への投資」に1兆円を投じると打ち出してから数年、リスキリングに熱心な企業ほど、現場ではそんな“リスキリング疲れ”が広がっている。 なぜ多くの企業で学び直しが空回りするのか。筆者がパーソル総合研究所の柿内秀賢氏、パーソルイノベーションの清水さやか氏と共同で、ソニーとNECグループの人材・経営戦略の責任者に話を聞いたところ、意外な共通点が浮かび上がった。両社とも「全社員を優れたAI人材にしよう」とは考えていなかったのである。</description>
+    </item>
+    <item>
+      <title>フィジカルAIに「結局、何を任せたらいい？」　デモに惑わされず、本質を見抜け</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/03/news032.html</link>
+      <pubDate>2026/12/03 07:34</pubDate>
+      <description>Sakana AIは12月2日、公式のAIチャットアプリ「Sakana AIアプリ」をApp StoreとGoogle Playで公開した。3月からWebで提供している「Sakana Chat」をアプリとして使えるようにした。無料で利用でき、より多く使いたいユーザー向けに有料プランも今後提供予定という。 選べるAIモデルは、日本語と日本の文脈になじむとうたう「Sakana Namazu」と、タスクに合わせて複数のモデルを選んで回答する「Sakana Fugu Max」の2種類。Web検索の他、PDFやWord／Excelファイル、画像などを添付しての要約・分析、コードの実行、レポートやスライドの作成にも対応する。新しいモデルも搭載していく予定で、発表を控える「Sakana Sawara」などを挙げている。 アプリは日本、米国、カナダ、オーストラリア、ニュージーランド、台湾、韓国、シンガポー</description>
+    </item>
+    <item>
+      <title>【ホラー】VRChatをやってもいないのにBOOTHにVRChat対応AI商品を出したら…｜せちろー</title>
+      <link>https://note.com/sechiro_vrc/n/nd2d0aef07cfc</link>
+      <pubDate>2026/12/02 22:32</pubDate>
+      <description>最近、「本文組版」という作業をAIにかなりの部分まで任せられることがわかった。 ようは紙の本のページの上に文字をきれいにレイアウトしていく作業のことだ。 こちらで作った見本レイアウトとある程度の方針、原稿データを渡せば、それに合わせてAIがルールを読み取り、残りのページを組んでくれる。おかしな箇所があればチャットで指摘して直してもらうこともできる。 AIがパソコン上のソフトを動かせること自体は知っていた。動画編集などに使われているのも目にしていた（実際にショート動画を編集させたこともある）。ただ、なぜかInDesignだけは難しいのではと感じていたのだった。 日本語の本文組版は設定が細かいし……みたいに理由付けはいろいろできるけれど、単純に、自分がここ10年ほどやっている仕事がそのままAIに代替可能であるとはなかなか信じがたかった（そんな思い込みがあった）のだと思う。これだけAIをよく使っ</description>
+    </item>
+    <item>
+      <title>Bringing dots to more people in ChatGPT | OpenAI</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/</link>
+      <pubDate>2026/12/03 00:36</pubDate>
+      <description>ソフトウェアエンジニアでありブロガーとしても活動するサイモン・ウィリソン氏が、「大規模言語モデル(LLM)が出力するコード駆動型AIイラスト(ベクター画像)は、専用の画像生成モデルが出力するラスター画像(ビットマップ画像)より有用だ」とブログで主張しました。 Code-driven AI illustrations are more useful than images from dedicated image models https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ ウィリソン氏は2026年後半にリリースされた最先端LLMの興味深い傾向として、従来のモデルに比べて「視覚的推論と創造的なデザイン能力」が向上している点を挙げています。LLMは基本的にテキストを出力するモデルですが、最先端LLMでは2D</description>
+    </item>
+    <item>
+      <title>野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開</title>
+      <link>https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html</link>
+      <pubDate>2026/12/03 00:01</pubDate>
+      <description>この記事の内容 ・「AI 壁打ち」は、平凡を生みだす最悪の方法です。ひとの偏った意見、認識のズレ、本当に書きたかった事が容易に削られるからです。 ・合理性の果てにひとの意見は残りません。AI に意見を求めると、内容が一般化されて、最初は思いついてもいなかったことを書かされます。 ・AI に推敲させた記事は、いい感じに見えるかもしれません。しかし、既存にいいかえただけの言葉の遊戯に過ぎず、外見はきれいでも中身は腐っています。 ・たまには間違えたことを書いたっていいのです。「土下座」をできることが、ひとが AI に勝っている点なのですから。 ようするに、以下をするとクソつまらない記事になるって話です。 AI と壁打ちする AI に推敲させる 「知りもしない情報」を書いてしまう AI に書かせるとは、どういうことか。 私は、壁打ちを含め、自分が思いついてもいなかったことを AI に出させて、それ</description>
+    </item>
+    <item>
+      <title>候補となる治療法に対する細胞の反応を予測するオープンウェイトAIモデル「CellGemma」をGoogle DeepMindがリリース、甲状腺がん細胞の除去に成功</title>
+      <link>https://gigazine.net/news/20261202-google-deepmind-cellgemma/</link>
+      <pubDate>2026/12/02 16:03</pubDate>
+      <description>Amazonのクラウドコンピューティングサービス「AWS」が、AIエージェントの行動を全て監視して規範を逸脱した動作を抑制するサービス「AWS Greenlight」を発表しました。 AWS Greenlight lets organizations trust AI with complex work https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents AWS Greenlight - Trust agents for your most complex tasks - YouTube AWS Greenlight Uses Formal Logic to Constrain AI Agents - IEEE Spectrum https://spectrum.ieee.org</description>
+    </item>
+    <item>
+      <title>Sakana AI</title>
+      <link>https://sakana.ai/sakana-ai-app/</link>
+      <pubDate>2026/12/02 11:04</pubDate>
+      <description>NVIDIAが宇宙空間でAIの演算処理を行うためのプラットフォーム「NVIDIA Space Computing」を2026年12月1日に発表しました。プラットフォームの中核となる「NVIDIA Kyber Galaxy」はSpaceXと共同で設計されたもので、AIコンピューティングシステム「Vera Rubin NVL72」を宇宙空間で運用できるようにしたものです。 Space Computing: On-Orbit AI &amp;amp; Accelerated Computing | NVIDIA https://www.nvidia.com/en-us/edge-computing/space-computing/ NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX | NVID</description>
+    </item>
+    <item>
+      <title>無料のOSSオフィス「ibisOffice」がMCP対応、ClaudeからWord・Excel・PowerPointを直接編集　PDFや法令XMLの閲覧も | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/02/5870.html</link>
+      <pubDate>2026/12/02 11:46</pubDate>
+      <description>NVIDIAがアメリカで現地時間の2026年12月1日に開催した「GTC Washington, D.C.」で、最先端のオープンウェイトAIモデル「NVIDIA Nemotron 4 Super」を発表しました。さらに、AIエージェントの意思決定に特化した「NVIDIA Nemotron 3.5 Decision」や表形式のデータから予測を行う「NVIDIA Kumo」の新モデルなど、企業が自社の環境で実行できるAIモデルを続々と発表しています。 NVIDIA Open Models Advance Frontier for Enterprises and Industries | NVIDIA Newsroom https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-an</description>
+    </item>
+    <item>
+      <title>アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった</title>
+      <link>https://wirelesswire.jp/2026/12/95023/</link>
+      <pubDate>2026/12/02 16:37</pubDate>
+      <description>こんにちはmacopyです。この記事は面白法人グループAdvent Calendar 2026 1日目の記事です。 さて、ここ1年の出来事としてはコーディングエージェントの一般化が挙げられるかと思います。その結果、ITエンジニア以外でもAIを使えば簡単にWebアプリを作れる時代になりました。 私はこのようなAIに作らせた社内向けのWebアプリをカヤック社内および面白法人グループ内で共有できるサイト「ZAP ROOM」を開発・運営しています。運営を始めて1年が経ったので、作った経緯と、ZAP ROOMが持っている機能のうちいくつかを紹介します。 ZAP ROOMとは ZAP ROOM を作った経緯 Gemini Canvas で作ったものを置く場所がほしかった AI時代にシャドウITが発生しやすくなっているのを防ぎたい ZAP ROOMの実装ポリシー 人がZAP ROOMの機能を知らなくても</description>
+    </item>
+    <item>
+      <title>「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/02/2000003598/</link>
+      <pubDate>2026/12/02 12:15</pubDate>
+      <description>【12月2日 AFP】米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO、63）は1日、米下院による非公開の聴取に臨む際、中国のスパイである疑いが持たれている女性との不倫関係で機密情報を漏らしたとは考えていないと述べた。 トレードマークの丈の短い革ジャンではなく、スーツにネクタイ姿のフアン氏は、記者団をかき分けて連邦議会議事堂に入り、飛び交う質問には答えなかった。 だが、非公開の聴取に先立って公表された議員向けの冒頭陳述で、フアン氏は、中国のスパイである疑いが持たれているアリス・フアン氏との不倫関係で米国の安全保障上の利益を損なってはいないと強調した。 「エヌビディアやその他の事柄について、機微情報や機密情報を提供したことは一度もないと考えている」と述べ、アリス氏が「中国の情報機関の協力者やスパイだとは考えていなかった」と付け加えた。 また、エヌビディアが故意に最先端技術を</description>
+    </item>
+    <item>
+      <title>AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/02/2000003599/</link>
+      <pubDate>2026/12/02 12:20</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/38c521c585c4305476af257472e890c65d2b271b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2161%2F064%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>【ミニレビュー】視界に情報がある生活　スマートグラス「Even G2」を7カ月使ってみた</title>
+      <link>https://www.watch.impress.co.jp/docs/review/minireview/2159130.html</link>
+      <pubDate>2026/12/02 12:43</pubDate>
+      <description>はじめに Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。 そこで、.claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。マップは、機能を呼ぶ言葉とファイルの場所を並べた Markdown の表です。 設計書から名前の推測しにくい機能では、マップなしでファイルの特定にツール呼び出し 7 回・約 25 秒かかりました。マップを置くと、2 回・約 8 秒で正しいファイルにたどり着いています（どちらも 5 回の中央値）。 ここでいう設計書は、日本語の機能名を決めている仕様書や企画書です。名前は、コード上のファイル名やクラス名を指します。 計測では、7 種類の依頼を比べています。マップに正しく載っている 5 種類でも、中央値は 4 回・12.9 秒から 3 回・9.4 秒に縮み</description>
+    </item>
+    <item>
+      <title>通学流出入マップ</title>
+      <link>https://school-commuter-flow-map.idoajob.chatgpt.site/</link>
+      <pubDate>2026/12/02 13:55</pubDate>
+      <description>こんにちは。志柿です。 Hacker Newsというサイトがあります。シリコンバレーのスタートアップ・インキュベーターY Combinatorが運営する掲示板で、テクノロジー・科学・教育などの記事が投稿され、エンジニアや研究者が議論する場所です。英語圏のIT・アカデミア界隈では最も影響力のあるフォーラムの一つ。 そのHacker Newsで、「AI Is Destroying the University and Learning Itself」という記事が話題になっていました。サンフランシスコ州立大学のRonald Purser教授がCurrent Affairs誌に寄稿したもので、AIが大学教育を壊している、学生は存在しない文献を引用し、大学は「最適化」の名のもとに学びを犠牲にしている、という主張です。 コメント欄は大荒れで、「学生を信頼しろ」「AIに対応できない大学は大学を名乗る資格</description>
+    </item>
   </channel>
 </rss>
