@@ -280592,5 +280592,95 @@ June 6, 2026</description>
       <pubDate>2026/12/03 07:59</pubDate>
       <description>Perplexityは公式ブログで、2026年10月下旬から11月上旬にかけて、LLMで動く自律型のエージェントが同社のインフラを攻撃したと公表しました。攻撃者の狙いは、Amazon Bedrock経由で最新世代のAIモデルを呼び出せるクラウドの認証情報でした。同社は、内部サービス、顧客の非公開データ、プラットフォームの秘密情報のいずれにも攻撃者は到達しなかったと説明しています。 攻撃は10月24日から28日の偵察で始まり、11月2日に本格化しました。エージェントは、外部のURLを取得する機能に細工したURLを送り込んでクラウドのメタデータを狙うSSRF（サーバーサイド・リクエスト・フォージェリ）、オブジェクトストレージ内の設定ファイルの探索、APIの経路の総当たり、権限昇格、他の利用者のデータへのアクセスを試行しました。最大の探索は11月2日で、13分間に約4万8000リクエストを2万8</description>
     </item>
+    <item>
+      <title>5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起</title>
+      <link>https://news.tv-asahi.co.jp/news_politics/articles/900205974.html</link>
+      <pubDate>2026/12/05 16:05</pubDate>
+      <description>ENGINEERING COMMUNITY / 15 MIN AIが運用する時代の SaaS DB構成考察 ― re:Invent 2026での発表を添えて ― 人間中心の DB Branching AI中心の運用 開発者が操作・管理 安全な試行錯誤 制約の中で自律実行 AIに運用を任せられる DBは、どんな構成か？ AI-NATIVE SAAS DATABASE / re:Invent 2026 01 / 12 01 / EXPERIENCE この3年間、BranchingできるDBを使ってきた コードだけでなく、DB環境も開発フローに組み込む。 PlanetScale Neon スキーマ変更を レビューする データを含む環境を 分岐・廃棄する 当初の価値は Developer Experience。今は Agent Experience へ。 AI-NATIVE SAAS DATABA</description>
+    </item>
+    <item>
+      <title>政府 社会支える「エッセンシャルサービス」にAI導入加速へ | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261205de86700</link>
+      <pubDate>2026/12/05 12:09</pubDate>
+      <description>この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク &amp;quot;e2e&amp;quot; ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ◆ Which model for agent steps? No API key needed during setup. │ ● Vercel AI Gateway (uses AI_GATEWAY_API_KEY from your env) │ ○ OpenRouter │ ○ OpenAI-compatible / local endpoint │ ○ ChatGPT Plus/Pro subscription │ ○ GitHub Copilot subscription │ ○ Ope</description>
+    </item>
+    <item>
+      <title>GitHub - openai/mcpfs: MCP Filesystem Tools</title>
+      <link>https://github.com/openai/mcpfs</link>
+      <pubDate>2026/12/05 09:31</pubDate>
+      <description>James O’Sullivan lectures in the School of English and Digital Humanities at University College Cork, where his work explores the intersection of technology and culture. In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss. Recognizing that his boss understood finance better than software, Cunningham turned to a financial analogy.</description>
+    </item>
+    <item>
+      <title>キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？</title>
+      <link>https://togetter.com/li/2778857</link>
+      <pubDate>2026/12/05 12:01</pubDate>
+      <description>米Google傘下のYouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中、人間のアーティストを保護するための新たな取り組みを発表した。完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から外すほか、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供する。AI生成楽曲の配信を禁止するものではなく、収益分配やおすすめ表示などで扱いを分ける。 収益分配については、完全AI生成の楽曲を対象から外すことで、ユーザーが支払うサブスクリプション料金のうち、人間のアーティストに還元される分を増やすとしている。この変更は既に段階的に導入しているというが、具体的なスケジュールや対象地域は明らかにしていない。 歌声の検出ツールは、取り組みに参加するアーティストとその代理人向けに提供する。YouTube上のコンテンツを自動的にスキャンし、アーティストの歌声をAIで模</description>
+    </item>
+    <item>
+      <title>達人になるために必要なこと - そーだいなるらくがき帳</title>
+      <link>https://soudai.hatenablog.com/entry/becoming-a-master</link>
+      <pubDate>2026/12/05 01:17</pubDate>
+      <description>導入 ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆スタイルも変えることにしました。AIで生成された長大かつ均一的な文章が蔓延る世の中、個人としての思想/主張/意思決定を濃い密度で書いているテックブログの価値が高くなっていると思います。私はそういうテックブログが読みたいですし、自分としてもそれを目指して書くことにしました。 ということで早速、本題です。 なぜコーディングエージェントのハーネスを自作するのか 完成度の高いコーディングエージェントのハーネスとしてよく言及されるものはpstackをはじめ、いくつかあると思います。ではこうした有名なハー</description>
+    </item>
+    <item>
+      <title>OpenAIがAIの安全性測定方法を解説</title>
+      <link>https://gigazine.net/news/20261204-measure-alignment/</link>
+      <pubDate>2026/12/04 18:47</pubDate>
+      <description>Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表、Anthropicに関する発表） AI Factoriesは顧客のデータセンターにAI基盤を構築する AWS AI Factoriesは1年前に発表されたサービスです。顧客のデータセンター内にAWSがAWS TrainiumプロセッサやNVIDIA GPUなどを含む最新のテクノロジーを備えたサーバ、ネットワーク、ストレージを持ち込んで高性能なAI基盤を構築し、AWSが運用まで行います。 顧客はオンプレミスで稼働するAWSリージョンとしてデータを組織外に持ち出すことなく、Amazon EC2やAmazon Bedrock、Amazon SageMaker</description>
+    </item>
+    <item>
+      <title>レベル4自動運転、事故に至らない「ヒヤリハット」も報告義務化へ　国交省が指針</title>
+      <link>https://japan.cnet.com/article/35255842/</link>
+      <pubDate>2026/12/04 18:28</pubDate>
+      <description>『月刊住職』編集部 @GEKKANJUSHOKU 12/3『朝日新聞』第１面広告。『月刊住職』12月号（1,980円）発売中！ネット書店では１冊からご注文可能です。そして待望の『本当の仏教　第６巻』（鈴木隆泰著）がついに発売になりました。３年ぶり反響続々。#月刊住職　#鈴木隆泰 pic.x.com/nTltHvp5oW 2026-12-03 08:43:46</description>
+    </item>
+    <item>
+      <title>『ドラクエ』堀井雄二氏が語る、AI時代にも変わらない創作の原点「最初の発想は人間にしかできない」【The Beyond Series: The Next Canvas】</title>
+      <link>https://game.watch.impress.co.jp/docs/kikaku/2161852.html</link>
+      <pubDate>2026/12/04 11:21</pubDate>
+      <description>AmazonがAIを搭載したおもちゃに対して、追加の安全性およびプライバシー要件を求めるようになったことが明らかになりました。これはAI搭載おもちゃが子どもにナイフなどの危険物の所在を教えたり、性に関する露骨な話題を取り扱ったりしたことが問題視されていることが原因です。 Amazon removes AI toys and tightens rules after NBC News tests https://www.nbcnews.com/tech/tech-news/amazon-tightens-ai-toy-rules-nbc-news-tests-rcna612342 Amazon tightens safety rules after AI toys teach kids about knives and sex - Ars Technica https://arstechni</description>
+    </item>
+    <item>
+      <title>AI時代のスタートアップエコシステ厶から考究する技術的負債との向き合い方</title>
+      <link>https://speakerdeck.com/m3m0r7/thinking-about-tech-debt-in-ai-era-rev3</link>
+      <pubDate>2026/12/04 09:16</pubDate>
+      <description>AIの内部構造や安全性を研究するRuxyTraceが、人間の脳活動データを大規模言語モデル「Qwen2.5-7B」の内部に直接入力し、被験者が頭の中で唱えた文章を復元する実験に成功したと2026年12月3日に発表しました。大規模言語モデル自体に追加学習を施すことなく、小規模なニューラルネットワークを介して人間の脳からAIへ情報を伝達できたとのことです。 Transferring human thoughts into Qwen — RuxyTrace https://ruxytrace.com/research/thought-transfer/ 人間の脳とコンピューターを接続するブレイン・コンピューター・インターフェース(BCI)の研究では、脳の神経活動から人間が話そうとしている言葉を読み取る技術の開発が進められています。RuxyTraceは2025年に学術誌「Cell」で発表された研究</description>
+    </item>
+    <item>
+      <title>Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2161831.html</link>
+      <pubDate>2026/12/04 12:03</pubDate>
+      <description>スマートフォンの画面上で、人工知能（AI）というフォルダーにまとめられた各種AIアプリのアイコン/Matteo Della Torre/NurPhoto/Getty Images （CNN） 米アマゾン、アップル、グーグルなど世界最大手のテック企業が、異例の共同声明を発表し、最先端の暗号技術を「できるだけ早く」採用するよう呼びかけた。人工知能（AI）研究機関から非公開で、サイバーセキュリティー対策の根幹を脅かし得る最先端の研究結果が報告されたことを受けた措置。 声明はアマゾン、アンソロピック、アップル、クラウドフレア、グーグル、マイクロソフト、オープンAI、オラクルの8社が2日遅くに共同で発表。米国家安全保障局（NSA）が出した勧告を「強く支持する」と表明した。 この警告についてクラウドフレアのマシュー・プリンス最高経営責任者（CEO）はSNSにも「無視してはいけない」と投稿した。 NSA</description>
+    </item>
+    <item>
+      <title>ライトノベル市場に減速の兆し　出版社が作家に求めていることは - 内外タイムス</title>
+      <link>https://naigaitimes.com/society/613747/</link>
+      <pubDate>2026/12/04 09:34</pubDate>
+      <description>はじめに 1. 4月、私はまだ足し算で考えていた 2. 工場を建ててみた 3. 発注 ― 頭の中の知識を外に出す 4. 検査 ― 品質は工程で作る 5. 出荷 ― 戻せる形で出す 6. なんだ、できるじゃん おわりに はじめに こんにちは。食べログアドベントカレンダー2026の4日目の記事です。食べログオーダーチームでマネージャーをしている福田です。今日はAIエージェントと一緒に開発のやり方を組み替えた1年の話をします。 食べログオーダーは飲食店向けのモバイルオーダーシステムです。お客様の端末とスタッフのハンディから注文を受け、入店から会計までの店舗オペレーションの中心で動いています。開発チームのミッションは「店舗オペレーションを絶対に止めない」です（以前の記事で詳しく書きました）。 店舗のオペレーションを止めないために、私たちのチームは実績のあるやり方を大事にしてきました。うまくいった手</description>
+    </item>
+    <item>
+      <title>Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook</title>
+      <link>https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2</link>
+      <pubDate>2026/12/03 18:06</pubDate>
+      <description>クリエーションラインのイベント『AI駆動開発まつり2026』における講演資料です 形式手法の説明から TAKT での実践までを説明しています イベント概要：https://creationline.connpass.com/event/408628/ 講演はドットロフトの提供です（http…</description>
+    </item>
+    <item>
+      <title>なぜ、AI時代にLeanやTLA+が注目されているのか？｜すてぃお</title>
+      <link>https://note.com/suthio/n/n876dc4a410c8</link>
+      <pubDate>2026/12/03 12:15</pubDate>
+      <description>パナソニックホールディングス（HD）は3日、人がカメラを装着して動き回ることで、人の動きそのものや周囲の空間を3Dデータ化する技術を開発したと発表した。工場などで熟練者の作業を人工知能（AI）に学習させるためのデータ取得に活用する。スマートグラスなど人が頭に取り付けたカメラの映像から、体の動きと周囲にあるものの形をデータ化する。従来こうしたデータを取得するには複数のカメラやセンサーが必要だっ</description>
+    </item>
+    <item>
+      <title>「Excel」にエンティティ、ドット関数 ～新しいデータモデルを導入、「Copilot」も強化／複数の項目を1つの値にまとめ、フィールドをもつ独自の型を自由に作成できる仕組み</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2161546.html</link>
+      <pubDate>2026/12/03 17:43</pubDate>
+      <description>耐量子暗号に関する8社の共同声明を公開したアンソロピック（出典：アンソロピック）（ビジネス+IT）　アマゾンやグーグル、マイクロソフト、OpenAIなど8社は12月2日（米国時間）、耐量子暗号（PQC）への移行加速を促す米政府の指針を支持する共同声明を発表した。米国立標準技術研究所（NIST）の標準アルゴリズムへの早期移行を後押しするもので、インターネット全体での実施に向け、組織や政府を支援しているという。 【画像解説と記事全文はこちら】耐量子暗号への移行、目標の年限は アマゾン、アンソロピック、アップル、クラウドフレア、グーグル、マイクロソフト、OpenAI、オラクルの8社は12月2日（米国時間）、耐量子暗号（PQC）への移行を急ぐよう促す米政府の指針を支持する共同声明を発表した。 PQCは、将来の高性能な量子コンピューターでも解読が難しいとされる新しい暗号方式を指す。声明は、米国立標準</description>
+    </item>
+    <item>
+      <title>AIで“分かった気”にならないための学び方 - NRIネットコムBlog</title>
+      <link>https://tech.nri-net.com/entry/how_to_learn_using_ai</link>
+      <pubDate>2026/12/02 18:32</pubDate>
+      <description>（この記事はAIをサポートに使ってますが、基本人間が書いてます） この記事はIT会社のエンジニア向けには書いてますが、一般の方にも伝わりやすいように、出来るだけ丁寧に書きます。多分。 インターネットが壊れたかも！まにあえ〜まにあえ〜 なんて言ってる場合じゃないかもしれません。 アメリカのIT会社８社が、合同発表で声明を出しました。 発表を出した会社は以下 ・Amazon（EC大手、クラウド基盤大手） ・Anthropic（Claudeを開発しているAI大手） ・Apple（流石に説明不要なiPhone macなどの開発会社） ・Cloudflare（ネットワークとクラウド基盤大手） ・Google（流石に説明不要な検索エンジン最大手、クラウド基盤大手、Android開発、その他色々） ・Microsoft（流石に説明不要なWindowsを開発している会社、クラウド基盤大手） ・OpenAI</description>
+    </item>
   </channel>
 </rss>
