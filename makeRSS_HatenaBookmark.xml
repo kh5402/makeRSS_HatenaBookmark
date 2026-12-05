@@ -280682,5 +280682,41 @@ June 6, 2026</description>
       <pubDate>2026/12/02 18:32</pubDate>
       <description>（この記事はAIをサポートに使ってますが、基本人間が書いてます） この記事はIT会社のエンジニア向けには書いてますが、一般の方にも伝わりやすいように、出来るだけ丁寧に書きます。多分。 インターネットが壊れたかも！まにあえ〜まにあえ〜 なんて言ってる場合じゃないかもしれません。 アメリカのIT会社８社が、合同発表で声明を出しました。 発表を出した会社は以下 ・Amazon（EC大手、クラウド基盤大手） ・Anthropic（Claudeを開発しているAI大手） ・Apple（流石に説明不要なiPhone macなどの開発会社） ・Cloudflare（ネットワークとクラウド基盤大手） ・Google（流石に説明不要な検索エンジン最大手、クラウド基盤大手、Android開発、その他色々） ・Microsoft（流石に説明不要なWindowsを開発している会社、クラウド基盤大手） ・OpenAI</description>
     </item>
+    <item>
+      <title>AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法</title>
+      <link>https://zenn.dev/gamella/articles/4b5cdb7db100fc</link>
+      <pubDate>2026/12/05 22:14</pubDate>
+      <description>AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。こういったHTML・CSS・JavaScriptに現れるAIによ…</description>
+    </item>
+    <item>
+      <title>PRレビューのダブルミートプロキシ問題</title>
+      <link>https://zenn.dev/karamage/articles/9448158b5e898f</link>
+      <pubDate>2026/12/05 18:21</pubDate>
+      <description>Museの基本情報 提供元 Meta 種類 パーソナルAIエージェント 日本での提供開始 2026年10月23日 使える場所 iOS・Android・Web 料金 基本機能の多くは無料 有料プランあり 一言でいうと あなたのことを理解して、 日々の用事を 進めてくれるAI このLTの使い方：いつもの生活 → 記録が溜まる → AIが分析 連携するアプリや権限は自分で設定 Meta公式発表 ・ Museヘルプ 04 / 10 https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/ https://www.meta.com/ja-jp/help/superintelligence/1303670544995562/</description>
+    </item>
+    <item>
+      <title>47年前のPCでLLM</title>
+      <link>https://zenn.dev/churadata/articles/f1d7b6de0ee52e</link>
+      <pubDate>2026/12/04 13:30</pubDate>
+      <description>ENGINEERING COMMUNITY / 15 MIN AIが運用する時代の SaaS DB構成考察 ― re:Invent 2026での発表を添えて ― 人間中心の DB Branching AI中心の運用 開発者が操作・管理 安全な試行錯誤 制約の中で自律実行 AIに運用を任せられる DBは、どんな構成か？ AI-NATIVE SAAS DATABASE / re:Invent 2026 01 / 12 01 / EXPERIENCE この3年間、BranchingできるDBを使ってきた コードだけでなく、DB環境も開発フローに組み込む。 PlanetScale Neon スキーマ変更を レビューする データを含む環境を 分岐・廃棄する 当初の価値は Developer Experience。今は Agent Experience へ。 AI-NATIVE SAAS DATABA</description>
+    </item>
+    <item>
+      <title>AnthropicやOpenAIなど米テック大手、耐量子暗号への移行急ぐよう共同声明　AIによる「発見」が背景 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/04/5896.html</link>
+      <pubDate>2026/12/04 12:16</pubDate>
+      <description>そーだいなる Advent Calendar 2026 の 5日目です。 この記事は職人が一文字一文字、タイピングしています。 結論 素養と情熱。この2つが両方が揃っている必要がある。 求められる熟達度に対する素養が足りないとどんなに情熱があっても難しい 情熱がなくなるといくら素養があっても一定の熟達度を超えることは難しい 情熱は基本的には時間とともに減衰していく 達人と熟達者の違い スキルの熟達度は次の段階がある。 speakerdeck.com 熟達者の上位を達人と呼び、熟達者の中にはかなりの幅のグラデーションがある。 重要なところに必要な熟達度は仕事だったり趣味だったり、環境や条件によって違う。 なので誰もが達人を目指す必要はない。 求められる熟達度に達するためには素養が必要 熟達度の成長には素養が必要である。 必要な素養のレベルは求められる熟達度による。 そして、素養の多くは元々持</description>
+    </item>
+    <item>
+      <title>「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
+      <link>https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</link>
+      <pubDate>2026/12/04 08:06</pubDate>
+      <description>Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリティが「Winhance」です。 Winhance - Windows Enhancement Utility https://winhance.net/ GitHub - memstechtips/Winhance: Application designed to optimize, customize and enhance your Windows experience. https://github.com/memstechtips/Winhance ◆目次 ・Wi</description>
+    </item>
+    <item>
+      <title>AI搭載おもちゃが子どもにナイフや性について教える事件を受けAmazonが安全規則を強化</title>
+      <link>https://gigazine.net/news/20261204-amazon-tightens-safety-rules-ai-toys/</link>
+      <pubDate>2026/12/04 12:22</pubDate>
+      <description>1970年生まれ。ライター歴35年。PC/IT系からSTEM教育、TCG関連など幅広い分野で執筆を行っており、Web媒体や雑誌など数多くの媒体に寄稿している。インタビュー経験も豊富で、トップインタビューやソリューション導入事例など多くの実績がある。最近はAIや量子コンピュータ、SDGs関連などの記事執筆も増えている。 2026年11月21日、NARU未来創造部が日本橋にあるオープンスペース「+NARU NIHONBASHI」で、「未来の先取り展2026｜生成AIでだれでもつくれる時代へ。」（以下、未来の先取り展）を開催しました。 この展示会は、2026年6月から11月までの半年間にわたって行われた継続型プログラム「生成AIで誰でもクリエイターLAB｜NARU未来創造部」の集大成となるイベントで、プログラム参加者や講師が作品を展示していました。このプログラムは主にプログラミングや電子工作の初</description>
+    </item>
   </channel>
 </rss>
