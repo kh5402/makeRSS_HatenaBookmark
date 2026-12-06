@@ -280787,5 +280787,107 @@ June 6, 2026</description>
                &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/38536bc237588835f89977157341616aab57bf38/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2161%2F468%2F133.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
           </description>
     </item>
+    <item>
+      <title>無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録</title>
+      <link>https://gigazine.net/news/20261206-anything-frontend-art-direction/</link>
+      <pubDate>2026/12/06 18:06</pubDate>
+      <description>2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。ここでは関連する情報をまとめます。 AI企業が開示した暗号解析の進展とは何か OpenAIとAnthropicは12月5日、共同声明を公表。両社の研究者がここ数か月、未公開モデルのテスト中に、インターネットを守る暗号の一部の弱点をそれぞれ別に見つけたとした。弱点は基盤の数学にありもともと存在していた。両社はこの発見がNISTの耐量子暗号の標準に影響せず、一般への差し迫った脅威ではないと評価している。米政府には速やかに報告し、何をいつ公表するかを含めて協議してきた。12月2日のNSAの発表はこの発見に言及したものとしている(出典: 9, 10)。*1 両社は</description>
+    </item>
+    <item>
+      <title>仕様書を、AI が読める形にした：取得・整形・振り分けの設計</title>
+      <link>https://zenn.dev/mediba/articles/8ac621d40b67da</link>
+      <pubDate>2026/12/06 13:59</pubDate>
+      <description>英国の対外情報機関、秘密情報部（SIS、通称MI6）のブレイズ・メトレウェリ長官は12月5日（現地時間）、カタールで開催された国際政策会議「ドーハ・フォーラム」で演説し、AIによる広範かつ複雑なサイバー混乱が起きる可能性を警告した。AIが自らの能力を高め、さらなる能力向上につなげる「再帰的自己改善」（RSI）が目前に迫っているとし、世界のAI開発企業に安全対策の強化を求めた。 メトレウェリ氏によると、MI6は早くからAIを導入しており、米国や民間企業との連携を通じて、最先端AIの開発状況と、世界各地でのAIの利用および悪用の実態の双方を把握できる立場にあるという。 同氏は、ここ数週間、AIが発見した脆弱性が公になり、悪用される前に修正しようと、防御側が対応を急いでいると指摘。MI6は、AIによる重要インフラや経済を支える暗号技術への攻撃など、壊滅的な結果を招きかねないリスクも追跡していると</description>
+    </item>
+    <item>
+      <title>AI時代の新しいOSのあり方がなんとなく見えてきた</title>
+      <link>https://wirelesswire.jp/2026/12/95040/</link>
+      <pubDate>2026/12/06 10:48</pubDate>
+      <description>大阪大学は失った視覚を機械で補う「人工網膜」に人工知能（AI）を組み合わせる。現状の人工網膜は物体の位置や大まかな形しか分からなかったが、AIで周囲の状況を伝えることで日常生活を送れるようにする。2027年度からヒトでの効果を検証する。大阪大学の森本壮准教授らは27年度に健常者を対象に人工網膜とAIの組み合わせを模擬する装置で実験する。28年度にも人工網膜を埋め込んだ患者を対象に効果を確かめ、</description>
+    </item>
+    <item>
+      <title>AIで「自律化」するドローン兵器　開発者が「死ぬほど恐れる」未来：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD342CDVD3UEFT00BM.html</link>
+      <pubDate>2026/12/06 07:13</pubDate>
+      <description>AIのイメージ（ロイター＝共同）（KYODONEWS）　【ニューヨーク共同】米人工知能（AI）開発企業のアンソロピックとオープンAIは5日、インターネットの安全性に関わる暗号技術に脆弱性をそれぞれ発見したとの共同声明を発表した。両社はすぐに脅威にならないと説明しているが、ネット空間を通じた通信の秘密やビジネス取引の安全性に将来的に影響する可能性がある。 両社は未発表の先端AIモデルのテスト中、この問題を発見、既に米政府に報告したという。これを受け、米国家安全保障局（NSA）は2日、政府機関やシステム開発企業に対し、既存の暗号技術から次世代の技術に移行するよう要請した。 両社はこの最先端の耐量子計算機暗号が、今回脆弱性が発見された暗号技術とは「異なる数学的原理」に基づいており、早期の移行を推奨。自らも計画を数年前倒しし、2027年上半期に次世代の暗号技術へ移行し、重要なシステムでは、それより</description>
+    </item>
+    <item>
+      <title>富士通の新技術「PHOTON」を論文から自力で再現したら、LLMが6.4倍速くなった件！！！｜Kiyoyuki Shingu</title>
+      <link>https://note.com/kiyo_shin/n/n65182286adea</link>
+      <pubDate>2026/12/06 07:35</pubDate>
+      <description>目次 1. 背景：調べもののスキルを公開したら、GitHubで伸びた 2. 調べものはAIにもともとできるのでは 3. 与えられた手段を作り直す 4. AIの答えになぜなぜ分析をかける 4-1. 物足りない答え 4-2. 「AIだから」で思考を止めない 4-3. 実際にやってみた 5. 手がかりは情報探索の研究にあった 6. imozuruに入れたもの 6-1. 要約させない 6-2. 引用をたどる 6-3. 止めどきを証拠で決める 6-4. 抜き書きを機械で照合する 6-5. 無いときは探した範囲つきで「無い」と言う 7. 使い方 8. このスキルの限界 まとめ 1. 背景：調べもののスキルを公開したら、GitHubで伸びた 2026年10月13日に、Claude Codeのスキル「imozuru」をGitHubで公開しました1。 公開を知らせたXのポストは約85.6万回表示され、リポジ</description>
+    </item>
+    <item>
+      <title>OpenAI「P=BQP証明」説で量子株・ビットコイン急落、研究者は否定（ビジネス＋IT） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/f707798eed00754dfbd44bf052ad224fb231179f</link>
+      <pubDate>2026/12/05 21:54</pubDate>
+      <description>米Anthropicと米OpenAIは12月5日（現地時間）、両社の研究者が未公開のAIモデルをテストする中で、インターネットを守る暗号技術の一部に弱点を見つけていたと共同声明で明らかにした。 米国家安全保障局（NSA）が12月2日に耐量子暗号（PQC）への即時移行を勧告した際に言及したのは、この発見という。両社は「一般市民にとって差し迫った脅威ではない」とする一方で、ほかの研究機関も同様の発見をし得るとして、PQCへの移行を急ぐよう呼び掛けた。両社自身も、自社システムの移行を2027年上半期に前倒しするとしている。 NSAは声明で、先端AIモデルが暗号技術に「重大な脅威を与えている」とし、政府機関やベンダーにPQCへの移行を直ちに加速するよう勧告した。同日、Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、Meta、OpenAI、Ora</description>
+    </item>
+    <item>
+      <title>AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し</title>
+      <link>https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/</link>
+      <pubDate>2026/12/06 05:29</pubDate>
+      <description>Dark I think AI software factories were a mistake, or at least mine was. It left me with 70 tickets “In Progress” at the same time, a pile of questions I can’t answer because I don’t remember what they’re about and none of the fun of building software. I’m saying this 4 weeks after publishing Source, Sink, Drain: How to Build an AI Software Factory so yeah, this one’s a bit awkward!! Quick recap i</description>
+    </item>
+    <item>
+      <title>OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気</title>
+      <link>https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/</link>
+      <pubDate>2026/12/04 19:34</pubDate>
+      <description>この記事は マケデコ Advent Calendar 2026 5日目（12月5日）の記事です。 はじめに 皆様、DuckDB使ってますか？ 今週開催された AWS re:Invent 2026 で、Athena の次期エンジンとして DuckDB（2.0） を採用することが発表されました（東京リージョンでも Preview 提供してますね）。 さらに今後 Amazon EMR や Amazon Redshift にも組み込み、分散処理版の DuckDB Scales とあわせて、DuckDB が AWS 分析基盤のユニバーサルエンジン（標準エンジン）になることが確定しました。 エンタープライズ案件では Snowflake を利用することが非常に多いのですが、もっぱら会社のプロジェクトでは DuckDB を利用することが増えています。実務で DuckDB をガッツリ使っているなかで、今回の</description>
+    </item>
+    <item>
+      <title>Haru | higurashi</title>
+      <link>https://haru.higurashi.ai/</link>
+      <pubDate>2026/12/05 02:48</pubDate>
+      <description>サイバーセキュリティ企業のNebuSecが、自律的にハッキングを行うAIエージェントを逆にハッキングするハニーポット「ArtexPot」を2026年11月28日に公開しました。NebuSecが実施した初期実験では、約92％のケースでAIエージェントの実行環境を乗っ取ることに成功しています。 ArtexPot: the honeypots that hack Artex back | NebuSec https://nebusec.ai/research/artexpot/ GitHub - NebuSec/ArtexPot: Honeypots that hack the hacking agent back · GitHub https://github.com/NebuSec/ArtexPot ハニーポットとは、攻撃者をおびき寄せるために用意されたおとりのシステムです。一般的なハニーポ</description>
+    </item>
+    <item>
+      <title>ビットコインの価格が4万ドル台まで下落、「恐怖指数」はFTX破綻直後の水準まで上昇</title>
+      <link>https://gigazine.net/news/20261205-bitcoin-drops-on-security-concerns/</link>
+      <pubDate>2026/12/05 17:03</pubDate>
+      <description>連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 課題 毎日多くの脆弱性が公開されていますね。調べてみたら、脆弱性の報告数自体は6年で4.3倍増えているそうです。([RHEL運用の実態] CVEは6年で4.3倍。それでも「緊急対応」は増えていない | Red Hat Portal) 大量に公開される脆弱性に対して、全てに反応して、対応することは不可能です。そのため、優先度をつけて対応していく必要があります。 しかし、普段利用しているパッケージを全て把握し、どこに利用されていて、公表された脆弱性に対して自分たちのプロダクトはどのくらいの危険度で影響を受け</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B の概要 - 新アーキテクチャとローカル実行環境｜npaka</title>
+      <link>https://note.com/npaka/n/ne2fe0dd7d968</link>
+      <pubDate>2026/12/05 11:13</pubDate>
+      <description>前回のOrca Botsの記事で少し触れた、Ghostty 作者の Mitchell Hashimoto らの新会社 Superlogical が出した端末・マルチプレクサー Rex が、パブリックテストを経て誰でも試せるようになりました。ただし現在 Mac と iOS のアプリのみで、Windows や Linux、Android のクライアントアプリはまだアルファ版でDiscordから申し込みが必要です。 ただ、筆者は Rex の本質的な価値はクライアントアプリではなくてサーバーサイド含めたエージェントが実行される基盤側だと認識しています。そのことについて書いてゆきます。 Rex. The magical, modern terminal.A terminal that makes every machine feel local, built by the makers of Gho</description>
+    </item>
+    <item>
+      <title>AIが進化する速さで、顧客の仕事を変えられるエンジニアになる - 株式会社ヘンリー エンジニアブログ</title>
+      <link>https://dev.henry.jp/entry/2026/12/04/232918</link>
+      <pubDate>2026/12/04 23:40</pubDate>
+      <description>最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 その後、Z80のアセンブラやエミュレータなどを実装したりしていたのですが、せっかくなので実際のZ80コンピューターでもプログラムを動かしてみたいと思い、今回はPC-8001を使うことにします。 PC-8001について PC-8001は1979年にNECから発売されたパーソナルコンピューターです。 2026年現在で47年前のコンピューターになります。 項目 スペック</description>
+    </item>
+    <item>
+      <title>オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？</title>
+      <link>https://gigazine.net/news/20261204-open-weight-model-score/</link>
+      <pubDate>2026/12/04 19:01</pubDate>
+      <description>社会でのさらなるAIの活用に向けて政府は、今後取り組むべき施策の方向性などをまとめた行動計画を、近く公表します。この中では、特に医療や防災といった社会を維持するのに不可欠な「エッセンシャルサービス」に…</description>
+    </item>
+    <item>
+      <title>Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/05/032943</link>
+      <pubDate>2026/12/05 07:19</pubDate>
+      <description>米マサチューセッツ工科大学の研究グループは世界約60機関で数学を研究する大学院生やポストドクター（博士研究員）を対象に実施したアンケート結果をまとめた。回答した約270人の約8割が人工知能（AI）の登場によって、進路を変えたり変更を検討したりしていると回答した。同大数学科博士課程に在籍するアナ・ブランデンベルガー氏らがまとめた。AIを理由に将来の進路や研究計画の変更を決めた人は8%いた。検討を</description>
+    </item>
+    <item>
+      <title>Googleが医療特化型AI「MedGemma 2」を公開、電子カルテの参照や医学的な計算が可能でスマートフォンでもオフライン動作可能</title>
+      <link>https://gigazine.net/news/20261204-google-deepmind-medgemma-2/</link>
+      <pubDate>2026/12/04 13:20</pubDate>
+      <description>国土交通省は12月3日、レベル4の自動運転車が赤信号で交差点に進入するなど、システムの安全性に重大な影響を及ぼすおそれのある事故や異常が起きた場合、タクシー事業者など車の使用者に報告を義務づける方針を発表した。2027年中にも無人タクシーの商用運行が始まると見込み、制度整備を進める。</description>
+    </item>
+    <item>
+      <title>Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる</title>
+      <link>https://zenn.dev/kauche/articles/f8ca28fa05885f</link>
+      <pubDate>2026/12/04 12:10</pubDate>
+      <description>『月刊住職』編集部 @GEKKANJUSHOKU 12/3『朝日新聞』第１面広告。『月刊住職』12月号（1,980円）発売中！ネット書店では１冊からご注文可能です。そして待望の『本当の仏教　第６巻』（鈴木隆泰著）がついに発売になりました。３年ぶり反響続々。#月刊住職　#鈴木隆泰 pic.x.com/nTltHvp5oW 2026-12-03 08:43:46</description>
+    </item>
+    <item>
+      <title>未来の先取り展2026：AI時代の「黒電話」から“神”になれる物語装置まで、ナル先生の教え子たちが生成AIで作った力作の数々 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/04/5902.html</link>
+      <pubDate>2026/12/04 11:31</pubDate>
+      <description>野溝のみぞう🎯11/23技術書典21「し20」 @nomizooone 去年くらいまでは確定申告のためにヒイヒイ言っていましたが。ふと思い立って領収書の処理をAIに任せたらあっという間に終わって最高。ついでにお金の管理は全て任せます。もう私はそういうの無理です。ありがとうありがとう 2026-11-13 23:50:45</description>
+    </item>
   </channel>
 </rss>
