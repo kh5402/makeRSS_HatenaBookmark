@@ -280718,5 +280718,74 @@ June 6, 2026</description>
       <pubDate>2026/12/04 12:22</pubDate>
       <description>1970年生まれ。ライター歴35年。PC/IT系からSTEM教育、TCG関連など幅広い分野で執筆を行っており、Web媒体や雑誌など数多くの媒体に寄稿している。インタビュー経験も豊富で、トップインタビューやソリューション導入事例など多くの実績がある。最近はAIや量子コンピュータ、SDGs関連などの記事執筆も増えている。 2026年11月21日、NARU未来創造部が日本橋にあるオープンスペース「+NARU NIHONBASHI」で、「未来の先取り展2026｜生成AIでだれでもつくれる時代へ。」（以下、未来の先取り展）を開催しました。 この展示会は、2026年6月から11月までの半年間にわたって行われた継続型プログラム「生成AIで誰でもクリエイターLAB｜NARU未来創造部」の集大成となるイベントで、プログラム参加者や講師が作品を展示していました。このプログラムは主にプログラミングや電子工作の初</description>
     </item>
+    <item>
+      <title>AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/06/2000003749/</link>
+      <pubDate>2026/12/06 07:47</pubDate>
+      <description>AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強化しています。 Joint statement from Anthropic and OpenAI on recent advances in cryptography \ Anthropic https://www.anthropic.com/news/joint-statement-cryptography Joint statement from OpenAI and Anthropic on recent advances in</description>
+    </item>
+    <item>
+      <title>【速報】ユーチューブ、AI生成楽曲を収益対象外に</title>
+      <link>https://www.47news.jp/15335759.html</link>
+      <pubDate>2026/12/06 00:04</pubDate>
+      <description>Joint statement from OpenAI and Anthropic on recent advances in cryptography In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an</description>
+    </item>
+    <item>
+      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <pubDate>2026/12/06 02:58</pubDate>
+      <description>この記事は マケデコ Advent Calendar 2026 5日目（12月5日）の記事です。 はじめに 皆様、DuckDB使ってますか？ 今週開催された AWS re:Invent 2026 で、Athena の次期エンジンとして DuckDB（2.0） を採用することが発表されました（東京リージョンでも Preview 提供してますね）。 さらに今後 Amazon EMR や Amazon Redshift にも組み込み、分散処理版の DuckDB Scales とあわせて、DuckDB が AWS 分析基盤のユニバーサルエンジン（標準エンジン）になることが確定しました。 エンタープライズ案件では Snowflake を利用することが非常に多いのですが、もっぱら会社のプロジェクトでは DuckDB を利用することが増えています。実務で DuckDB をガッツリ使っているなかで、今回の</description>
+    </item>
+    <item>
+      <title>AIで失敗しがちなHTMLコーディング</title>
+      <link>https://speakerdeck.com/clockmaker/261205-ai-slop</link>
+      <pubDate>2026/12/05 22:17</pubDate>
+      <description>連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 課題 毎日多くの脆弱性が公開されていますね。調べてみたら、脆弱性の報告数自体は6年で4.3倍増えているそうです。([RHEL運用の実態] CVEは6年で4.3倍。それでも「緊急対応」は増えていない | Red Hat Portal) 大量に公開される脆弱性に対して、全てに反応して、対応することは不可能です。そのため、優先度をつけて対応していく必要があります。 しかし、普段利用しているパッケージを全て把握し、どこに利用されていて、公表された脆弱性に対して自分たちのプロダクトはどのくらいの危険度で影響を受け</description>
+    </item>
+    <item>
+      <title>#28 Rex</title>
+      <link>https://blog.lai.so/2026-12-05/</link>
+      <pubDate>2026/12/05 21:26</pubDate>
+      <description>ワイ氏のとある１日 10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubのPRのコメント欄に貼る 15時、ワイが「ご指摘ありがとうございます、直します」と返し、その指摘をClaude Codeへコピペして修正してプッシュ 16時、レビュワーが再びAIに「指摘した点は直っているかチェックして」と聞き、AIの問題なさそうな返事を見てにっこり満足気味のLGTM PRの作成者もレビュワーも、AIの出力をコピペしてるだけ。 それって、レビューじゃなくて「ダブルミートプロキシ」なのでは？🥩 PR欄のダブルミートプロキシ問題 「ミート・プロキシ」はエンジニアであるグルーン氏がブログ記事『Don&amp;#39;t be a meat proxy』で提</description>
+    </item>
+    <item>
+      <title>身の回りをすべてMuseに丸投げしてみた | ドクセル</title>
+      <link>https://www.docswell.com/s/rimulab9/5GN3J4-20261204</link>
+      <pubDate>2026/12/05 12:15</pubDate>
+      <description>このブログ記事は 株式会社ヘンリー - Qiita Advent Calendar 2026 - Qiita の12月4日の記事です。 前日は id:eller の 公益テクノロジスト (PIT) という生き方 - Kengo&amp;#39;s blog という記事でした。この記事で語りたいことにも通じる内容だと思いますので、ぜひご覧ください！ qiita.com blog.kengo-toda.jp さて、今日は、ヘンリーという会社（やそれに似た性質を持つ業界）においてプロダクト開発者（特にエンジニア）がどういう役割を果たしていくべきか、今考えていることを言語化してみようと思います。 良いプロダクトはドメイン知識とプロダクト開発力が揃うことで生まれる 良いプロダクトはドメイン理解とプロダクト開発力が両立することで生まれます。 多くのプロダクトにおいて、ドメイン理解は顧客やドメインエキスパートが持ってい</description>
+    </item>
+    <item>
+      <title>AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -</title>
+      <link>https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx</link>
+      <pubDate>2026/12/05 17:10</pubDate>
+      <description>社会でのさらなるAIの活用に向けて政府は、今後取り組むべき施策の方向性などをまとめた行動計画を、近く公表します。この中では、特に医療や防災といった社会を維持するのに不可欠な「エッセンシャルサービス」に…</description>
+    </item>
+    <item>
+      <title>Claude Code のサブスクリプションで e2e を動かす</title>
+      <link>https://zenn.dev/ubie_dev/articles/ec5badae9082af</link>
+      <pubDate>2026/12/05 10:48</pubDate>
+      <description>Googleは12月3日（現地時間）、ブラウザ上で2D・3Dゲームを制作、共有する実験的なツール「Pillowfort」を公開しました。Google Labsが提供し、最初の対象国は米国、インド、日本、メキシコ、ナイジェリア、パキスタン、フィリピンの7か国です。18歳以上が利用でき、そのほかの地域ではウェイトリストに登録します。 PillowfortはGemini 4ファミリーのモデルを基盤とし、初期設定、コード、素材の生成をAIが担当します。利用者はアイデアの文章、手描きのスケッチ、ほかの利用者が公開したゲームのいずれかを出発点に選択します。開始時にはコンセプト、ゲームの仕組み、想定するプレイヤー、絵柄についての質問に答える形式も選択できます。Googleは、アップロードした素材をモデルの学習に使用しないと説明しています。 修正の指示はチャットに限りません。動作中のゲームを一時停止し、画</description>
+    </item>
+    <item>
+      <title>量子コンピューターでも安全な耐量子暗号、専門家「1〜2年では移行困難」 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOSG041870U6A201C2000000/</link>
+      <pubDate>2026/12/05 01:30</pubDate>
+      <description>米Google傘下のYouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中、人間のアーティストを保護するための新たな取り組みを発表した。完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から外すほか、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供する。AI生成楽曲の配信を禁止するものではなく、収益分配やおすすめ表示などで扱いを分ける。 収益分配については、完全AI生成の楽曲を対象から外すことで、ユーザーが支払うサブスクリプション料金のうち、人間のアーティストに還元される分を増やすとしている。この変更は既に段階的に導入しているというが、具体的なスケジュールや対象地域は明らかにしていない。 歌声の検出ツールは、取り組みに参加するアーティストとその代理人向けに提供する。YouTube上のコンテンツを自動的にスキャンし、アーティストの歌声をAIで模</description>
+    </item>
+    <item>
+      <title>「AIは国家非常事態である」とバーニー・サンダース上院議員が宣言し高度なAIの一時停止と超知能の禁止を要求</title>
+      <link>https://gigazine.net/news/20261203-ai-is-a-national-emergency/</link>
+      <pubDate>2026/12/03 13:42</pubDate>
+      <description>半年間の制作の成果を発表 成果報告会の会場となったのは、GMOインターネットグループ グループ第2本社 GMO Yours・フクラス。広々としたホールには、参加クリエータや発表を見守る関係者など、約130名が集まりました。 成果報告会は10:00にスタートし、作品発表、授賞式、懇親会、作品展示と、一日がかりのプログラムで進行。半年間の制作を終えたクリエータたちが、次々と開発の成果を発表しました。 半年間の制作を終えたクリエータの発表に、多くの来場者が聞き入りました また、発表の様子は未踏ジュニア公式YouTubeでもライブ配信されていました。（アーカイブ映像はこちらから） 手に取って試せる作品展示 発表のあとは、作品展示の時間です。会場にはブースがずらりと並び、各ブースにはポスターが掲示されていました。 クリエータが自分の作品を来場者に直接紹介する場面では、説明に耳を傾けるだけでなく、実際</description>
+    </item>
+    <item>
+      <title>Flava MCP Hubの歩み：AI時代に向けた配管工事</title>
+      <link>https://techblog.lycorp.co.jp/ja/20261203a</link>
+      <pubDate>2026/12/03 22:42</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/38536bc237588835f89977157341616aab57bf38/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2161%2F468%2F133.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
   </channel>
 </rss>
