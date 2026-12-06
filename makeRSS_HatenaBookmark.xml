@@ -280889,5 +280889,65 @@ June 6, 2026</description>
       <pubDate>2026/12/04 11:31</pubDate>
       <description>野溝のみぞう🎯11/23技術書典21「し20」 @nomizooone 去年くらいまでは確定申告のためにヒイヒイ言っていましたが。ふと思い立って領収書の処理をAIに任せたらあっという間に終わって最高。ついでにお金の管理は全て任せます。もう私はそういうの無理です。ありがとうありがとう 2026-11-13 23:50:45</description>
     </item>
+    <item>
+      <title>さいきんの文章の書き方や開発方法について</title>
+      <link>https://nyosegawa.com/posts/recent-writing-and-development/</link>
+      <pubDate>2026/12/06 22:07</pubDate>
+      <description>はじめに 最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。 調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。 で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能をつけてもらうことにもハマっています。 今回は、どんな工夫をすると便利なのか、いくつか紹介したいと思います。 とりあえずHTMLにしてもらう Microsoft 365 Copilotに何かを調べてもらうと、情報量が多くなって、回答を読むだけでも結構大変なことがあります。 そんなときは、こんな感じでお願いしてみます。 今の内容を見やすいHTMLにして 表や図などを使って整理してもらえるので、内容を確認するのが楽になります。 ただ、HTMLって文章や画像を表示する以外にも使い方があります。 例えばボタンを押したり、計算したり、</description>
+    </item>
+    <item>
+      <title>オープンAIとアンソロピック、暗号の「弱点」発見 脅威は否定</title>
+      <link>https://www.afpbb.com/articles/-/3665888</link>
+      <pubDate>2026/12/06 13:08</pubDate>
+      <description>はじめに 私が担当する Web SaaS プロダクトでは、チーム全体ですべての開発を AI コーディングエージェントで行っている。 その中で、複数の子 Issue からなる中〜大規模な機能開発（Epic）を安定して任せるための開発プロセスを整備し、実際の開発で運用した。 設計と動作確認チェックリストの作成を Gemini 4 Neon（以下、Neon）、実装・独立レビュー・テストを Claude（Claude Opus 5.5 / Claude Fable 5.2）に分担して 4 つの子 Issue を進めた結果、実装前に確定した動作確認チェックリストに対する初回実装の一致率は 97.6%（164/168 個）に達した。 動作確認後の修正 PR も、すべての子 Issue で 2 本に収まった。 本記事では、この開発プロセスの全体像、検証で設けたルールと結果、さらに精度を高めるために進めて</description>
+    </item>
+    <item>
+      <title>ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵</title>
+      <link>https://note.com/seasonedegg/n/n9e159a56c1df</link>
+      <pubDate>2026/12/06 13:34</pubDate>
+      <description>持つべきものは友だ。 と、勝手に思った。 実を言うとずっと悩んでいて、今も悩んでいることがある。 それは自分のライフワークに関わることだ。 今となってはなぜそうなったのかわからないが、筆者のライフワークは「人類を前進させること」である。 そのために全ての行動が決定されている。まあそれはいい。 だが実はこのテーマには前段がある。 「新しい道具を創り出して」という言葉があった。 さらに言えば、その前段もある。 「これまでのコンピュータの世界の常識を打ち砕くような」という言葉が暗黙的にある。 全て繋げると 「これまでのコンピュータの世界の常識を打ち砕くような新しい道具を創り出して人類を前進させること」が筆者のライフワークなのである。 こういう大言壮語は、若者が言うと寒々しいが、筆者のような50歳を超えた中年から老人に差し掛かるところの人間が言うと哀れでさえある。 「これまでのコンピュータの常識」</description>
+    </item>
+    <item>
+      <title>人工網膜の情報、AIが音声で補足　大阪大学が生活改善の効果検証へ - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOSG160VW0W6A011C2000000/</link>
+      <pubDate>2026/12/06 08:03</pubDate>
+      <description>■大転換期の日本の安全保障～ウクライナ戦争と防衛産業～（3）　ウクライナの防衛テック企業が今、最も力を入れている分野の一つが、人工知能（AI）によるドローンの自律化だ。ドローンの最大の弱点は、電波妨害…</description>
+    </item>
+    <item>
+      <title>格安AIアシスタントを作りたい | nuskey.md</title>
+      <link>https://www.nuskey.md/articles/building-a-low-cost-ai-assistant</link>
+      <pubDate>2026/12/06 08:57</pubDate>
+      <description>AIのイメージ（ロイター＝共同）（KYODONEWS）　【ニューヨーク共同】米人工知能（AI）開発企業のアンソロピックとオープンAIは5日、インターネットの安全性に関わる暗号技術に脆弱性をそれぞれ発見したとの共同声明を発表した。両社はすぐに脅威にならないと説明しているが、ネット空間を通じた通信の秘密やビジネス取引の安全性に将来的に影響する可能性がある。 【写真】AIが「10億人の死者を出す」ゲイツ氏が警告 両社は未発表の先端AIモデルのテスト中、この問題を発見、既に米政府に報告したという。これを受け、米国家安全保障局（NSA）は2日、政府機関やシステム開発企業に対し、既存の暗号技術から次世代の技術に移行するよう要請した。 両社はこの最先端の耐量子計算機暗号が、今回脆弱性が発見された暗号技術とは「異なる数学的原理」に基づいており、早期の移行を推奨。自らも計画を数年前倒しし、2027年上半期に</description>
+    </item>
+    <item>
+      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography | OpenAI</title>
+      <link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
+      <pubDate>2026/12/06 03:00</pubDate>
+      <description>In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the</description>
+    </item>
+    <item>
+      <title>Mistralが車両衝突シミュレーションAI「Crashtral」を発表</title>
+      <link>https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/</link>
+      <pubDate>2026/12/05 18:41</pubDate>
+      <description>OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking」「Astraシリーズ」「Solシリーズ」を指しており、「GPT-5.5-Instant」「Lunaシリーズ」などは含まれません。 The demand for frontier intelligence | OpenAI https://openai.com/index/the-demand-for-frontier-intelligence/ ここ2年で推論モデルがAIの中心的な役割を果たすようになったということで、AIが経済に与え</description>
+    </item>
+    <item>
+      <title>ハッキングAIエージェントをハッキングし返すハニーポット「ArtexPot」</title>
+      <link>https://gigazine.net/news/20261204-artexpot-honeypots/</link>
+      <pubDate>2026/12/04 21:34</pubDate>
+      <description>2025年に最高12万ドル(約1930万円)超にまで達していた仮想通貨・ビットコインの価格が2026年夏から下降局面に入り、2026年12月についに4万ドル(約643万円)台にまで下がりました。今後30日間の価格変動の予測値指標で、投資家の不安感が数値になった「恐怖指数」に相当するVolmex Implied Volatility Indexは大手取引所・FTXが破綻直後以来という高水準になっています。 Bitcoin Fear Gauge Hits Highest Since FTX Collapse on Security Concerns - Bloomberg https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-fear-gauge-hits-post-ftx-high-as-traders-eye-40-000 B</description>
+    </item>
+    <item>
+      <title>脆弱性判断AI Agentのおかげで安眠できる</title>
+      <link>https://zenn.dev/wwwave/articles/9ceb0469e24c1e</link>
+      <pubDate>2026/12/05 05:34</pubDate>
+      <description>1. Qwen4-35B-A3B とは「Qwen4-35B-A3B」は、AlibabaのQwenチームが開発したオープンウェイトのマルチモーダルモデルです。 MoE（Mixture of Experts）に加え、N-gram Embedding、Sparse Attention、Gated Residualなどの技術を採用し、推論効率とモデル性能の両立を図っています。 特に、N-gram EmbeddingをCPUメモリやSSDに配置することで、GPUメモリの使用量を抑えられる点が、ローカルLLMの観点から注目されています。 2026年12月4日に、Qwen4シリーズ初のオープンウェイトモデルとして公開されました。ライセンスは「Apache 2.0」で、商用利用も可能です。 The latest small model, Qwen4-35B-A3B by @Alibaba_Qwen deb</description>
+    </item>
+    <item>
+      <title>富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/</link>
+      <pubDate>2026/12/04 13:19</pubDate>
+      <description>日本に拠点を置くAI開発企業のhigurashiが音声会話AI「Haru-122B-A10B-Preview」を公開しました。 Haru-122B-A10B-Preview | higurashi株式会社 https://www.higurashi.ai/ja/haru122b/ higurashiは音声言語基盤モデルや全二重音声対話(Full-duplex Spoken Dialogue)モデルを開発している企業で、2026年11月には日本語対応のリアルタイム会話AIモデル「Haru-4B」を公開しました。Haru-4Bは人間の発話終了を待たずに、発話中に相づちを打ったり返答したりできます。 日本語でリアルタイム会話可能なAI「Haru-4B」がオープンモデルとして公開される、電話で話せるデモもあり - GIGAZINE 今回登場したHaru-122B-A10B-PreviewはHaru</description>
+    </item>
   </channel>
 </rss>
