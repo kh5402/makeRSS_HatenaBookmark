@@ -280949,5 +280949,59 @@ June 6, 2026</description>
       <pubDate>2026/12/04 13:19</pubDate>
       <description>日本に拠点を置くAI開発企業のhigurashiが音声会話AI「Haru-122B-A10B-Preview」を公開しました。 Haru-122B-A10B-Preview | higurashi株式会社 https://www.higurashi.ai/ja/haru122b/ higurashiは音声言語基盤モデルや全二重音声対話(Full-duplex Spoken Dialogue)モデルを開発している企業で、2026年11月には日本語対応のリアルタイム会話AIモデル「Haru-4B」を公開しました。Haru-4Bは人間の発話終了を待たずに、発話中に相づちを打ったり返答したりできます。 日本語でリアルタイム会話可能なAI「Haru-4B」がオープンモデルとして公開される、電話で話せるデモもあり - GIGAZINE 今回登場したHaru-122B-A10B-PreviewはHaru</description>
     </item>
+    <item>
+      <title>ソフトウェアファクトリーでAIが「問題なし」と報告した動作確認を、どこまで信用できるか - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261207</link>
+      <pubDate>2026/12/07 09:45</pubDate>
+      <description>西澤誠也 理化学研究所 計算科学研究センター 複合系気候科学研究チーム／次世代計算基盤アプリケーション開発ユニット 上級研究員。京都大学大学院理学研究科博士課程修了。大気物理・気象シミュレーションを専門とし、気象・気候モデリング基盤「SCALE」の開発やGPU対応に携わる。生成AIを活用した科学技術計算ソフトウェアの新たな開発手法を目指す「Spec-to-Science」プロジェクトでは、研究開発課題責任者（PI）を務める。 Web 誕生から約70年。プログラミング言語「Fortran」は、今もGPUを活用した科学計算の現場で使われています。新しい言語や技術が次々と登場するなか、なぜFortranは使われ続けているのでしょうか。 気象・気候シミュレーションのための基盤ライブラリと、それを利用したモデル群からなる「SCALE」の開発に携わる理化学研究所の西澤誠也さんに、Fortranが科学計</description>
+    </item>
+    <item>
+      <title>「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える</title>
+      <link>https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64</link>
+      <pubDate>2026/12/07 09:23</pubDate>
+      <description>AIを軍事兵器や戦争の作戦立案に統合する動きが進められており、すでにウクライナ・パレスチナ・イランなどへの軍事攻撃にAIが利用されています。AIや安全保障の研究者、ジャーナリストらが、戦争や軍事侵攻の際にAIを用いて人々を殺害する「AIキルチェーン」がどうなっているのかを示したウェブサイト「Anatomy Of An AI Kill Chain」を公開しました。 Anatomy Of An AI Kill Chain https://ai-killchain.airwars.org/ AIを戦争に利用することの是非は広く議論されているものの、AIキルチェーンの実態についてはあまりよく理解されていません。研究者らによると、今日の軍事AIは単一の包括的なプログラムではなく複数のAIアルゴリズムが重なり合って構成されており、人間が行う作業を自動化するとともに人間による監視が失われつつあるとのこと</description>
+    </item>
+    <item>
+      <title>SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/07/2000003751/</link>
+      <pubDate>2026/12/07 05:52</pubDate>
+      <description>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティングやサーバサイドレンダリング（SSR）、静的サイト生成（SSG）など多数の機能を備えています。 Next.js 16.5では、Rust製のJavaScript/TypeScriptバンドラーであるTurbopackのコンパイルが大幅に高速化され、使用メモリも削減されました。 従来はデプロイのたびにキャッシュが無効化されていましたが、16.5では依存コードや環境変数に変更がなければ前回のキャッシュを利用でき</description>
+    </item>
+    <item>
+      <title>日本列島の「きょうの装い」が眺められるサイト「yosooi」を作りました。｜地図とかデザインとか</title>
+      <link>https://note.com/chizutodesign/n/ne5e204b8c607</link>
+      <pubDate>2026/12/07 01:16</pubDate>
+      <description>こんにちは、株式会社ドットログのひよっこセキュリティエンジニアです。 今回は、私の生業としている脆弱性診断の強みでもある手動診断について、自動スキャンとの違いを交えながらお話しします。 目次 はじめに 自動スキャンが得意なこと 自動・手動・コードレビューの役割分担 自動スキャンが見落とすもの 1. ビジネスロジックの脆弱性 2. 複雑な IDOR（水平権限昇格） 3. 競合状態 4. 多段階の攻撃チェーン 5. 認証フローのバイパス 6. SSRF の複雑なケース 手動診断のアプローチ AI を活用した自動ツールについて 手動診断にも限界はある まとめ 参考資料 はじめに 「脆弱性診断ツール、導入してますよ」 そう言われることがあります。ZAP や Burp Suite などの自動スキャン、確かに有効なツールです。最近では AI（LLM）を組み込んだ診断ツールも増えてきました。 でも、手動</description>
+    </item>
+    <item>
+      <title>1台のRTX 3060Tiだけで作った言語モデル「Lyra-326M」が登場、開発者は14歳</title>
+      <link>https://gigazine.net/news/20261206-lyra-326m/</link>
+      <pubDate>2026/12/06 19:09</pubDate>
+      <description>imozuru：https://github.com/MaryCache/imozuru Qiita記事：https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299 AIで調べたその情報、本当に正しいですか？ 今回はClaude code・Codex・Antigravityなど、AIエージェント用のリサーチスキル『imozuru』をご紹介しています。 論文など原文をたどってくれるimozuruは、本物の知識をがんがんインプットしたい人に超絶おすすめです！ ＜お知らせ＞ ■ ウェブマニアの視聴者さんが集まる公認Discordサーバーはこちら →https://discord.gg/webmania ■ ボカロ解説＆考察チャンネル！ボカロ好きはぜひ♪ →https://www.youtube.com/channel/UC4lhfl9c6</description>
+    </item>
+    <item>
+      <title>「あなたはいくつ知ってる？　コードの品質を上げる自動テスト手法n選」というタイトルで登壇しました #funabashidev | DevelopersIO</title>
+      <link>https://dev.classmethod.jp/articles/lt-funabashi-dev-7-ai-driven-testing-methods/</link>
+      <pubDate>2026/12/05 17:52</pubDate>
+      <description>はじめに 最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。 調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。 で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能をつけてもらうことにもハマっています。 今回は、どんな工夫をすると便利なのか、いくつか紹介したいと思います。 とりあえずHTMLにしてもらう Microsoft 365 Copilotに何かを調べてもらうと、情報量が多くなって、回答を読むだけでも結構大変なことがあります。 そんなときは、こんな感じでお願いしてみます。 今の内容を見やすいHTMLにして 表や図などを使って整理してもらえるので、内容を確認するのが楽になります。 ただ、HTMLって文章や画像を表示する以外にも使い方があります。 例えばボタンを押したり、計算したり、</description>
+    </item>
+    <item>
+      <title>米AI、ネットの脆弱性発見　大手2社が声明、将来的に影響も（共同通信） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/973496e0defe4ffbf6e36c7163220e6239f66f8e</link>
+      <pubDate>2026/12/06 11:19</pubDate>
+      <description>おはこんばんにちは。Shinguです。 今回は、富士通の新技術である 「PHOTON」(正式名称：Fujitsu Kozuchi PHOTON) を論文から再構築し、独自に実装してみました。 論文を読んでいたら、実際に自分の環境でも動かしてみたくなったんですよね。 で、そもそもPHOTONとは何なのか。簡単に説明すると、従来のTransformerがトークン単位でコンテキストを扱うのに対し、PHOTONはコンテキストを階層的に圧縮し、必要な情報を復元しながら生成するアーキテクチャです。 これによって、長いコンテキストを処理する際のKVキャッシュへのアクセス負荷を抑え、メモリ効率と推論速度の向上を図っています。 今回は、この論文で提案されている技術を参考に、既存のLLMに適用する形で独自に実装してみました。 そして、実際に動かしてみたところ、かなり面白い結果が出ました。 実験条件及び環境使用</description>
+    </item>
+    <item>
+      <title>あなたのAIはまだ、「ものの調べ方」を知らない。──調査スキル「imozuru」を作ってバズった話 - Qiita</title>
+      <link>https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299</link>
+      <pubDate>2026/11/17 13:38</pubDate>
+      <description>「P=BQPを証明した」との情報を否定したマーク・チェン氏の投稿（出典：OpenAI 最高研究責任者マーク・チェン氏）（ビジネス+IT）　OpenAIが計算量理論の未解決問題「P=BQP」を証明し、米情報機関へ伝えたとする未確認情報が12月4日（米国時間）に拡散した。これに対しOpenAIの研究者ダン・ロバーツ氏はX（旧Twitter）で成果の存在を否定した一方、同社から公式声明は出ていない。複数の海外メディアが報じた騒動の経緯と、現代暗号に及ぼす技術的影響を整理する。 未確認の投稿とOpenAI研究責任者の否定（図版：ビジネス＋IT編集部） 米実業家の未確認投稿で量子株とBTCが急落、OpenAI研究者は否定　2026年12月4日（米国時間、日本時間5日未明）、米元ヘッジファンドマネージャーのマーティン・シュクレリ氏が、自身が共同創業した企業の運営する金融データ端末「Godel Term</description>
+    </item>
+    <item>
+      <title>Why AI Software Factories Fail: Mine Was a Mistake</title>
+      <link>https://tej.as/blog/ai-software-factories-were-a-mistake</link>
+      <pubDate>2026/12/05 10:46</pubDate>
+      <description>【ニューヨーク共同】米グーグル傘下のユーチューブは4日、全てを人工知能（AI）で生成した楽曲を定額課金の収益分配対象から外すと発表した。アーティストに、自身の声を模倣した作品を検出するツールも提供し、削除申請にも応じる。</description>
+    </item>
   </channel>
 </rss>
