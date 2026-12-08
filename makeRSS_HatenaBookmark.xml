@@ -281309,5 +281309,197 @@ June 6, 2026</description>
       <pubDate>2026/12/05 10:59</pubDate>
       <description>グーグルは11月12日（米国時間）、新モデル「Gemini 4 Hydrogen（以下Hydrogen）」を発表した。標準のhigh設定で、旧モデルGemini 3.8 Flashよりタスクを2.5倍速く終えられるという。さらに、“でっち上げ”の主張も5倍以上減らしたとしている。無料アカウントでも利用できるので、旧モデルや他のモデルと同様の課題で性能を比較してみる。 新モデル「Gemini 4 Hydrogen」とは HydrogenはGemini 4系の中でも速さを重視したモデルだ。入力はテキスト、画像、音声、動画に対応し、コンテキストは100万トークンまで扱える。思考レベルはlow、medium、high、xhighを選択でき、Gemini 3.8 Flashから乗り換える人向けの大幅アップグレードと位置づけられている 現在のGemini 4のラインアップを以下の表にまとめる。 モデル</description>
     </item>
+    <item>
+      <title>私は“AIエージェント”自律の先にあるものは | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261208de88281</link>
+      <pubDate>2026/12/08 19:48</pubDate>
+      <description>以下、プレスリリースの全文を掲載しています KADOKAWA×はてなが共同開発。AIと話しながら、自分で書く小説エディタ「RIKU」、誰でも無料で始められるオープンβテストを開始！物語を書くのは、あなた。その隣に相棒を 株式会社KADOKAWA 株式会社KADOKAWA（本社：東京都千代田区）は、株式会社はてな（本社：京都市中京区）と共同で開発を進める、AIを活用した次世代小説エディタ「RIKU」のオープンβテストを12月8日（火）より開始いたします。 これまで「RIKU」は、クローズドβテストとして当選者限定でサービスを提供してまいりましたが、今回のオープンβテスト開始に伴い、招待や事前応募なしで、どなたでも無料プランからRIKUを使い始められるようになりました。AIをより多く使いたい方向けに、有料プランもご用意しています。 RIKUは、あなたが自分の手で書くための小説エディタです。何を</description>
+    </item>
+    <item>
+      <title>AIが提案したデッキ改造案を、家のPCで3000回対戦させて検証したら棄却された</title>
+      <link>https://zenn.dev/daimo0120/articles/ea7292045ddd0b</link>
+      <pubDate>2026/12/08 20:33</pubDate>
+      <description>AIエージェントに買い物を任せるとき、普段のクレジットカードを渡さずに済むAI専用のカードが登場した。家計簿アプリなどを手掛けるスマートバンク（東京都品川区）は12月8日、ウォレットアプリ「ワンバンク」で、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供を始めた。入金した金額の範囲でAIに支払いを任せる仕組みで、同社は個人向けに国内で発行する円建てのAIエージェント向けプリペイドカードとしては「日本初」としている。 ITmedia NEWSの取材に対し、スマートバンクは米MetaのAIエージェント「Muse」の日本上陸が開発のきっかけだったと回答した。堀井翔太CEOは「人に代わってAIが商品を探して購入する流れは、不可逆なものになるだろう」と述べている。 入金した分しか使えない、AI用の財布 AIカードはワンバンクのアプリで発行するVisaのバーチャルカードだ。AI専</description>
+    </item>
+    <item>
+      <title>AI作曲のSuno、「人の創作」示すバッジ導入へ　YouTubeに賛同</title>
+      <link>https://japan.cnet.com/article/35256015/</link>
+      <pubDate>2026/12/08 17:45</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/101dd93ef1efdc06fe597f98a0e6d2df8943511c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2162%2F917%2Fmio00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘</title>
+      <link>https://gigazine.net/news/20261208-claude-code-bug-report/</link>
+      <pubDate>2026/12/08 18:20</pubDate>
+      <description>著名な写真コンテストの入賞作品をめぐり、SNS上で「AIで生成したのではないか」といった声が相次ぐ異例の事態となり、主催者側は「AIではない」と説明しています。 この写真コンテストは、大手精密機器…</description>
+    </item>
+    <item>
+      <title>今週のはてなブックマーク数ランキング（2026年12月第1週） - はてなブックマーク開発ブログ</title>
+      <link>https://bookmark.hatenastaff.com/entry/2026/12/08/164423</link>
+      <pubDate>2026/12/08 16:44</pubDate>
+      <description>はじめに 先日、何気なく自分のGitHubユーザー名でエゴサをしていたところ、見覚えのない論文が検索結果に出てきました。 タイトルは日本語訳で 「 サプライズ・マスキング：モデルの尤度を用いたプライベートデータのフィルタリング 」。 著者の所属を見てみると、OpenAI と書かれています。 なんでOpenAIの論文が自分のエゴサで引っかかるんだろうと思いながら本文を読んでみると、 私が個人開発しているOSSの ExStruct が研究実験に使われていました。 もちろん、OpenAIから事前に連絡があったわけでもなく、私自身もこの論文の存在を全く知りませんでした。 せっかくの機会なので、どのような研究に使われていたのか、なぜ自分のOSSが選ばれたのか、そして今回の出来事を通じて感じたことを書いてみたいと思います！ ExStructとは ExStructは、Excelファイルの内容をLLMやプ</description>
+    </item>
+    <item>
+      <title>@momotomo1 のポスト on X（2026-12-07 20:58） / X</title>
+      <link>https://x.com/momotomo1/status/2129908471579713804</link>
+      <pubDate>2026/12/08 12:04</pubDate>
+      <description>米Anthropicのダリオ・アモデイCEOは12月6日（現地時間）、Xへの投稿で、中国を含む世界規模でのAI開発の一時停止が、各国の順守状況を検証できる形で実現するのであれば、賛成する考えを示した。ただし、その実現や長期にわたる維持の可能性は極めて低いとし、より現実的な選択肢として、世界的にAI開発のペースを落とすことを改めて提案した。 アモデイ氏は、9月に公開したエッセイ「We Must Pace the Frontier」と、11月に公開したその続編での主張を改めて説明する形で投稿した。Anthropic単独、あるいは米AI業界だけで開発を一時停止すべきではないとの立場は変わっていない。 具体的には、民主主義国では強力な法規制でAI開発のペースを抑え、中国に対してはAI向け半導体の輸出規制やモデル蒸留の取り締まり、AI開発企業のセキュリティ強化などで開発を減速させる。また、生物兵器な</description>
+    </item>
+    <item>
+      <title>DDR4をDDR5サーバーで利用できるCXL 2.0メモリ拡張カードがPenguin Solutionsから - エルミタージュ秋葉原</title>
+      <link>https://www.gdm.or.jp/pressrelease/2026/1208/663787</link>
+      <pubDate>2026/12/08 14:02</pubDate>
+      <description>GitHubGitHub Pages利用規約 著者 高橋 実来（Miku Takahashi） GitHub Pages で性的な Web サイトを公開する手順をまとめます。 手順書を書くには、仕様書を読む必要があります。GitHub Pages の仕様書とは、規約です。5種類読みました。 この記事に性的な内容は出てきません。出てくるのは規約の英文だけです。 前提条件: 規約を読む（5種類） GitHub Terms of Service（利用規約） GitHub Acceptable Use Policies（禁止事項。以下 AUP） GitHub Sexually Obscene Content（AUP の個別ページ） GitHub Terms for Additional Products and Features（Pages の節） GitHub Pages limits（Page</description>
+    </item>
+    <item>
+      <title>AIが止まった世界で，客の話を聞いて1冊の本を手渡す。少女とロボットが営む書店が舞台のアドベンチャー「終末後書店」［G-EIGHT］</title>
+      <link>https://www.4gamer.net/games/064/G106426/20261207032/</link>
+      <pubDate>2026/12/08 07:42</pubDate>
+      <description>米Anthropicに所属する数学者のレベント・アルポーゲ氏は12月7日（現地時間、以下同）、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。証明の詳細は近日中に公開するとしている。 ABC予想は、整数の足し算と掛け算の関係を扱う予想で、1985年に提起された。これが成り立つと、整数に関する他の多くの問題を解く手掛かりになるとされている。数学者の望月新一氏が「宇宙際タイヒミューラー理論」により解決したとする論文を発表している一方、一部には証明に問題があると指摘する研究者もいる。 アルポーゲ氏によると、ABC予想以外にも数学の難問に関して複数の成果を得たという。問題の背景にある「正しい定義」（the right definition）の発見が鍵だったと主張している。 アルポーゲ氏は11月20日</description>
+    </item>
+    <item>
+      <title>撤退します｜kokoperi</title>
+      <link>https://note.com/komoriya/n/n3e3994ca9cc6</link>
+      <pubDate>2026/12/07 20:27</pubDate>
+      <description>GitHubは12月7日（現地時間）、AIコーディング支援「GitHub Copilot」の新機能「Copilot Fusion」の一般提供を開始しました。AIに長い開発作業を任せる際、作業の一手ごとに、どのAIモデルを、どの手順で、どの程度深く考えさせるかを自動で決定する機能です。研究プレビュー「Project HydraFusion」を製品化したもので、Copilotのすべてのプランで利用できます。 同社によると、1時間規模のコーディング作業はAIモデルを数百回呼び出します。その大半はファイルの読み取りやテストの実行といった定型の処理で、作業の成否を左右する呼び出しは一部です。すべてを最上位のモデルに送ると定型の処理に過大な費用を要し、すべてを安価なモデルに送ると難所で失敗します。Copilot Fusionはこの見極めを自動化します。 利用者が選ぶのは「Standard」「High」</description>
+    </item>
+    <item>
+      <title>AIに「使われた分だけ払う」はなぜ難しい？　「許諾済み漫画データセット」は権利者還元の答えになるか</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/08/2000003743/</link>
+      <pubDate>2026/12/08 11:07</pubDate>
+      <description>株式会社はてな（代表取締役社長：栗栖義臣／本社所在地：京都市中京区）は、株式会社KADOKAWA（本社所在地：東京都千代田区、以下「KADOKAWA」）と共同開発する、AIを活用した次世代小説エディタ「RIKU」について、本日2026年12月8日よりオープンβテストを開始したことをお知らせします。 「RIKU」は、2026年8月よりクローズドβテストとして当選者限定でサービスを提供してまいりました。今回のオープンβテスト開始に伴い招待制を終了し、招待や事前応募なしで、どなたでも無料プランから「RIKU」を使い始められるようになりました。 当社では、オープンβテスト以降もKADOKAWAとともに、サービス企画、機能開発、マネタイズを含めたサービス成長に取り組んでまいります。 ▽「RIKU」について サービス名：RIKU（リク） URL：riku.ink 公式X：@KADOKAWA_RIKU</description>
+    </item>
+    <item>
+      <title>Ubisoft『レイマン』最新作にて、開発スタッフの“隠し会社批判メッセージ”が見つかる。「AI推進」「リモートワーク廃止」に恨み節炸裂、とんだ置き土産 - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261208-483280/</link>
+      <pubDate>2026/12/08 12:31</pubDate>
+      <description>Pythonでバックエンド開発を始める場合、FastAPIやDjangoを学ぶ人は多いと思います。しかし、実際にサービスを開発するとなると、Webフレームワークの知識だけでは十分ではありません。 海外のPythonコミュニティで、バックエンド開発者が学ぶべきPythonライブラリについて、興味深い議論がありました。ここで挙げられたライブラリを中心に、データベース、外部APIとの通信、テスト、非同期処理、ログ管理など、実際のバックエンド開発に必要な技術を整理してみましょう。 FastAPIを覚えただけでは、バックエンドは完成しないFastAPIを使えば、数行のコードでAPIを作成できます。しかし、実際のサービスを開発するためには、さまざまな機能が必要になります。 Pythonバックエンドを構成する技術の一例Webフレームワークは、バックエンドを構成する技術の一つにすぎません。その周辺にどのよ</description>
+    </item>
+    <item>
+      <title>⌘Cを2回押すだけ。Claude Codeで作ったMac翻訳アプリ - Nature Engineering Blog</title>
+      <link>https://engineering.nature.global/entry/claude-code-mac-translator</link>
+      <pubDate>2026/12/08 12:20</pubDate>
+      <description>数学の難問「リーマン予想」を人工知能（AI）を使って証明したと発表した米数学者レベント・アルポゲ氏（34）が8日（日本時間）、今度は「ABC予想」など数論の難問を一挙に証明したと主張した。成果は10…</description>
+    </item>
+    <item>
+      <title>AIエージェントの全社展開とガバナンスをどう両立させる？　伊藤忠が明かす安全な実装法</title>
+      <link>https://www.itmedia.co.jp/enterprise/articles/2612/07/news032.html</link>
+      <pubDate>2026/12/07 11:32</pubDate>
+      <description>こんにちは。MonotaROでWeb広告運用を効率化・自動化するためのシステム開発を担当している、広告システムチームの早川です。 「AIの成果物に対しては、人が責任を持ちましょう」 普段からAIを使っている方であれば、一度は聞いたことがある言葉ではないでしょうか。私も日々の開発業務でAIを活用しており、この考え方には納得しています。 さて、この「責任を持つ」とは具体的に何をすることでしょうか。 AIの回答を鵜呑みにしない。生成されたコードをレビューする。必要なテストを実施する。いくつかの行動は思い浮かびます。しかし、それをしていれば責任を果たしたと言えるのか、何をどこまで確認すればよいのかと考え始めると、私はうまく説明できませんでした。 今回はある会話をきっかけに、この問いについて自分なりに整理した内容を紹介します。日頃AIを使う中で、同じように「責任」という言葉に立ち止まった方にとって、</description>
+    </item>
+    <item>
+      <title>日程調整「3時間→1時間」に　Anthropic日韓“1人広報”が明かすClaude実践術</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/08/news021.html</link>
+      <pubDate>2026/12/08 07:11</pubDate>
+      <description>OpenAI、Microsoft、NVIDIA、Notion Labsの米4社は12月7日（現地時間）、AIエージェント間の相互運用性を高めるためのイニシアチブ「Interoperable Context」を立ち上げたと公開書簡で発表した。ユーザーが選んだ複数のAIツールで、自分のコンテキスト（習慣、好み、信頼する情報源、仕事の進め方など）を共有できるようにすることが目的だ。 共有の対象として、3つの例を挙げている。まず、複数のエージェントが共通で参照するナレッジベース。次に、1度作っておけば複数のエージェントで再利用できるプラグイン、スキル、指示。そして、あるエージェントが作成した文書や成果物を、別のエージェントでもそのまま使えるようにすることだ。 一方、すべてのデータを共有する必要はないとしている。会話履歴やメモリ、パーソナライズ情報、その他の内部状態については、各エージェントやプラッ</description>
+    </item>
+    <item>
+      <title>確認の電話のかけ直しを、Amazon Connect と Lex のボイスボットに任せるまで - Speee DEVELOPER BLOG</title>
+      <link>https://tech.speee.jp/entry/follow-up-calls-voicebot</link>
+      <pubDate>2026/12/08 11:35</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/039bbf2e6f7f02a7d91bae3f0e54e93fdabcfc51/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2162%2F522%2Fm12.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>政府 建設分野の人手不足対応“AI導入加速 業務量削減目指す” | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261207de87960</link>
+      <pubDate>2026/12/07 21:18</pubDate>
+      <description>大規模言語モデル(LLM)に代表されるAIが生成するユーザーインターフェース(UI)にはしばしば「不必要で過剰な装飾」や「文脈にそぐわない構造」といった不自然な要素が見られることがあり、AIの介在を嗅ぎつけられてしまうことから「臭い」にたとえられることがあります。ビーレフェルト大学の研究グループBIREPはAI生成UIの「臭い」について分析を行い、人間工学に基づく洗練されたインターフェースを構築するための実践的なガイドラインをGistにて公開しています。 LLM UI Smells https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb 例えば映画制作では、カメラ配置・照明・動きはすべて物語の進行と観客の理解を助けるためだけに存在します。UI/UXデザインも同様であり、視覚的な装飾やレイアウトはすべて「ユーザーを導く」「</description>
+    </item>
+    <item>
+      <title>「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/08/news039.html</link>
+      <pubDate>2026/12/08 07:12</pubDate>
+      <description>アメリカの実業家、イーロン・マスク氏がともにCEOを務める、宇宙開発やAI事業を展開する「スペースX」と、EV＝電気自動車メーカー「テスラ」は、経営統合に向けた協議を打ち切ったと発表しました。実現すれ…</description>
+    </item>
+    <item>
+      <title>2026年に買ったもの</title>
+      <link>https://anond.hatelabo.jp/20261206154009</link>
+      <pubDate>2026/12/06 16:00</pubDate>
+      <description>こんにちは。エムスリー、プロダクトデザイナーの大月です。 AIを使うようになって、プロトタイプはいくらでも作れるようになりました。 そして、AIで作ったプロトは、どうしてもつくり込みすぎてしまいます。 だから最近の私は、現場（医療機関）に「引き算」をしに行くつもりで足を運んでいます。 この記事では、なぜ人はAIでつくり込みすぎるのか、それがどう罠になるのか、現場で何を見ると引き算ができるのか、それをチームでどうやっているのか書きます。 機能やアイデアを足すのは、簡単になったが... つくり込みは、なぜ罠なのか 素早く出せなくなる 価値がぼやける 運用が重くなる 取り下げられなくなる 現場には、引き算をしに行く 引き算実践のための3つの観点：行動・頻度・熱量 引き算は、チームでやる PdMもエンジニアも、現場にみんなで行く チームの学習が、成果に直結するようになった おわりに We are</description>
+    </item>
+    <item>
+      <title>ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか</title>
+      <link>https://zenn.dev/dalab/articles/574b7fd4c42313</link>
+      <pubDate>2026/12/07 14:45</pubDate>
+      <description>OpenAIがAIを用いて「滑らかな4次元ポアンカレ予想」を反証したとする未査読論文を公開しました。 math/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 at main · openai/math · GitHub https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI | Nature https://www.nature.com/articles/d41</description>
+    </item>
+    <item>
+      <title>「AIによって暗号化が突破されたのでは？」という推測の続報、新しいアルゴリズムによってNビット楕円曲線鍵がN/2ビットからN/3ビットに低下</title>
+      <link>https://gigazine.net/news/20261207-encryption-breached/</link>
+      <pubDate>2026/12/07 21:34</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/219d85153b0a73f37a5d257b39c30f42275c6ec5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2162%2F361%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AIモデル検閲解除ツール「Heretic」の開発は今後も続く</title>
+      <link>https://gigazine.net/news/20261207-heretic-continue/</link>
+      <pubDate>2026/12/07 14:13</pubDate>
+      <description>みなさん、こんにちわ！ 大LLM時代なので自分好みに好き放題調整した自分しか使わないアプリを量産するのがとても楽になりましたね！ 僕もポケモ⚪︎ンGOのイベントカレンダーとかシンプルなTodoアプリとか、あとはiPhoneでスキャンした3DGSのデータに位置情報を付与するアプリとか、そういったミニアプリをたくさん作って生活を便利にしています！ ただ、当たり前ですが、普通にWebアプリを作ってデプロイすると、URLを知っている人なら誰でも開けてしまいますし、ネイティブのアプリを作ってもApple税を払ってないとアプリの永続化ができなかったり… 意外と制約多いですよね。Webって。 「どうせ住所すらオープンデータみたいなもんや。Todoごとき好きに見んかい。」という強者は好きにすればいいんですが、まぁ普通はそうではないので… で、最近だとClaudeのArtifactsとかがすごい便利で、自分</description>
+    </item>
+    <item>
+      <title>Google、言葉だけでゲームを作れるAI「Pillowfort」公開　日本でも無料</title>
+      <link>https://japan.cnet.com/article/35255941/</link>
+      <pubDate>2026/12/07 15:42</pubDate>
+      <description>旧NotebookLMこと「Gemini Notebook」に追加されたウェブサイト作成機能がマジですごい。 https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/ https://support.google.com/gemininotebook/answer/18945748?hl=ja 使い方は簡単で、好きなソースを突っ込んで、チャット欄に「〜をウェブサイト内に作成して」と入力するだけ。 多少の制約はあるものの、ウェブサイトの中に収まるものならありとあらゆるインタラクティブなコンテンツを作ってくれる。 個人的にヤバいと思った活用法がこれ。 小説をゲーム化する 青空文庫やProject Gutenberg（Google Play ブックスも一部いける？）あたりの小説をソースにぶち</description>
+    </item>
+    <item>
+      <title>ソフトウェアファクトリーをつくってわかった14の教訓(14 Lessons from Software Factory Building) - Qiita</title>
+      <link>https://qiita.com/uehaj/items/8fec0c0f5488007fffea</link>
+      <pubDate>2026/12/07 13:07</pubDate>
+      <description>By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic. Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time, going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier: they could each adopt “common limits” based on loss and other measurements, and commit not to cross each limit until the</description>
+    </item>
+    <item>
+      <title>GitHub - nekomimianko/vlm-judged-pen-trace</title>
+      <link>https://github.com/nekomimianko/vlm-judged-pen-trace</link>
+      <pubDate>2026/12/06 13:24</pubDate>
+      <description>「生成AIを使って制作したファンアートの投稿はご遠慮ください。クリエイターの方々を傷つけることになります」 歌手のAdoさんは12月7日、こんな内容の英文ポストをXに投稿した。生成AIによるファンアートに加え、他のクリエイターが制作したイラストやアニメをAIに入力して生成したイラスト・GIFの投稿も控えるよう求めている。 Adoさんは以前から、生成AI製ファンアートを控えるよう呼び掛けていたが、世界のファンに改めて対応を求めた形だ。</description>
+    </item>
+    <item>
+      <title>ソフトウェアファクトリーを目指したら、シンプルな開発フローにたどり着いた件 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/technology/88624/</link>
+      <pubDate>2026/12/07 07:02</pubDate>
+      <description>こんにちは。ファインディ株式会社でアプリケーションエンジニアをしている西村です。 ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用しています。メンバーによっては週間リミットをあっという間に使い切ってしまうことが増えているため、Claude Codeのトークン量を削減する手段を探していました。 Claude Codeのトークン量を下げる手段は、コマンド出力の圧縮、コード検索の追加、設定の見直しなど数多く紹介されています。どれも魅力的ですが、自分たちのリポジトリでトークン量がどれだけ下がるかは、測ってみるまで分かりません。 私は社内のリポジトリ3つを対象に、8条件、計480回のA/B計測をしました。計測の結果、私の環境では、10%を超える節約が見えた手段はありませんでした。使い方によっては、費用が2割ほど上がったケースもありました。 この記事では、トークン費</description>
+    </item>
+    <item>
+      <title>【笠原一輝のユビキタス情報局】 AWSのGPUキラー新製品「Trainium3SR」と「Trainium4」の正体</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/ubiq/2162222.html</link>
+      <pubDate>2026/12/07 08:08</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/02c2186d96f375114ad5120723e6585c3f46fa68/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2162%2F321%2FPH01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/07/2000003755/</link>
+      <pubDate>2026/12/07 08:06</pubDate>
+      <description>はじめに 生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこではないのかもしれません。 AIを使って速くなるのは、開発者だけではないからです。 攻撃者もAIを使えます。 その前提に立つと、これからのセキュリティ設計では「脆弱性を作りこまないこと」だけでなく、 脆弱性が見つかり、攻撃が始まっても生き残れること まで考えてシステムを設計する必要があります。 本稿では、そのための考え方を Harden / Adapt / Minimize の3つに整理します。 1. これまで攻撃者には「材料」と「時間」が必要だった もちろん</description>
+    </item>
+    <item>
+      <title>各社 ontology プロダクトの思想を比較する</title>
+      <link>https://zenn.dev/aishift/articles/22a98ea5311bed</link>
+      <pubDate>2026/12/06 22:21</pubDate>
+      <description>AIを軍事兵器や戦争の作戦立案に統合する動きが進められており、すでにウクライナ・パレスチナ・イランなどへの軍事攻撃にAIが利用されています。AIや安全保障の研究者、ジャーナリストらが、戦争や軍事侵攻の際にAIを用いて人々を殺害する「AIキルチェーン」がどうなっているのかを示したウェブサイト「Anatomy Of An AI Kill Chain」を公開しました。 Anatomy Of An AI Kill Chain https://ai-killchain.airwars.org/ AIを戦争に利用することの是非は広く議論されているものの、AIキルチェーンの実態についてはあまりよく理解されていません。研究者らによると、今日の軍事AIは単一の包括的なプログラムではなく複数のAIアルゴリズムが重なり合って構成されており、人間が行う作業を自動化するとともに人間による監視が失われつつあるとのこと</description>
+    </item>
+    <item>
+      <title>これからのAI導入に必須！アクセンチュアのジャーニーを活用してビジネス成長を加速｜0xpanda alpha lab</title>
+      <link>https://note.com/panda_lab/n/n930d405526ee</link>
+      <pubDate>2026/12/06 18:44</pubDate>
+      <description>SaaS統合管理サービス「Josys」を運営するジョーシスは12月4日、第三者による不正アクセスを受け、利用企業が外部アプリケーション連携用に登録していたアクセスキーが窃取された可能性があると発表した。影響範囲は調査中。対象企業に対して、アクセスキーの無効化と再発行を求めている。 漏えいした可能性があるのは、利用企業がJosysの連携画面で登録したアクセスキー。Google Workspace、Microsoft 365などとのOAuth方式での連携と、カスタムスクリプトを用いた連携（Josys App Script、AI Integration）は現時点で影響を受けていない。Josysで管理しているSaaS・AIアプリケーション上の従業員（個人）のID・パスワードの窃取もないとしている。 不正アクセス発覚まで約2日半 不正アクセスは11月30日未明に発生。同社は約2日半後の12月2日午後</description>
+    </item>
+    <item>
+      <title>Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に</title>
+      <link>https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html</link>
+      <pubDate>2026/12/07 01:36</pubDate>
+      <description>&amp;#39;;target.appendChild(exp);var opened=false;function openAd(){if(opened)return;opened=true;trig.classList.add(&amp;#39;is-gone&amp;#39;);exp.classList.add(&amp;#39;is-open&amp;#39;);var cs=document.getElementById(&amp;#39;tspHCursorStyle&amp;#39;);if(cs&amp;amp;&amp;amp;cs.parentNode)cs.parentNode.removeChild(cs);}trig.addEventListener(&amp;#39;click&amp;#39;,openAd);var closeBtn=document.getElementById(&amp;#39;tspHClose&amp;#39;);if(closeBtn){closeBtn.addEventListener(&amp;#39;click&amp;#39;,function(){exp</description>
+    </item>
   </channel>
 </rss>
