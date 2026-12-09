@@ -281501,5 +281501,184 @@ June 6, 2026</description>
       <pubDate>2026/12/07 01:36</pubDate>
       <description>&amp;#39;;target.appendChild(exp);var opened=false;function openAd(){if(opened)return;opened=true;trig.classList.add(&amp;#39;is-gone&amp;#39;);exp.classList.add(&amp;#39;is-open&amp;#39;);var cs=document.getElementById(&amp;#39;tspHCursorStyle&amp;#39;);if(cs&amp;amp;&amp;amp;cs.parentNode)cs.parentNode.removeChild(cs);}trig.addEventListener(&amp;#39;click&amp;#39;,openAd);var closeBtn=document.getElementById(&amp;#39;tspHClose&amp;#39;);if(closeBtn){closeBtn.addEventListener(&amp;#39;click&amp;#39;,function(){exp</description>
     </item>
+    <item>
+      <title>AI時代もUnit Testは必要なのか？ E2E Testとの使い分けと新しいテスト設計 - レバテックLAB</title>
+      <link>https://levtech.jp/media/detail_980/</link>
+      <pubDate>2026/12/09 10:29</pubDate>
+      <description>改定後の利用ポリシーでは、実際のシステムで広く使われる暗号が対象で、旧式の暗号方式も含む。暗号の安全性を支える数学の問題について、新たな解法を考案したり、既存の解法を改良したりする目的でClaudeを使うことも禁じる。 同社は「Claude Opus 5.5」「Claude Fable 5.2」「Claude Mythos 5.2」の3モデルで、こうした依頼を検知する保護措置も強化した。現行の標準方式や耐量子暗号、安全な通信の仕組みを破る新しい手法を探る研究が対象で、同社の認証プログラムに参加するセキュリティ研究者にも適用する。Opusで影響を受ける利用セッションは0.006％未満と同社は見込む。 アプリに暗号化機能を加えたり、暗号を実装したコードの不具合を見つけて修正したりする用途は引き続き認める。一方、新しい暗号の設計など、ポリシーで認められた依頼も保護措置で誤ってブロックされる場合が</description>
+    </item>
+    <item>
+      <title>【大解剖】Claude Codeは裏で何をしている？Opus/Sonnet 5.5でトークン効率が向上した理由 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/technology/88354/</link>
+      <pubDate>2026/12/09 07:05</pubDate>
+      <description>米Anthropicは12月8日（現地時間）、AIアシスタント「Claude」の利用規約を改定し、広く使われている暗号を破るための新たな手法や改良した手法の開発、暗号の安全性の前提となっている数学的問題の解決にClaudeを使うことを禁止した。改定は発表当日から適用されている。対象となる製品は「Claude」「Claude Platform」「Claude Code」だ。 併せて、サイバー攻撃への悪用を防ぐ保護措置も拡大した。拡大した保護措置は「Claude Opus 5.5」「Claude Fable 5.2」「Claude Mythos 5.2」で既に稼働している。対象は、標準的なアルゴリズムへの攻撃や耐量子暗号、安全な通信プロトコルなどについて、暗号を破る新しい方法を探る研究だ。Opusでは、影響が出るのは全セッションの0.006％未満になる見込みとしている。この保護措置は、サイバー</description>
+    </item>
+    <item>
+      <title>小説家が本当に必要とする機能満載の無料アプリ「NEO」、『サイロ』作者が小説家志望向けに自作</title>
+      <link>https://gigazine.net/news/20261209-neo-author/</link>
+      <pubDate>2026/12/09 07:07</pubDate>
+      <description>この記事は 食べログアドベントカレンダー2026 の9日目の記事です🎅🎄 はじめに 今年4月に食べログオーダーチームへ参画した寺島と申します。 以前はバックエンドを担当することが多かったのですが、今はアプリの開発をしています。 縁あって食べログの開発に関わることになりましたが、今年は激動の一年でした。 現場が変わったこともありますが、一番大きかったのはAIによる開発環境の変化だったように思います。 ところで、社内で新しい設計に出会ったときに、こんなことを言ったり、言われたりしたことがありませんでしたか？ 「前例がないけど、大丈夫なの？」 「他の人は修正できるの？」 「バグの調査が大変にならない？」 これまでは、複雑なアーキテクチャを扱うと課題も多くありました。 設計に沿える人とそうでない人で品質がばらけてしまったり、運用でのバグ調査が難しかったり。 それに正直なところ、覚えることが増え</description>
+    </item>
+    <item>
+      <title>Unhobbling agent harnesses / claude.dev Blog</title>
+      <link>https://claude.dev/blog/unhobbling-agent-harnesses/</link>
+      <pubDate>2026/12/09 04:20</pubDate>
+      <description>落合陽一です．今日は，心から思っていることを一つだけ書く．みんなに，自分のエージェントを自分で作ってほしい． 先に書いておく．作り方は，落合陽一塾で一緒にやっている．毎月の宿題があって，オフ会で作った物を見せ合う．会場とオンラインの両方でやっている．この note は，その入口のつもりで書く． 落合陽一塾（DMMオンラインサロン） エージェントは，代わりに手足を動かしてくれる計算機の働き手のことだ．頼むと調べて，書いて，作って，直して，報告してくる．僕は毎日，自分で作ったエージェントと暮らしている．予定も移動も，書きかけの原稿も，止まっている仕事も知っていて，僕が寝ている間も働いている．この数か月，塾でも講演でも，同じことを言い続けてきた．自分の相棒は，自分で作った方がいい．今日はそれを一度まとめて書いておく． 僕の相棒が，毎日していること先に，僕の暮らしの中で何が起きているかを書いておく</description>
+    </item>
+    <item>
+      <title>「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/08/2000003685/</link>
+      <pubDate>2026/12/08 12:03</pubDate>
+      <description>2026年9月7日、株式会社ログラス主催のイベント「AI時代のソフトウェアエンジニアリングを再定義する夜」が開催されました。 AIがコードを書くのが当たり前になり、「動くものを速く作る」こと自体では差がつかなくなりつつあります。この変化の中で、我々はソフトウェアエンジニアリングそのものをどう捉え直すべきなのでしょうか。登壇したのは、『テスト駆動開発』の翻訳などで知られる和田 卓人氏（@t_wada）、『エンジニアリング組織論への招待』の著者で株式会社レクター代表の広木 大地氏（@hiroki_daichi）、ログラスでプロダクト開発責任者を務める伊藤 博志氏（@itohiro73）の3名です。モデレーターはログラスAI基盤開発チームの松岡 幸一郎氏が務めました。 最初のテーマ「判断・理解」は、伊藤氏の体験談から始まりました。Claude Codeを“世界最強のエンジニアリングチーム”に見立</description>
+    </item>
+    <item>
+      <title>AI 駆動開発における継続的品質保証と QA 民主化 - Qiita</title>
+      <link>https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3</link>
+      <pubDate>2026/12/08 20:17</pubDate>
+      <description>はじめに 長いチャット、読みづらいですよね。 そんなとき、どうしていますか？ 先日、Microsoft Copilotに回答をHTMLにしてもらって、見やすくする方法を紹介しました。 Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件 これはこれでいいんですよね。 情報が整理されるので、読むときの認知負荷がけっこう下がります。 でも、文章をちょっと添削してもらっただけで、毎回「HTMLにして」と頼むのも面倒じゃないですか？ 今回は、AIに添削してもらった文章の差分だけをサッと見る方法を紹介します。 最近見つけたんですが、驚くほど簡単です！ 試したのは、普段使っているMicrosoft 365 Copilot Chatです。モデルはClaude Opus 5.5で、Coworkは使っていません。</description>
+    </item>
+    <item>
+      <title>Google DeepMind、数学論文2.5万本を紀元前まで遡りLeanでチェック、815件が不成立</title>
+      <link>https://www.sbbit.jp/article/cont1/189093</link>
+      <pubDate>2026/12/08 21:05</pubDate>
+      <description>KADOKAWAは12月8日、はてなと共同開発する小説エディタ「RIKU」（リク）のオープンベータテストを開始しました。8月25日から当選者2000人に限定したクローズドベータテストを実施していましたが、今回からは招待や事前応募なしで誰でも利用できます。無料プランのほか、AIの利用可能量を増やす月額500円、1000円、2990円の有料プランを用意します。 RIKUは、AIが本文を代わりに書くのではなく、書き手が自分で書くことを前提とするエディタです。AIは対話を通じて「何を書くか」の整理を支援し、キャラクターや世界観の設定づくり、書き方のヒント、校正・校閲を担います。 執筆前は、AIとの対話や「インスピレーションカード」でアイデアを広げ、決定したキャラクターや世界観を設定メモとして保存します。執筆中は、本文の隣にメモとAIチャットを並べ、設定を確認したり相談したりしながら書き進めます。縦</description>
+    </item>
+    <item>
+      <title>AlpögeとClaudeが見つけたものは、整数の上の微分とフロベニウスを与える定義か？｜破乱波</title>
+      <link>https://note.com/harapper/n/n715635a5fc73</link>
+      <pubDate>2026/12/08 22:07</pubDate>
+      <description>展示会に掲げられたAIと書かれた看板（2026年12月3日撮影、資料写真）。(c)I-Hwa Cheng/AFP 【12月8日 AFP】中国の人工知能（AI）新興企業ミニマックスは、インターネットを保護する暗号システムの安全性を脅かす恐れがあるとして、最新AIモデルのパラメーターの公開を延期した。同社幹部が7日、香港英字紙サウスチャイナ・モーニング・ポストに明らかにした。 中国のAI開発大手ディープシークも3日、サイバー攻撃や生物兵器による攻撃、世論操作、AIの制御不能といった潜在的なリスクを理由に、自社の最も高性能なモデルのパラメーターを公開しないことを検討しているとしていた。 こうした動きは、誰でも自由にアクセスし、ダウンロードや改変ができる「オープンモデル」の理念に基づいて発展してきた中国のAI業界にとって、大きな転換を意味する。 オープンモデルを重視してきた中国企業とは対照的に、米</description>
+    </item>
+    <item>
+      <title>e2eでテストを書くと何が楽になる？UIを変えてPlaywright・Maestroと比べてみた</title>
+      <link>https://zenn.dev/tellernovel_inc/articles/e2e-vs-playwright-maestro</link>
+      <pubDate>2026/12/08 20:12</pubDate>
+      <description>米OpenAIの常時稼働エージェント機能「dots」が「ChatGPT」の「Plus」プラン（月額3000円）ユーザーに展開されたことを受け、同社のサム・アルトマンCEOは自身のXで「dotsを使えば、プラン料金以上に節約できる可能性が高い」と言及した。 アルトマン氏が挙げた具体的な節約法は「使っていないサブスクリプションの解約、返金対象の確認、料金の値下げ交渉など」。 dotsは、プラグイン経由で「Gmail」にアクセスしたり、クラウド上のコンピュータやユーザーのコンピュータでブラウザを操作したり、ユーザーの許可を得てWebサイトにログインしたりといった動作が可能。 dotsは9月の発表当初、一部地域を除く「Pro」プランユーザーや「Business Premium」「Enterprise」プランに展開され、11月から12月2日（現地時間）にかけてPlusプランに加入する18歳以上のユー</description>
+    </item>
+    <item>
+      <title>中国、AIの安全性確保へ国際的な枠組み構築を支持 アンソロピックCEOの発言受け</title>
+      <link>https://www.afpbb.com/articles/-/3666367</link>
+      <pubDate>2026/12/08 20:15</pubDate>
+      <description>Museのスキルは、公式には「最初から入っているもの」のはずでした。ところが実際には、自分で書いたスキルを決まったフォルダに置くと、その通りに動かせます。公開スキルの探し方、入れ方、そして管理アプリの作り方までをまとめました。 公式ヘルプには「追加できない」と書いてある Metaの公式ヘルプ「How Muse works with skills」を読むと、スキルはMetaが開発してMuseに組み込んだもので、ポッドキャスト作成や画像生成などが自動で使える、と説明されています。利用者がスキルを追加する手順は、どこにも書いてありません。 ところが、利用者の間では別の実態が広がっています。決まったフォルダに「SKILL.md」という手順書ファイルを置くと、Museがそれを自分のスキルとして読み、以降の作業で使うようになるのです。筆者の環境でも同じ方式が動いていて、この記事の後半で紹介する管理アプ</description>
+    </item>
+    <item>
+      <title>KADOKAWA、AIに相談しながら小説を書けるエディタ「RIKU」の無料オープンβテストを開始。はてなと共同開発</title>
+      <link>https://news.denfaminicogamer.jp/news/2612082v</link>
+      <pubDate>2026/12/08 20:33</pubDate>
+      <description>マジックザギャザリング(MtG)で自作デッキを組んでいると、必ずこの疑問にぶつかる。このデッキ、環境のトップメタ相手に何割勝てるのか。改造したら勝率は上がるのか。 これ、普通に確かめようとすると地獄だ。友人と100戦して統計を取る人はいない。大会に100回出場することもできない。じゃあどうするか。家のパソコンに9000回対戦させればいい。 そして先に結果を書いてしまうと、この検証で一番割を食ったのはAIだった。Claudeにデッキデータをすべて渡して出させた改造案が、1000戦の実測で勝率マイナス6.6ポイントの改悪として棄却されたのだ。この顛末を書く。 ※ MtGを知らなくても読めるように書いたつもりだ。「60枚のデッキで対戦するカードゲームで、デッキ構築の良し悪しが勝敗を左右する」ことだけ分かっていれば大丈夫。基本ルールが気になった方は公式ページへ → マジック:ザ・ギャザリングの遊び</description>
+    </item>
+    <item>
+      <title>AIチャットボットが爆弾の製造・起爆方法を提示、安全策を回避　BBC調査報道で明らかに - BBCニュース</title>
+      <link>https://www.bbc.com/japanese/articles/ckn80d845l31o</link>
+      <pubDate>2026/12/08 17:57</pubDate>
+      <description>AIエージェントに買い物を任せるとき、普段のクレジットカードを渡さずに済むAI専用のカードが登場した。家計簿アプリなどを手掛けるスマートバンク（東京都品川区）は12月8日、ウォレットアプリ「ワンバンク」で、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供を始めた。入金した金額の範囲でAIに支払いを任せる仕組みで、同社は個人向けに国内で発行する円建てのAIエージェント向けプリペイドカードとしては「日本初」としている。 ITmedia NEWSの取材に対し、スマートバンクは米MetaのAIエージェント「Muse」の日本上陸が開発のきっかけだったと回答した。堀井翔太CEOは「人に代わってAIが商品を探して購入する流れは、不可逆なものになるだろう」と述べている。 入金した分しか使えない、AI用の財布 AIカードはワンバンクのアプリで発行するVisaのバーチャルカードだ。AI専</description>
+    </item>
+    <item>
+      <title>AMDがAIロボットの開発を促進するべくシミュレーション技術開発企業「Robotec.ai」を買収</title>
+      <link>https://gigazine.net/news/20261208-amd-acquires-robotec-ai/</link>
+      <pubDate>2026/12/08 13:01</pubDate>
+      <description>中国の大手テクノロジー企業であるAlibabaが動画生成AI「HappyWan」をリリースしました。 HappyWan AI Video Generator - Play Your Way https://www.happywan.com/ ​‬﻿⁢​‬⁢﻿‍⁡​﻿​⁢⁢‍﻿⁢‌⁢‍⁣﻿‍⁢⁢​‌⁢⁣​‬⁢﻿‌‍​‍﻿​‍‌‬‬⁢‌⁣⁡​⁢⁣⁢‍﻿‌‌﻿​⁢​‌⁢﻿‍⁢‍‌‍‌⁡Introducing HappyWan: Play Your Way · Docs https://alidocs.dingtalk.com/i/nodes/YMyQA2dXW7gYo6MzcdqmMpQ3WzlwrZgb Alibabaには複数のAI研究チームが存在し、動画生成AIとしてはこれまでに「Wan」シリーズや「HappyHorse」シリーズが開発されてきました。Alibabaの公式資料では「Happy</description>
+    </item>
+    <item>
+      <title>「人間のAIへの愛着度」や「AIが人間の秘密を知る精度」などの調査結果をイギリスの政府機関が公開</title>
+      <link>https://gigazine.net/news/20261208-ai-system-influence-people/</link>
+      <pubDate>2026/12/08 12:06</pubDate>
+      <description>音楽生成AIを手がけるSunoの共同創業者で最高経営責任者（CEO）のMikey Shulman氏は米国時間12月7日、AIと人間の創造性、収益化に関する4つの基本原則と新機能の導入計画を公式ブログで発表した。 Shulman氏は、YouTubeをはじめとする配信プラットフォームが「完全にAIによって生成された楽曲」を収益化の対象から除外する計画を示していることに言及。そのうえで「YouTubeの決定の精神に賛同する」とし、収益化は人間の芸術性と創造性に報いることを中心に据えるべきだと表明した。一方で、音楽の収益化可否は単に使用したツールだけで判断されるのではなく、人間の労力と意図によって決定されるべきだとの見解を示している。 同社が今回掲げた4つの基本原則は、（1）人間の芸術性を何よりも中心に据えること、（2）適応的かつ包括的であること、（3）透明性と人間の芸術性保護のバランスを取ること</description>
+    </item>
+    <item>
+      <title>NSAが警告する「暗号技術の脆弱性」は楕円曲線暗号で確定か、Anthropicが2026年10月に発見・OpenAIが2026年11月に再現したと関係者が証言</title>
+      <link>https://gigazine.net/news/20261208-elliptic-curve-cryptography/</link>
+      <pubDate>2026/12/08 13:01</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/101dd93ef1efdc06fe597f98a0e6d2df8943511c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2162%2F917%2Fmio00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者 | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261208de88330</link>
+      <pubDate>2026/12/08 16:50</pubDate>
+      <description>はてなブックマークのブックマーク数が多い順に記事を紹介する「はてなブックマーク数ランキング」。11月30日（月）～12月6日（日）〔2026年12月第1週〕のトップ30です*1。 順位 タイトル 1位 実家が太い人の自己責任論、聞いていて本当に面白い 2位 Xで流れてきた Muse Tips まとめ（公開版 v1.1） 3位 読み終えた瞬間に「生涯これを超える作品にはもう出会えないかもしれない」と思った本はありますか？そんな1冊を教えてください 4位 【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ 5位 イナダシュンスケさんが質問に回答しました | mond 6位 主体性の無い馬鹿が40歳を超えて狂っているだけ｜✹✹☆ 7位 Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック 8位 誰もが聴いた</description>
+    </item>
+    <item>
+      <title>政府、「人が業務を担うこと」を前提とした規制の見直しを表明　27年3月末までに方針</title>
+      <link>https://japan.cnet.com/article/35255976/</link>
+      <pubDate>2026/12/08 08:35</pubDate>
+      <description>はじめに 先日、何気なく自分のGitHubユーザー名でエゴサをしていたところ、見覚えのない論文が検索結果に出てきました。 タイトルは日本語訳で 「 サプライズ・マスキング：モデルの尤度を用いたプライベートデータのフィルタリング 」。 著者の所属を見てみると、OpenAI と書かれています。 なんでOpenAIの論文が自分のエゴサで引っかかるんだろうと思いながら本文を読んでみると、 私が個人開発しているOSSの ExStruct が研究実験に使われていました。 もちろん、OpenAIから事前に連絡があったわけでもなく、私自身もこの論文の存在を全く知りませんでした。 せっかくの機会なので、どのような研究に使われていたのか、なぜ自分のOSSが選ばれたのか、そして今回の出来事を通じて感じたことを書いてみたいと思います！ ExStructとは ExStructは、Excelファイルの内容をLLMやプ</description>
+    </item>
+    <item>
+      <title>VRAMが足りなくても動く、StrataとMayaがQwen4-35B-A3B対応</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2162685.html</link>
+      <pubDate>2026/12/08 11:37</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
+    <item>
+      <title>Claude Projects の指示と skill を1つの GitHub リポジトリでそろえる「projects-core」</title>
+      <link>https://zenn.dev/u1/articles/projects-core-config-sync</link>
+      <pubDate>2026/12/08 02:22</pubDate>
+      <description>米Anthropicのダリオ・アモデイCEOは12月6日（現地時間）、Xへの投稿で、中国を含む世界規模でのAI開発の一時停止が、各国の順守状況を検証できる形で実現するのであれば、賛成する考えを示した。ただし、その実現や長期にわたる維持の可能性は極めて低いとし、より現実的な選択肢として、世界的にAI開発のペースを落とすことを改めて提案した。 アモデイ氏は、9月に公開したエッセイ「We Must Pace the Frontier」と、11月に公開したその続編での主張を改めて説明する形で投稿した。Anthropic単独、あるいは米AI業界だけで開発を一時停止すべきではないとの立場は変わっていない。 具体的には、民主主義国では強力な法規制でAI開発のペースを抑え、中国に対してはAI向け半導体の輸出規制やモデル蒸留の取り締まり、AI開発企業のセキュリティ強化などで開発を減速させる。また、生物兵器な</description>
+    </item>
+    <item>
+      <title>GitHub Pages で性的な Web サイトを公開する手順まとめ</title>
+      <link>https://newnet.jp/blog/github-pages-adult-site/</link>
+      <pubDate>2026/12/08 16:18</pubDate>
+      <description>AIが止まった世界で，客の話を聞いて1冊の本を手渡す。少女とロボットが営む書店が舞台のアドベンチャー「終末後書店」［G-EIGHT］ 編集部：Akasaka 「終末後書店」は，「Alice&amp;#39;s World」などを手がけた台湾のSTORIA GAMESが開発しているPC用アドベンチャーゲームだ。プレイヤーは，AIが突然停止して社会が崩壊した世界で書店を営み，訪れた客の話を聞いて，その人に合う本を選ぶ。Steamでは2027年第4四半期のリリース予定だ。 2026年12月4日から12月6日まで台湾・台北で開かれたゲームイベント「G-EIGHT 2026」に，本作の試遊版が出展されていた。 舞台は，「大静寂」と呼ばれる大災害から7年が経った世界だ。AIの停止によって，生産や医療，気候のシステムが全面的に崩壊した。人々が生まれたときに支給される外付けの機械脳「機脳」も，AIとの接続を失い，今は記録</description>
+    </item>
+    <item>
+      <title>AIで「ABC予想」も証明か　Anthropicの数学者がXに投稿　リーマン予想に続き</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/</link>
+      <pubDate>2026/12/08 11:54</pubDate>
+      <description>bot界隈のみなさま、大変お世話になりました。 トレーディングbotをつくってきたkokoperiです。 2022年、richman先生の本からbotづくりを始めた世代ですが、総合的にみて成績がこの先上向く可能性が低いこと、これまでの損失をbotで取り返す見込みがないことから撤退することにしました。 調子が悪ければ、なにも言わず去るのが世の常かとも思いますが、あえてそこは逆張りで未練と後悔のポエムを詠み、生成AIの餌にでもなれば幸いです。簡潔にこの５年間の後悔と私のbotの構成等々を列記し、墓標といたします。 1. 間違い多すぎ問題わたしのbotにはとにかく間違いが多すぎました。決済、約定に関する問題に始まり、細かい計算間違いや調整途中でいじってしまったまま戻し忘れた部分など、数えきれない間違いを生み続けてきました。 結果的に、間違い箇所がbotの成績を落とし、それに気づいて改善すると成績</description>
+    </item>
+    <item>
+      <title>AIに任せる作業の一手ごとに最適なモデルと手順を自動選択、GitHubが「Copilot Fusion」を全プランで提供 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/08/5928.html</link>
+      <pubDate>2026/12/08 10:18</pubDate>
+      <description>まつもとあつしの「アニメノミライ」 AIに「使われた分だけ払う」はなぜ難しい？　「許諾済み漫画データセット」は権利者還元の答えになるか（1/2 ページ） 日本の書籍が、AIの学習データとして海を渡っている。日販グループの海外事業子会社が、2024年12月から25年12月にかけて米Anthropicに日本の書籍を販売していたことを認めた。国内の古書店には26年8月以降、AI学習目的とみられる大量注文が相次ぎ、米国向けに「日本の本」が50トン以上輸出された記録もあると報じられている。 では、これらの本の書き手に何か戻ってきたのだろうか。 一方で、漫画家や出版社から許諾を得て、100万ページを超える漫画データセットを整えた企業がある。今回は、マンガとAIを巡るこの動きを取り上げる。 本はAIの「原料」になった 発端の1つは、日本テレビの報道（9月22日）だ。8月以降、国内の古書店に大量のオンライ</description>
+    </item>
+    <item>
+      <title>はてなとKADOKAWAが共同開発する次世代小説エディタ「RIKU」、誰でも無料で始められるオープンβテストを開始 - プレスリリース - 株式会社はてな</title>
+      <link>https://hatena.co.jp/press/release/entry/2026/12/08/120000</link>
+      <pubDate>2026/12/08 13:52</pubDate>
+      <description>アメリカ、1900年頃。ワシントンD.C.のハワード大学の木工実習室で行われている授業　photograph by Buyenlarge/Getty Images 大学を出て企業に就職し、組織のなかでキャリアを積んでいく。長らく中産階級への入り口とされてきた人生モデルに、アメリカの若者、とりわけ男性が疑問を抱き始めている。その一方で、職業訓練や徒弟制度への参加者は増加し、技能職から起業を目指す若者も注目を集めている。興味深いのは、彼らがAIの積極的なユーザーでもあることだ。身体的な技能と人工知能の組み合わせは、これまでとは異なる働き方や起業の可能性を開くことになるのだろうか。 text by Kei Wakabayashi男性が大学に行かなくなった アメリカの大学が、男子学生を呼び戻そうと躍起になっている。 バージニア州のロアノーク・カレッジでは、2025年9月、1942年以来83年ぶりに</description>
+    </item>
+    <item>
+      <title>若者の身体はオートモード、中年以降の身体はマニュアルモード</title>
+      <link>https://blog.tinect.jp/?p=91661</link>
+      <pubDate>2026/12/08 08:33</pubDate>
+      <description>「ユーザーが増えるほど財布からお金が出ていく。貯金が全くできなくなりました」――そう語るのは、家系ラーメンの情報共有に特化したアプリ「家系ラーメンマニア」の開発者のKさんだ。同アプリは、家系ラーメン店の場所や店舗情報に加え、各店がどの店の系譜を受け継いでいるかを「家系図」で確認できるサービス。家系ラーメン好きの友人2人が、店舗の歴史や系譜をまとめるために生成AIを活用して開発したサービスで、2025年12月ごろにWeb版の提供を始めた。 7月にXで拡散されたことをきっかけに利用者が急増し、現在はWeb版を含めて月間約7万人が利用している。しかしKさんによると「収益はゼロ」。広告も有料プランもなく、利用者の増加とともに膨らんだシステムの維持費は2人が自費で負担し、赤字のまま運営を続けている。ITmedia NEWSは開発者の1人であるKさんに、開発の経緯や、利用者の急増で直面した運営上の課題</description>
+    </item>
+    <item>
+      <title>Museを導入した非モテのオタクが最優先でやるべき事1選｜mkm00077</title>
+      <link>https://note.com/mkm00077/n/ncc75ea33ca78</link>
+      <pubDate>2026/12/08 09:05</pubDate>
+      <description>成長戦略の実行に向けて課題となっている建設分野の人手不足に対応するため、政府は、AIの導入を加速し、業務量の削減を目指すなどとした政策パッケージをとりまとめました。 政府の成長戦略をめぐっては、国…</description>
+    </item>
+    <item>
+      <title>LINEのトークにAIを呼べる新機能　未読の要約や旅行の相談も</title>
+      <link>https://japan.cnet.com/article/35255960/</link>
+      <pubDate>2026/12/07 23:08</pubDate>
+      <description>noteなんかで意識高い系がよくやっるやつ。noteとかやってないからここに書く 今年買ったもの（契約したサブスクも含む） 今年は大物や高価なものは買っておらず、主にサブスクの加入や見直しが中心。 Claude Proプラン(22ドル/月) プライベートでは出来る限りAIを契約しないようにしていたが遂に契約。一時期トークンが足りなくなりMax(110ドル)を契約していたぐらい。プライベートプロジェクトでの開発からブログ記事の執筆、旅行プランの調査、資産形成のコンサルなど色々使ってる。仕事でも当然使っているんだけど（仕事用は会社アカウント）、なんかミスター・サタンが界王拳使って戦っているような感じがして正直しんどい。界王拳は孫悟空レベルだから強くなるのであって、並レベルが使ってもただのミートプロクシである。多分数年で俺の仕事はなくなるだろう。 ドメイン(273円、2年目以降は3500円) 上</description>
+    </item>
+    <item>
+      <title>国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2162361.html</link>
+      <pubDate>2026/12/07 11:22</pubDate>
+      <description>今年、動画AIの性能向上が進み、かなり本格的な映像作品が登場するようになってきました。作り手にとって重要なのが、どうすれば制作意図をAIに適切に理解させ、1本の映像を作り上げられるのかということです。7月末にリリースされたByteDanceの動画生成AI「Seedance 2.5」は画期的な能力を持っています。「プリビズ」と呼ばれる簡易的な3Dモデルで作成した映像を使って、その構図や動きを保ったまま完成度の高い映像へと変換していく機能です。二人のAI映像クリエイターが自分らしい作品を作り上げるためにどのように活用しているのか、最新のテクニックを紹介します。 筆者は、XRコンソーシアムの「AIコンテンツブースト」というオンライン勉強会をほぼ月1回のペースで主催しています。その時々のAIを創作に活かしている人を中心に、制作手法などを聞く会合で、これまで11回開催してきました。10月と11月には</description>
+    </item>
+    <item>
+      <title>Measuring model capabilities for pacing the frontier</title>
+      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+      <pubDate>2026/12/05 07:55</pubDate>
+      <description>政府は12月中に改定する安全保障関連3文書で「安保関連費」として算入する対象に人工知能（AI）や宇宙を加える方針だ。対象経費を広げて規模を積み増す。防衛費の引き上げを求めるトランプ米政権に説明する。現行の3文書は防衛省単体の予算に加えて米軍再編関連の経費、海上保安庁・国連平和維持活動（PKO）の予算、公共インフラやサイバーなど4分野の経費をまとめて安保関連費と呼んでいる。日本は米国など国際社</description>
+    </item>
+    <item>
+      <title>AIがコードを書くなら、もう勉強しなくていい？AI時代に基礎を学ぶ理由 | ドクセル</title>
+      <link>https://www.docswell.com/s/magurotuna/53J4YJ-2026-08-16-aiau-craft-day?utm_source=twitter&amp;amp;utm_medium=social&amp;amp;utm_campaign=singlepage</link>
+      <pubDate>2026/12/07 14:16</pubDate>
+      <description>マンガ風絵柄の画像（線・ベタ・トーンを含む）から、ペン運びとして自然な清書ベクター（variable-radius-strokes v1）を作るスキルです。 line-trace-strokes の処理をベースに、綺麗な線を作成することを目的としています。 元プロジェクトではピクセル単位の再現を重視していましたが、本プロジェクトは比較的大胆な編集を行います。元の絵からの微小な変更は許容して、綺麗なストロークになることを重視しています。 決定的トレーサ（line-trace-strokesベースのアルゴリズム）がベクターの下書きを作り、 AIエージェントがスキル（.agents/skills/pen-judge/） に従い、 線の意味判断（統合の可否・トーン境界・質感のまとまりの採否）のjudgeを行います。 その判断結果をもとに、決定的アルゴリズムで清書を行います。 入力：画像。マンガのよ</description>
+    </item>
   </channel>
 </rss>
