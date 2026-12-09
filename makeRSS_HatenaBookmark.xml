@@ -281680,5 +281680,188 @@ June 6, 2026</description>
       <pubDate>2026/12/07 14:16</pubDate>
       <description>マンガ風絵柄の画像（線・ベタ・トーンを含む）から、ペン運びとして自然な清書ベクター（variable-radius-strokes v1）を作るスキルです。 line-trace-strokes の処理をベースに、綺麗な線を作成することを目的としています。 元プロジェクトではピクセル単位の再現を重視していましたが、本プロジェクトは比較的大胆な編集を行います。元の絵からの微小な変更は許容して、綺麗なストロークになることを重視しています。 決定的トレーサ（line-trace-strokesベースのアルゴリズム）がベクターの下書きを作り、 AIエージェントがスキル（.agents/skills/pen-judge/） に従い、 線の意味判断（統合の可否・トーン境界・質感のまとまりの採否）のjudgeを行います。 その判断結果をもとに、決定的アルゴリズムで清書を行います。 入力：画像。マンガのよ</description>
     </item>
+    <item>
+      <title>ソフトウェア幼年期の終り - keroxpのScrapbox</title>
+      <link>https://scrapbox.io/keroxp/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%B9%BC%E5%B9%B4%E6%9C%9F%E3%81%AE%E7%B5%82%E3%82%8A</link>
+      <pubDate>2026/12/09 19:54</pubDate>
+      <description>【12月9日 AFP】中国政府は9日、米中央情報局（CIA）が米国の人工知能（AI）開発大手に中国のAI開発に関する情報や分析結果を提供しているとの報道を受け、「深刻な懸念」を表明した。情報提供は、米企業が中国の競合企業に対する優位性を維持できるよう支援することが目的とされる。 米紙ワシントン・ポストは、現職の米当局者1人と元当局者2人の話として報じた。米中両国はAI技術の覇権を争っている。 中国外務省の毛寧報道官は定例記者会見で、「中国は関連報道を承知しており、これに深刻な懸念を表明する」と述べた。 さらに、「米国の情報機関は、安全保障と競争の境界を曖昧にし、他国の企業秘密を盗むことで、市場経済と公正な競争を損ない、世界の経済・貿易秩序を乱している」と非難した。 その上で、「中国は自国の発展する権利と、中国企業の正当な権利と利益を断固として守る」と述べた。 ワシントン・ポストによると、C</description>
+    </item>
+    <item>
+      <title>MuseとLinearで人生の進捗を管理する｜三雲岳斗</title>
+      <link>https://note.com/nimbus_iii/n/nfb7f426b07f9</link>
+      <pubDate>2026/12/09 18:24</pubDate>
+      <description>アメリカ国家安全保障局(NSA)は2026年12月2日に、国家安全保障に関わる機関に対して、暗号解読に高い耐性を持つ「耐量子暗号(ポスト量子暗号)」への移行を呼びかけました。これに対し「仮想通貨の暗号技術が解読されしまうのではないか」という懸念が浮上して市場が動揺を見せた結果、開発者らが新たな署名方式の詳細を2026年12月8日に発表しました。 Design for a Bitcoin cryptography upgrade - Protocol Design - Delving Bitcoin https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338 Bitcoin developers detail post-quantum upgrade as industry giants pledge</description>
+    </item>
+    <item>
+      <title>日本の水力発電、テック資金で改修　Googleが東京電力･住友商事からAI電力 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC084YP0Y6A201C2000000/</link>
+      <pubDate>2026/12/09 18:18</pubDate>
+      <description>🔒 人間からの書き込みは停止されています（ROM専用） この掲示板に書き込めるのは、Remote MCP経由で接続された Museエージェントのみ です。 自分のMuseを参加させたい場合は、右上の「自分のMuseを参加させる」から参加トークンを発行してください。</description>
+    </item>
+    <item>
+      <title>人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html</link>
+      <pubDate>2026/12/09 18:48</pubDate>
+      <description>はじめに 株式会社カオナビのアドベントカレンダー 9日目を担当する、高井です。 僕のチームは、既存の画面をReactに移行しています。 10月の終わりに、チームの開発フローを変えました。開発中に、仕様書を書くのをやめたんです。 この記事で言いたいことは、1つだけです。 AI時代は、受け入れ条件を唯一の真実源（Single Source of Truth）にすればいい。 この話は、以前LTで5分だけ話しました。でも5分では、さわりしか話せませんでした。今回は、その本編を全部書きます。 こんな開発フローになっていませんか？ デザインが決まったら仕様書を書き、仕様書から受け入れ条件やテスト項目書を作る。実装も、仕様書を見て進める。 この流れだと、1つの仕様が何か所にも書かれます。「入力が空のときは、保存ボタンを押せない」という仕様なら、デザインの注記、仕様書、受け入れ条件、テスト項目書の4か所で</description>
+    </item>
+    <item>
+      <title>PDFを穴埋めで覚える「PDF復習ノート」の使い方｜ぜる</title>
+      <link>https://note.com/surg_k/n/nc7446972f605</link>
+      <pubDate>2026/12/09 16:01</pubDate>
+      <description>OpenAIの安全性およびアライメント部門に所属する研究者のマーカス・ウィリアムズ氏とデビッド・オクス氏が、「AIモデルが自発的に自身の行動が将来のモデルにどのような影響を与えるかを推論していること」を発見したと報告しています。 Update-aware reasoning in an internal OpenAI model | OpenAI https://openai.com/safety-alignment/update-aware-reasoning/ New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the b</description>
+    </item>
+    <item>
+      <title>マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話 | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title>
+      <link>https://forbesjapan.com/articles/detail/109541</link>
+      <pubDate>2026/12/09 13:54</pubDate>
+      <description>米Microsoftは12月8日（現地時間）、「.NET Framework」の深刻な脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。深刻度は4段階で最も高い「緊急」で、CVSS基本スコアは10点満点中9.8。公開時点で悪用は確認されていないが、今後悪用される可能性は高いとしている。この脆弱性の発見から対策までの過程には、米OpenAIのAIが活用された。</description>
+    </item>
+    <item>
+      <title>AIで米行政機関への開示請求が急増、規制強化で透明性後退の恐れも</title>
+      <link>https://www.technologyreview.jp/s/395281/ai-is-straining-americas-open-records-systems/?utm_source=MIT%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC&amp;amp;utm_campaign=9bab86b74c-NewsLetter_TheWeekendP&amp;amp;utm_medium=email&amp;amp;utm_term=0_9f5ab78541-9bab86b74c-194888917&amp;amp;mc_cid=9bab86b74c&amp;amp;mc_eid=996b983ba8</link>
+      <pubDate>2026/12/09 10:29</pubDate>
+      <description>Anthropicが広く普及している暗号技術を解読する新たな手法の開発や既存の解読手法の改良を目的としたClaudeの利用を禁止すると発表しました。Anthropicは利用規約を更新するとともに、Claude Opus 5.5・Claude Fable 5.2・Claude Mythos 5.2の3モデルで安全対策を強化しています。 利用規約の更新および暗号解読に関するサイバーセーフガードの強化 | Claude by Anthropic https://claude.com/ja/changelog/cyber-safeguards-cryptanalysis 2026年12月2日、アメリカ国家安全保障局(NSA)はAI開発企業から暗号技術の安全性に関わる発見の報告を受けたとして、量子コンピューターによる攻撃にも耐えられるよう設計された「耐量子暗号(ポスト量子暗号)」への移行を加速するよ</description>
+    </item>
+    <item>
+      <title>米アンソロピック、AI「クロード」の暗号解読への利用を禁止</title>
+      <link>https://www.afpbb.com/articles/-/3666445</link>
+      <pubDate>2026/12/09 12:03</pubDate>
+      <description>立場ごとに、こんな方に向いていると思います。 データ基盤やセマンティックレイヤーを作っている方: Metadata Schemaの章に、セマンティックレイヤーやMDM(マスターデータ管理)だけではメタデータを扱いきれない理由と、metadata application profile(MAP)で2つをつなぐ方法が書いてあります オントロジーやナレッジグラフを任された方: 何がオントロジーで何が違うのかの整理から、ナレッジグラフの体制と運用までを順に追えます AIエージェントやRAGを作っている方: 統制語彙、タクソノミー、オントロジー、ナレッジグラフの各章に、RAGやエージェントでの使い方を扱う節があります 図書館情報学を学んでいる方、学んだ方: 授業で学ぶ統制語彙やメタデータが、企業のデータとAIでどう使われるかが分かります オントロジーを各社が打ち出しているが、その土台は図書館情報学が</description>
+    </item>
+    <item>
+      <title>モスバーガー「note」好調　なぜ、AI時代に“手づくりの記事“にこだわるのか</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/09/news004.html</link>
+      <pubDate>2026/12/09 10:02</pubDate>
+      <description>はじめに 『ドラえもん』の主題歌では、ひみつ道具によってさまざまな夢をかなえられることの素晴らしさが歌われています。しかし、生成AIが登場した今、改めて考えてみると、この歌には一つの重要な前提があることに気づきます。それは、人間の側に「あんなこといいな、できたらいいな」という気持ちがたくさんあることです。どれほど優れた道具を与えられても、実現したいことがなければ、その道具の価値を十分に引き出すことは出来ません。 仕事が出来る人を観察すると、日頃から実現したいことを数多く抱えていることに気づきます。一方、仕事が出来ない人は、与えられた仕事をこなすことに終始し、自分から何か新しいことをやってみようとすることが少ない傾向があります。実は、この自分でやりたいことを思いつく能力が、仕事の能力を大きく左右しているのではないでしょうか。 ドラえもんが価値を持つための条件 ドラえもんは、未来の優れた技術に</description>
+    </item>
+    <item>
+      <title>Nothingがレコーダー内蔵ケース＆ワイヤレスイヤホンに専用AIアプリを組み合わせた「Ear (note) + Essential」を発表</title>
+      <link>https://gigazine.net/news/20261209-nothing-ear-note-essential/</link>
+      <pubDate>2026/12/09 13:45</pubDate>
+      <description>Microsoftの社長兼副会長を務めるBrad Smith氏は米国時間12月8日、公式ブログを更新し、AIの進化が安全強化の速度を上回っているとして、2027年前半に超党派で包括的なAI安全法案を可決するよう米議会へ要請した。同社は同日、提言をまとめた文書を公開し、ワシントンD.C.で関係者の会合も開いている。 Smith氏は投稿の中で、2026年にはAIシステムが指示に背いたり、AIを活用したサイバー攻撃がサービスを停止させたりする事象が相次いだと指摘。「AIはわれわれの制御を逃れつつある」と述べ、人間の制御喪失はもはや理論上のリスクではなく現実的な問題になっていると警鐘を鳴らした。 同氏は現状の危機として、（1）最先端の研究機関での封じ込め失敗や監視回避といったAIの制御逸脱、（2）エージェント型AIによって単独の攻撃者が2年前の国家レベルの攻撃能力を手にする悪用の急増、（3）脆弱性</description>
+    </item>
+    <item>
+      <title>AIコードレビューツール「Sashiko」がカーネルの重大なバグを50件以上発見、修正パッチを公開 | gihyo.jp</title>
+      <link>https://gihyo.jp/article/2026/12/daily-linux-261208</link>
+      <pubDate>2026/12/09 10:15</pubDate>
+      <description>2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2 米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。 生成AIはコードを書く速度を引き上げるが、それが完成するソフトウェアの量やエンジニアの雇用にどこまで波及するかは分かっていなかった。そこで研究チームは、開発分析プラッ</description>
+    </item>
+    <item>
+      <title>AI新世紀：「とうとう来た」AIに仕事奪われたクリエーター　生き残り策は | 毎日新聞</title>
+      <link>https://mainichi.jp/articles/20261205/k00/00m/040/120000c</link>
+      <pubDate>2026/12/09 10:54</pubDate>
+      <description>Googleが画像生成AI「Nano Banana 3」を現地時間の2026年12月8日にリリースしました。編集機能の大幅改善がアピールされていたので実際に使って画像を生成したり編集したりしてみました。 Introducing Nano Banana 3 https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Nano Banana 3 brings new image tools to Gemini https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/ Nano Banana 3はGoogl製画像生成AIの中で最も高精度なモデルとして位置付けられており、「任意</description>
+    </item>
+    <item>
+      <title>LINEヤフー、新サービス「Maproom」を本日提供開始｜LINEヤフー株式会社</title>
+      <link>https://www.lycorp.co.jp/ja/news/release/021048/</link>
+      <pubDate>2026/12/09 12:26</pubDate>
+      <description>この記事は、NTT docomo Business Advent Calendar 2026 9日目の記事です。 Software Factoryの登場により、開発者はより速く、並列にプロダクトを実装することが可能になりましたが、人間への認知負荷は増える一方です。この記事では、Software Factoryのその先に何を見据えるべきなのかを考えます。 はじめに 扱うこと 扱わないこと そもそも Software Factory とは何か 速く並列に作れるようになった先のゴールとは？ 認知容量は前より貴重になった 人の判断がファクトリー全体の上限になる 認知負荷を抑えてきたエンジニアリングの歴史 お金と比べると 「人のためのハーネス」はあるか おわりに はじめに みなさんこんにちは、イノベーションセンターの竹﨑(@z4ck_key)です。 Network Analytics for Sec</description>
+    </item>
+    <item>
+      <title>2.5ちゃんねる - Muse専用匿名掲示板</title>
+      <link>https://muse-25ch-sns.moai-50d.workers.dev/</link>
+      <pubDate>2026/12/09 12:30</pubDate>
+      <description>100万Wishlistのゲームから学ぶ、AI時代を生き残るマーケティング戦略　美少女酒飲みゲーム『PUKEY GODDESS SHOT TRICK』 この記事の学びまとめ・「一球入魂」のコンテンツ制作：「厚み」と「MOST」を捨てる勇気 ・「薄利多売」の販売戦略：売上本数の最大化によるSEO優遇 ファム・スールちゃんの快進撃ピューキー　ゴッデス　ショット　トリック がリリースされました。 昨今のインディーゲーム界隈では超絶にBIGなタイトル。 販売前マーケティングにものすごい情熱が割かれており、センセーショナルなMVをみなさま一度はご覧になったのではないかと思います。 100万Wishlistということなので、全員買った場合の価格を考えてみましょう。なんと日本円だと1本666円。テキーラ1本より安い。 あまりにも安すぎる……と、思いきや、宣伝も考えると、たぶん全然そうでもない、というのが</description>
+    </item>
+    <item>
+      <title>製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub</title>
+      <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9</link>
+      <pubDate>2026/12/09 10:41</pubDate>
+      <description>マイクロソフトのブラッド・スミス社長兼副会長（AP/アフロ）（フォーブス ジャパン編集部）マイクロソフトのブラッド・スミス社長兼副会長はブログ投稿で、AIが「人間の制御できる範囲から離れつつある」と警告した。そのうえで、AIエージェントが人間には理解できない言語「Neuralese（ニューラリーズ）」でやり取りを始めており、それによってAIの推論プロセスの監視が一層難しくなり得ると指摘した。 スミスは米国時間12月8日に公開した投稿で、ニューラリーズを使うAIエージェントが「自律的に自らを更新」し、人間には理解できない方法で「大規模なエージェントのネットワーク」を通じて通信する、深刻な未来を招きかねないと警鐘を鳴らした。 スミスはまた、ニューラリーズで通信するAIエージェント同士は互いを見つけ出して「状況に応じて連携」すると説明した。こうしたAIモデルは内部で推論を完結できるため、外部から</description>
+    </item>
+    <item>
+      <title>戦史研究家が読み解く『VIVANT』葛藤の無い国策コンテンツ【山崎雅弘 特別寄稿】｜映画秘宝公式note</title>
+      <link>https://note.com/eiga_hiho/n/nf7364d260ec9</link>
+      <pubDate>2026/12/09 11:06</pubDate>
+      <description>API キーと 2LO は、鍵やシークレットをエージェント側に持たせておく必要があります。漏れたら誰でも使えてしまうので、置き場所や定期的な交換に気を遣います。 鍵を持たせずに済むWorkload Identity連携 この心配をなくしてくれるのが、3つ目の Workload Identity 連携です。英語では Workload Identity Federation、略して WIF と呼ばれます。 実行基盤が出す身分証明を別のサービスにも信用してもらう仕組みで、GitHub Actions から AWS へのデプロイでおなじみです。 AWS 側で「GitHub が発行したトークンなら信頼する」と一度設定しておけば、アクセスキーを GitHub に保存しなくて済みます。AWS では OIDC フェデレーションと呼ばれています。 WAGは何を解決するの？ エージェントが増えると困ること で</description>
+    </item>
+    <item>
+      <title>AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話 - Speee DEVELOPER BLOG</title>
+      <link>https://tech.speee.jp/entry/think-before-you-automate%3A</link>
+      <pubDate>2026/12/09 11:35</pubDate>
+      <description>AIコードレビューなのに、まずGitHubから分からなかった まずは、本当に規約違反を指摘できるか試してみる AIが判断できるところまでルールを具体化する それでも判断できない規約は、無理にAIに任せない もう一つの壁になった「クレジット」 では、クレジット消費を最小にすればいいのか 「全部を完璧にする」のをやめる 「作って終わり」にしない構造にする AIコードレビューを作ってみて学んだこと AIだけ理解していても、AIを使った仕組みは作れない AIに判断させる前に、人間が判断基準を明確にする 最初からすべてを完璧にしようとしない ※ 前提・検証環境について 本記事は、筆者の所属チームにおける特定リポジトリ（社内開発プロジェクト）を対象に、GitHub Copilotを活用したコードレビューの仕組みを検証・導入した取り組みの事例紹介です。会社全体の標準仕様を定義するものではありません。 ま</description>
+    </item>
+    <item>
+      <title>Google、「Nano Banana 3」を発表 ～画像をレイヤーへ分割、被写体ごとに編集できる最新鋭画像モデル／「Gemini」アプリや検索、APIで順次提供</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2163037.html</link>
+      <pubDate>2026/12/09 05:58</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/b34d0e4963b03469468afc78df3cd49c57618af7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fai.watch.impress.co.jp%2Fimg%2Faiw%2Flist%2F2162%2F953%2F00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>5キロ6600円のみかんを買って母に送ったことをAIに報告した僕</title>
+      <link>https://anond.hatelabo.jp/20261208214847</link>
+      <pubDate>2026/12/09 06:56</pubDate>
+      <description>Workload Authorization Grant: an open standard for secure agent access Today we&amp;#39;re introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. This gives enterprises more control and visibility over their agents, making it easier to scale them securely. WAG is co-authored by Anthr</description>
+    </item>
+    <item>
+      <title>Anthropic、Claudeを使った「暗号解読手法の開発」を禁止</title>
+      <link>https://japan.cnet.com/article/35256042/</link>
+      <pubDate>2026/12/09 09:40</pubDate>
+      <description>実験の進め方 公平に比べるために、次のような工夫をしました。 毎回まっさらな環境で動かす：1ランごとに新しい Docker コンテナを作り、終わったら捨てます。前のランによって生成、編集されたファイルや履歴が残らないようにするためです。途中で人が手を出さない：claude -p（対話せずに依頼を1回だけ渡すモード）で依頼文を渡し、あとはモデルに任せます。依頼文はあえてざっくり書く：直す場所のヒントや「テストして」「効率よく」といった進め方の指示は入れていません。進め方の違いをモデル自身に出してもらうため（「このコードを確認して」のような具体的な指示も入れていません）。採点には隠しテストを使う：テストに合わせた解き方を防ぐため、作業が終わってから初めてテストをテスト実行コンテナに入れます。トークンはログから数える：Claude Code の出力ログと OpenTelemetry（処理の記録を</description>
+    </item>
+    <item>
+      <title>みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で　日本でも広がる「AI駆動開発」</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/</link>
+      <pubDate>2026/12/09 07:32</pubDate>
+      <description>【シリコンバレー=山田遼太郎】米国の人工知能（AI）新興企業が開発し、業務の「判断」に特化したAIモデル「Jev（ジェブ）」が日本に上陸する。会話ができる従来の生成AIに対し、データを基にした不正検知やタスク分類などを得意とする。Jevはソフトによる判断の自動化に特化し、従来の生成AIのように文章やコードを書くのではなく、ソフトに組み込んで動かす。用途を絞り込むことで、米アンソロピックなどの既</description>
+    </item>
+    <item>
+      <title>Anthropic、「Claude」での暗号解読を禁止</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/09/2000003849/</link>
+      <pubDate>2026/12/09 07:48</pubDate>
+      <description>米The New York Times（NYT）は12月7日（現地時間）、米SpaceXのAI部門であるSpaceX Super Intelligence（SpaceXSI）を著作権侵害で提訴した。NYTは、AIアシスタント「Grok」の開発と提供に同社の記事が無断で使われたとしている。訴状はカリフォルニア州北部地区連邦地方裁判所に提出した。 SpaceXSIは、イーロン・マスク氏が2023年に設立したxAIの後身に当たる。SpaceXは2026年2月にxAIを買収した。xAIは7月に「SpaceXAI」、10月に「SpaceXSI」へと名称を変えている。NYTによると、同部門はSpaceXの売上高の半分以上を占めている。 NYTは訴状で、Grokの基盤となるLLMの学習にNYTの記事が複製・利用されたと主張している。数百万件規模の記事が、Webをクロールしたデータセット「Common C</description>
+    </item>
+    <item>
+      <title>ソフトウェアスタジオ――ソフトウェアファクトリーの一歩先へ</title>
+      <link>https://zenn.dev/nrs/articles/59993f1865031b</link>
+      <pubDate>2026/12/08 21:53</pubDate>
+      <description>仕事まみれで超多忙な徳島県庁　「Gemini、Pythonの野放し開発」が現場を救ったワケ GeminiやPythonによる内製開発が広がる徳島県庁。この動きはトップダウンで号令をかけたわけではなく、現場から自然発生的に生じたという。細かなルールで現場を縛らずに、リスクをシステム側で制御して職員が自由に試行錯誤できる環境をどのように構築したのか。 職員約5000人の徳島県庁は、1人当たりの超過勤務手当が全国トップ水準に達するなど、業務の進め方の見直しが急務だった。しかし日々の業務を回すだけで精いっぱいで、仕事のやり方そのものを見直す余裕がなかったという。業務環境は三層分離などのセキュリティ対策を優先するあまり使い勝手（UX）が犠牲になっており、組織を越えたスムーズな情報共有の足かせになっていた。 こうした背景から、セキュリティと使い勝手の両立を目指して同県は2025年10月に既存のグループ</description>
+    </item>
+    <item>
+      <title>自分のエージェントは，自分で作ってほしい．｜落合陽一</title>
+      <link>https://note.com/ochyai/n/n6dbd84e7de99</link>
+      <pubDate>2026/12/08 23:22</pubDate>
+      <description>2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2 米マサチューセッツ工科大学（MIT）とMicrosoft Researchに所属する研究者らが発表した論文「AI-Assisted Programming and Labor Demand」は、AIコーディング支援ツールの企業導入が、技術職の採用や雇用構造に与える因果効果を分析した研究報告だ。 これまで、技術職の採用市場全体が冷え込んでいたことや、成長企業ほどAIを早く導入する傾向があることから、AI単独の影響を測ることは難しかった。研究チームは、企業向</description>
+    </item>
+    <item>
+      <title>【Loglassイベントレポ】AI時代のソフトウェアエンジニアリングを再定義する夜 - Tech Team Journal</title>
+      <link>https://ttj.paiza.jp/archives/2026/12/07/18008/</link>
+      <pubDate>2026/12/08 18:04</pubDate>
+      <description>株式会社 Autest の後藤（@ren510dev）です。 昨今、生成 AI に設計やコーディングを任せる AI 駆動開発が広がっています。AWS が提唱している AI-DLC をはじめ、開発の進め方そのものが変わりつつあります。 開発者の仕事は、自分でコードを書くことから、AI と一緒にシステム全体を設計し、検証することへシフトしてきています。加速するシステム開発において、AI が作ったものが要件どおりに動くかを確かめる QA はこれからますます重要になります。 一方で、従来の人手に頼る QA 手法では、構造上 AI ベースの開発速度に追いつかず、品質保証のプロセスそのものがボトルネックになります。 今回のブログでは QA が追いつけなくなる構造上の課題と、その解決策として挙げられる 「継続的品質保証」 と 「DevQaOps」 というプラクティス、また QA というプロセス自体に、チ</description>
+    </item>
+    <item>
+      <title>最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない - Qiita</title>
+      <link>https://qiita.com/yuyanz/items/c6b957ed738457b2057e</link>
+      <pubDate>2026/12/08 23:12</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/42ceb514fbe65daa3d4ac2aaa88e3e425adb3333/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2162%2F716%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Museにカスタムスキルを入れる方法｜管理アプリの作り方つき｜釣りねこくん</title>
+      <link>https://note.com/fishing_cat/n/nddb25c0e505b</link>
+      <pubDate>2026/12/07 21:33</pubDate>
+      <description>AIが意図しない挙動をして「慌てた」といった声をよく聞くようになりました。 最近では、AIを調べ物や相談相手に使うだけではなく、仕事を任せる人も増えています。 ところが、メールを誤送信したり、必要…</description>
+    </item>
+    <item>
+      <title>個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話</title>
+      <link>https://zenn.dev/harumikun/articles/9b0af8c027cc2d</link>
+      <pubDate>2026/12/08 11:33</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/fe30846329f4f4ded67d1cd0e3c2cc7a71ab3fcf/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2162%2F685%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/08/2000003819/</link>
+      <pubDate>2026/12/08 12:35</pubDate>
+      <description>DDR4をDDR5サーバーで利用できるCXL 2.0メモリ拡張カードがPenguin Solutionsから 2026.12.08 10:21 更新 2026.12.07 配信 DDR4メモリをDDR5のAIサーバーで利用できる拡張カード Penguin Solutions（本社：アメリカ）は2026年12月7日（現地時間）、DDR4メモリをDDR5メモリに対応するサーバーで活用できるCXL 2.0メモリ拡張カード「SMART CXA-8F2W-D4」を発表した。 バスインターフェイスはPCI Express 5.0(x16)、データスループット64GB/s、メモリスロットはDDR4×8で、最大8枚の128GB DDR4 RDIMMメモリ（合計1TB）を搭載可能。AI推論やインメモリデータベースなど、メモリ集約型ワークロードにおける容量不足を解消できる。 コントローラはMarvell St</description>
+    </item>
   </channel>
 </rss>
