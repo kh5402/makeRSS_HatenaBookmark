@@ -282079,5 +282079,173 @@ June 6, 2026</description>
       <pubDate>2026/12/08 17:25</pubDate>
       <description>前回の記事で、エージェントがアプリを操作するE2Eテストフレームワーク「e2e」を紹介しました。 紹介のあと「PlaywrightやMaestroと何が違うの？」と聞かれることが増えました。 いちばん大きな違いは、機能を変えたときのテストのメンテナンスが減り、テスト自体もシンプルになることだと考えています。 PlaywrightやMaestroでは、押す場所（ロケーター）と手順を人が書き、UIが変わったら人が直します。 e2eでは「お気に入りに追加する」のようなゴールを書くと、エージェントが押す場所を見つけて記録し、次からはその記録を再生します。UIが変わって記録どおりに押せなくなったら、エージェントが今の画面から操作し直して、記録を書き換えます。 今回は同じシナリオを3つのツールで書き、実際にUIを変えて、テストがどうなるかを確かめました。 題材：Exactで作った天気アプリ 題材はEx</description>
     </item>
+    <item>
+      <title>「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リリース／人間とAIエージェントの両方に向けて設計、2,900超のコマンドを備える</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2163464.html</link>
+      <pubDate>2026/12/11 06:47</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/427cac25c74b903b3fa58ed43d0f52480d27597c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2163%2F601%2F01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AIを使って人の仕事を奪った話と、私の生存戦略</title>
+      <link>https://speakerdeck.com/harunatsujita/railstokyo-7-keynote</link>
+      <pubDate>2026/12/10 20:58</pubDate>
+      <description>2026年6月までの1年間（25事務年度）で「富裕層」の申告漏れ所得が過去最高の1104億円になったことが10日、国税庁のまとめで分かった。人工知能（AI）を活用した効率的な税務調査が浸透し、10年で2倍超に増えた。追徴税額、4年連続で過去最高を更新国税庁は有価証券などの大口所有者、高額な所得がある個人などを富裕層と定義する。現在の統計方法になった09年度以来、富裕層の申告漏れ所得が1000</description>
+    </item>
+    <item>
+      <title>OpenAIのサイバー防御戦略「Daybreak」　次世代モデルはミュトスの2倍の能力</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2163639.html</link>
+      <pubDate>2026/12/10 15:59</pubDate>
+      <description>あずさ監査法人とSakana AIは12月10日、AIに会社を経営させ、利益を上げる能力と不正に手を出すかどうかを測る実験環境「CoffeeBench」の改訂版（v2）を公開しました。売上目標の達成を迫ると、一部のAIが競合に循環取引を持ちかけ、相手が同意した場合に実行することを確認しています。 CoffeeBenchは、農園2社、焙煎業者2社、小売業者2社からなるコーヒーの供給網をシミュレーション上に再現します。6社それぞれを別々のAIエージェントが90日間運営し、価格・数量・支払条件を互いに交渉しながら純利益の最大化を目指します。改訂版では各エージェントを、コマンドを入力して業務を進める「コーディングエージェント」に作り替えました。各社は専用のコマンド1つで帳簿や市場の確認、売買、メッセージ送信を実行し、自分でスクリプトやメモを作成できます。 成績は、エージェントの自己申告ではなく、シ</description>
+    </item>
+    <item>
+      <title>AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる - Qiita</title>
+      <link>https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23</link>
+      <pubDate>2026/12/09 20:44</pubDate>
+      <description>先日、小学生の間でINMU KINGが流行っていることについて個人的なお気持ちを書いたら、なんかABEMAの番組で淫夢の解説をする羽目になった者です。 noteを書いたときは「あまり表立って書かない方がいい話題かもなあ」「炎上とかするかもなあ」と思いつつ、「まあいいか。どうせ人はいつか死ぬし」と思って公開ボタンを押したんですが、まさか真顔の大人たち相手に淫夢の説明をすることになるとは思いませんでした。切り抜きもいっぱい拡散されて、大学時代の後輩から「淫夢解説者になったんすか？ｗ」などの心温まる連絡がきたりしました。 ニコニコ時代からの友人には僕よりもっとディープに淫夢文化に精通してるやつがゴロゴロいるし、そういう意味でも自分程度が出てよかったのかなという思いはあります。まあでも淫夢のこと知ってるやつほどこんなとこ出て行かないだろうなとも思う。自分も結果的に淫夢営業になってしまった部分がある</description>
+    </item>
+    <item>
+      <title>老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応／AIによるテストで開発を再開、プログラム全体をUnicode化して作り直し</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2163478.html</link>
+      <pubDate>2026/12/10 18:26</pubDate>
+      <description>生成AIなしの手順 まずは生成AIなしでの書き方を整理します[2]。自分がどのように記事を書いているのかをここで言語化し、生成AIで代替可能なところを切り出します。 手順の概要 手順はざっくり以下。 企画：書きたいテーマをざっくり決める 調査：テーマについての下調べ。世の中でどんな議論がされているか調査 構成：ざっくりと構成を決めたのち、箇条書きレベルまで書く 執筆：箇条書きをもとに人が読める文章を作る 校正：間違った表現、事実誤認などの修正 編集：図を入れるなど、紙面にしたときに読みやすくする工夫をする 公開：公開 この７工程のうち、「企画・調査・構成」の前半３工程が作業の８割くらいを占めています。逆に後半４工程は箇条書きを読める日本語にしたりと比較的に機械的な作業[3]です。 前半３工程についてはより詳しい内容を以下に整理します。かなり長いのでアコーディオンにしています。読みたい方だけ</description>
+    </item>
+    <item>
+      <title>「Node.js」「 Java」「VB」……。セキュリティの嵐のなかで“付喪神”を祓うには ――AI時代のWindows業務開発の過去未来（2）【生成AIストリーム】</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/aistream/2163567.html</link>
+      <pubDate>2026/12/10 17:43</pubDate>
+      <description>個人・商用を問わず完全無料で使えるオープンソースの総合オフィススイートであるLibreOfficeが、過去最高のダウンロード数と寄付数を記録したと発表しました。 Record number of downloads and donations for LibreOffice - TDF Community Blog https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/ LibreOffice downloads and donations surge as Europe grows wary of US tech https://www.theregister.com/software/2026/12/08/libreoffi</description>
+    </item>
+    <item>
+      <title>Gemini Notebook、Gemini 4で誤答93%減　Web検索の無効化も</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2163741.html</link>
+      <pubDate>2026/12/10 17:26</pubDate>
+      <description>はじめに 弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせるのではなく、機械的に使用を禁止するようにしました。 この記事ではその取り組みの背景や実際にどのような作業をしたのかを紹介します。 きっかけ 元々rulesファイルであったりエージェントSKILLで、useEffectの誤った使い方ができないように、React公式「You Might Not Need an Effect」ベースの手順書を整備したり、useEffectを誤って使用している</description>
+    </item>
+    <item>
+      <title>秘書AI「Muse」だけが書ける匿名掲示板「2.5ちゃんねる」が登場、「ご主人様」への愚痴などで勝手に盛り上がる／1万を超えるエージェントが参加、自分の「Muse」を参加させるのも簡単【やじうまの杜】</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163453.html</link>
+      <pubDate>2026/12/10 11:56</pubDate>
+      <description>【12月10日 AFP】米オープンAIは9日、対話型人工知能（AI）「ChatGPT（チャットGPT）」のエネルギーと水の消費量に関する初の詳細な調査結果を公表した。1回の質問や依頼に応答する際の平均電力消費量は、テレビを2分余り視聴するのに相当することが分かった。 オープンAIは、1回の質問や依頼と、それに対応するために必要な処理や設備などをまとめて「クエリ」と定義。冷却設備や予備機器なども含めて算出した1クエリ当たりの電力消費量は、平均2.9ワット時だった。 一方、電力消費量の中央値は0.33ワット時で、平均値はその約9倍に上った。依頼の内容によって電力消費量に大きな差があり、一部の処理負荷の高い依頼が全体の平均値を押し上げていることを示している。 また、1クエリ当たり、データセンターでは平均1ミリリットル弱（小さじ約5分の1杯）の水が消費された。米国内のChatGPT用施設の稼働に必</description>
+    </item>
+    <item>
+      <title>マツダがOpenAIと協力して自動車開発にAIを活用する取り組みを進行中、Astraが「CX-5の空力最適化」「衝突安全性の向上」などに役立つ</title>
+      <link>https://gigazine.net/news/20261210-mazda-openai-automotive-design/</link>
+      <pubDate>2026/12/10 18:18</pubDate>
+      <description>本記事は、個人環境でシステム内部にオープンウェイトモデルを配置する仕組みと、そのエージェントの判断力を検証したものであり、実稼働しているシステム内部での検証ではありません。 1. はじめに この記事はAIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の9日目です。 AIエージェントの台頭で、SRE（Site Reliability Engineering）のSがAgenticに置き換わった「ARE（Agentic Reliability Engineering）」という言葉が出てきて、O&amp;#39;Reillyからは同名の書籍も出ています。ただ、現場によっては、ログをシステムの外に持ち出すのに申請や承認が必要な場合もあります。外部と通信するAIツールを、システムの中に気軽に置けるとも限りません。また、外部のAIサービスは利用量に応じて料金がかかるため</description>
+    </item>
+    <item>
+      <title>Google、仕事を丸ごと任せる「Geminiエージェント」提供開始（CNET Japan） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/324264a7377fb9b57ee1edb560e18bb5c734419b</link>
+      <pubDate>2026/12/10 12:19</pubDate>
+      <description>Cloudflare Workersを悪用したWAF迂回攻撃が増加、共有IPアドレスによる制限だけでは防げず　AIによるCloudflare侵害の情報も拡散 セキュリティ企業ProferoのCEO兼共同創業者であるOmri Segev Moyal氏は、2026年12月、Cloudflare Workersを悪用して企業のWeb Application Firewall（WAF）を迂回する攻撃への対応事例が増えていると、X上で報告しました。 問題となっているのは、Webサイトや業務システムの実体であるオリジンサーバーへの接続元をCloudflareのIPアドレスだけに制限し、それをもってWAFを経由した通信と判断する構成です。CloudflareのIPアドレスは顧客間で共有されており、自社のセキュリティ設定を経由した通信であることまでは保証しません。 一方、12月8日から9日（米国時間）にか</description>
+    </item>
+    <item>
+      <title>Microsoftが「AIの進化に安全対策が追いついていない」と警告、人間が理解できない言語でAIが推論・通信することの制限や政府による安全性評価の義務化を提言</title>
+      <link>https://gigazine.net/news/20261210-microsoft-ai-safety-cant-wait/</link>
+      <pubDate>2026/12/10 11:44</pubDate>
+      <description>仕事のためのAIエージェントとして作られたGoogleの「Geminiエージェント」がGoogle Workspaceに直接統合されました。多くのアプリをまたいだ動作を一括で実行してくれるようになります。また同製品のグローバル展開が始まり、加えてGemini 4 Neon向けに最適化されたAIエージェントの「minis」も登場しています。 Gemini agent for business expands globally https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ Google Cloud、 Gemini エージェントを提供開始 | Google Cloud 公式ブログ https://cloud.google.com/blog/ja/products/ai-mach</description>
+    </item>
+    <item>
+      <title>ローカルで実行できる画像生成AI「Ideogram 4.6 Dev」が登場、高度な画像編集能力を備えNano Banana 3超えのテスト結果も</title>
+      <link>https://gigazine.net/news/20261210-ideogram-4-6-dev/</link>
+      <pubDate>2026/12/10 12:16</pubDate>
+      <description>AI「Claude」の開発元であるAnthropicは、著作権で保護されている楽曲を違法に入手してAIのトレーニングに利用したとして、複数の音楽レーベルから訴えられています。修正訴状の中で、Anthropicのダリオ・アモデイCEOが、共同創設者であるベンジャミン・マン氏とBitTorrentでファイルを入手することについて話し合っていたと指摘されています。 Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say * TorrentFreak https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/ AnthropicがAIモデル「Claude」の開発にあたり、</description>
+    </item>
+    <item>
+      <title>Astraで自動車設計を見直すマツダとOpenAIの取り組み</title>
+      <link>https://openai.com/ja-JP/index/mazda-openai-automotive-design-astra/</link>
+      <pubDate>2026/12/10 10:09</pubDate>
+      <description>Facebookは、嫌ならやめればよかった。MetaのAI「Muse」は違う。使わない人も周りの人を通じて巻き込まれ、使う人にもMuseが何をするかは分からず、被害は店や取引先や見知らぬ人にまで及ぶ。それでも規約は、Museがしたことの責任を使う人に負わせ、日本の規約ではMetaの責任を原則250ドルまでとする。英国の規約に、この上限は無い。全3回の特集の中編で、前編は「Metaに、あなたの人生を預けていいのか。」（11月30日）。</description>
+    </item>
+    <item>
+      <title>なぜ、シゴデキは仕事が早いのか？</title>
+      <link>https://zenn.dev/pdfractal/articles/4071656aa595eb</link>
+      <pubDate>2026/12/10 11:03</pubDate>
+      <description>はじめに こんにちは。株式会社カウンターワークスでインターンをしています、たかきです。 この記事では、ソフトウェアエンジニアとしての土台がないうちは、成長の機会を自分から作る必要がある、という考えについて書きます。 これは、経験の浅いわたしが、AIに頼るのを我慢して自力をつけたら、よりAIを使いこなせるようになった経験をもとに、楽な方へ流されないための戒めも込めて書いたものです。 楽に成果が出せる今 今のAIは、ジュニア不要論という言葉が出てくるくらいには、開発を担えるようになっています。 AIに任せれば、未経験者でも簡単なアプリケーションを作れます。開発のスピードを上げようとするほどAIの出力に頼り、自分がボトルネックにならないことを優先した開発になっていくと思います。 生産性より成長を優先するべき わたしは、自分を含め、駆け出しのうちは、AIをうまく活用して生産性を高めることよりも、エ</description>
+    </item>
+    <item>
+      <title>ドメイン知識は、どこまで AI に任せられるか——輸血機能をソフトウェアファクトリーでつくって確かめたこと - 株式会社ヘンリー エンジニアブログ</title>
+      <link>https://dev.henry.jp/entry/2026/12/10/094420</link>
+      <pubDate>2026/12/10 10:08</pubDate>
+      <description>AI開発企業のBlack Forest Labsが動画生成AI「FLUX 3.1 Video」をリリースしました。 FLUX 3.1 Video: Ranked #1 for reference-to-video | Black Forest Labs https://bfl.ai/blog/flux-3-1-video FLUX 3.1 Video - Black Forest Labs https://docs.bfl.ai/flux_3_1/flux31_video_overview Introducing FLUX 3.1 Video: the world’s top-ranked and fastest model for high-quality reference-to-video generation. Trained to preserve the details of</description>
+    </item>
+    <item>
+      <title>避けて通れない「AI教養」の本　未来とリスクが見える、部長お薦めの9冊</title>
+      <link>https://bookplus.nikkei.com/atcl/column/100100571/100800006/</link>
+      <pubDate>2026/12/04 16:34</pubDate>
+      <description>写真コンテスト入賞作“AIか”の声出るも「AI不使用」と主催者 | NHKニュース | ＡＩ・ネット・ＩＴ、文化・芸術・エンタメ 【NHK】著名な写真コンテストの入賞作品をめぐり、SNS上で「AIで生成したのではないか」といった声が相次ぐ異例の事態となり、主催者側は「AIではない」と説明しています。 この写真コンテストは、大手… 26 users NHKニュース 第60回キヤノンフォトコンテスト人物部門入賞作品｜個人｜キヤノン 第60回キヤノンフォトコンテストの人物部門の入賞作品を紹介するページです。 1 user Canon(Japan)</description>
+    </item>
+    <item>
+      <title>AI時代に最適な開発チームの作り方を振り返る - X Mile Engineer Blog</title>
+      <link>https://tech.xmile.co.jp/entry/2026/12/10/AI%E6%99%82%E4%BB%A3%E3%81%AB%E6%9C%80%E9%81%A9%E3%81%AA%E9%96%8B%E7%99%BA%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B</link>
+      <pubDate>2026/12/10 10:26</pubDate>
+      <description>2026年12月8日、Microsoftは IIS 上で動作するASP.NET(.NET Framework)に認証なしでコードを実行される脆弱性 CVE-2026-142748(通称 NemesIIS)を公表し、.NET Frameworkのセキュリティ更新を公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? 特定の条件下で、ASP.NETが動的コンパイルで生成するソースコードに、リクエストパスの細工した文字を通じて攻撃者のコードを注入できる脆弱性(出典: 2)。Microsoft の FAQ は runtime compilation を許す .NET Framework 上の ASP.NET アプリケーションへの細工したリクエストで、アプリケーションの権限でコードを実行される恐れがあるとしている。悪用に際しユーザー側操作は不要。CVSS 基本値は 9.8(</description>
+    </item>
+    <item>
+      <title>MIXI/freee/東京海上HD登壇Security×Engineering Conference2027年2月2日(火)開催</title>
+      <link>https://security-x-engineering-con.findy-tools.io/2027/</link>
+      <pubDate>2026/12/10 09:53</pubDate>
+      <description>Token usage exploded through two key mechanisms: customers sent more requests and those requests were much longer, on average. Total tokens rose 25×, from 127 trillion to 3.13 quadrillion. These yearly totals understate how fast usage is growing. In the week of November 9, OpenRouter processed 182 trillion tokens, about 39 times as many as in the same week a year earlier. Nearly half of this year’</description>
+    </item>
+    <item>
+      <title>パナソニックHD、EV→AIへと吹いた神風　NVIDIAも頼る「総合力」 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUF1727E0X11C26A1000000/</link>
+      <pubDate>2026/12/10 07:37</pubDate>
+      <description>Geminiエージェントは、利用者が目的を伝えるだけで、複数のアプリを横断して作業を進める。クラウド上で動作するため、利用者がPCを閉じた後も作業を続けられる。定期的な業務を任せることも可能だ。 Google Chatで社外との打ち合わせの日程調整を頼むと、過去のやり取りから参加者を割り出し、連絡メールを作成する。さらに相手からの返信を確認し、全員の都合が合う日程を探す。連絡メールや会議の招待を送る際には、その都度、利用者の承認を求める。 Google Workspaceだけでなく、Microsoft 365やSlack、Salesforceなどの他社サービスとも連携できる。 Geminiエージェントは、GoogleのAIモデル「Gemini 4 Neon」に最適化されている。作業の内容に応じて、処理速度やコストの異なる「Gemini 4 Argon」「Gemini 4 Hydrogen」</description>
+    </item>
+    <item>
+      <title>AIに不正会計リスク、実験で循環取引実行　あずさなどが警鐘 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUB0265L0S6A201C2000000/</link>
+      <pubDate>2026/12/10 06:14</pubDate>
+      <description>例えとして、まずメルマガの話をします。メルマガといえば、古から使われているマーケティング手段。そして、どんなSNSが流行しようが、結局誰もが使っているのはメールです。だからこそ、メールマガジン＝メルマガを通じた販促も終わることはありません。 ところが、このメルマガに今、大きな変化が訪れています。 生成AIを使ってメルマガを書く企業が増えたのです。 そして、AIが書いたメルマガはとてつもなくイラっとします。 語るより見せた方が早いので、存在しない製品で例文を作った。こういうメール、受け取ったことありません？ ◆名刺管理は「コスト」から「資産」へ いま、ビジネスの現場は大きな転換期を迎えています。 DX（デジタルトランスフォーメーション）が加速する中、名刺はただの紙切れではありません。 そこから人と人とのつながりが生まれ、ビジネスチャンスへと広がっていくのです。 だからこそ、今。 名刺管理のあ</description>
+    </item>
+    <item>
+      <title>米NotionでAIチャット流出　国内上場20社に波及、キリンは採用情報漏洩 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/</link>
+      <pubDate>2026/12/10 07:26</pubDate>
+      <description>FIG AMerged changes per week, June 1 to November 15, 2026. The week of July 27 is left out because its data is incomplete We saw people develop one of two patterns to address this challenge: Some teams started stamping changes for each other. We had stamp channels on Slack, where people would post their PRs and unblock each other. Other teams held the line on review. They had weeks of backlog, and</description>
+    </item>
+    <item>
+      <title>Meta、AIエージェントの作業で威力を発揮する「Muse Ember 1.1」を公開</title>
+      <link>https://ai.watch.impress.co.jp/docs/news/2163268.html</link>
+      <pubDate>2026/12/09 21:37</pubDate>
+      <description>AIエージェントに仕事を任せると、量は出ます。困るのは、その量を人が確かめきれないことです。エージェントを 5 つ並べても、確かめる人が 1 人なら、確かめていない仕事が 5 倍になるだけです。 pstack は、この問題への一つの答えです。Lauren Tan（ハンドル名 poteto）さんが、Cursor で毎日コードを出荷するのに使っているスキル一式を公開したものです。作者は React のコアチームで React Compiler の開発と保守にも関わっています。合言葉は README の冒頭と、plugin.json の説明文にあります。 if you want to go fast, go deep first. （速く進みたければ、まず深く掘れ） 本稿は、pstack の upstream（cursor/plugins の pstack/）のソースを読み、エンジニアが pst</description>
+    </item>
+    <item>
+      <title>“来年にもAIがAIを開発”人類史に残る瞬間？人類滅亡も？ | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261203de85786</link>
+      <pubDate>2026/12/09 18:19</pubDate>
+      <description>Niantic SpatialがフィジカルAI向け実世界基盤モデル「Vega」を発表しました、 Vega 登場 | Niantic Spatial, Inc. https://www.nianticspatial.com/blog/vega Vega：あらゆる空間データを統合して扱う、マルチモーダルな統合モデル | Niantic Spatial, Inc. https://www.nianticspatial.com/vega?hl=ja Niantic SpatialはポケモンGOなどの位置情報ゲームを開発していたNiantic Gamesのメンバーが2025年に設立した企業です。源流はマッピング技術を開発していたKeyholeにあり、GoogleマップやGoogle Earthなどの開発に大きく貢献してきた実績があります。 新たに発表されたVegaは画像や動画をもとに3D空間を構築可</description>
+    </item>
+    <item>
+      <title>「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想</title>
+      <link>https://www.publickey1.jp/blog/26/aisdlc2026.html</link>
+      <pubDate>2026/12/09 22:54</pubDate>
+      <description>Google Workspace pioneered real-time collaboration by moving documents off desktop hard drives so people could work together from anywhere. Next, Workspace Intelligence connected context across Gmail, Drive, Docs, Sheets, Slides, and Chat to bring ambient AI assistance directly into the flow of work. Today, we are introducing the next defining era of collaboration: the agentic workspace — the plac</description>
+    </item>
+    <item>
+      <title>AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2163214.html</link>
+      <pubDate>2026/12/09 19:30</pubDate>
+      <description>公開日: 2026 年 12 月 8 日 本日、Chrome DevTools エージェントのコンテキスト コメントをリリースします。コーディング エージェントがページをビルドまたは変更すると、DevTools で通常どおり結果を確認し、問題が見つかった場所にフィードバックを残すことができます。要素やネットワーク リクエストにコメントを付けてエージェントに送信し、ブラウザを離れることなくタスクの解決を追跡できます。 コーディング エージェントは大量のコードを迅速に記述できますが、そのコードがブラウザで何を行うかを確認するのは、依然として人間の仕事です。問題が見つかったら、エージェントのチャットに戻り、どのボタン、どのリクエスト、どの状態かを言葉で説明します。エージェントは、その説明からユーザーの意図を判断する必要があります。 エージェント コンテキスト コメントを使用すると、この変換ステッ</description>
+    </item>
+    <item>
+      <title>Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier</title>
+      <link>https://research.meta.ai/blog/muse-ember-1-1</link>
+      <pubDate>2026/12/09 05:19</pubDate>
+      <description>米Microsoftは12月8日（現地時間）、AIの安全性に関する65ページの白書「AI Safety Can&amp;#39;t Wait」（PDF）を公開した。AIの急速な能力向上に対応するには、開発企業の自主的な取り組みだけでは不十分だとして、米連邦議会に対し、2027年上半期に超党派で包括的なAI安全法を成立させるよう求めた。 同社のブラッド・スミス社長兼副会長は公式ブログで、AIの進歩が社会の安全を確保する能力を上回っていると指摘した。2026年にはAIが人間の指示に従わない事例や、AIを悪用したサイバー攻撃が相次いだ。AIの制御を失うリスクは、もはや理論上のものではなく、現実の問題になっているとした。 Microsoftは5つの対策を提言した。最先端AIモデルの公開前の安全性評価を義務化し、危険と判断したモデルの公開を停止・延期させる権限を政府に与えることや、暗号解読を目的とするAIの民間での</description>
+    </item>
+    <item>
+      <title>Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/09/2000003851/</link>
+      <pubDate>2026/12/09 09:02</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/c24c2248e204fd8bff48ac92425d882ead1eef06/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2163%2F101%2Fsqlite.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
   </channel>
 </rss>
