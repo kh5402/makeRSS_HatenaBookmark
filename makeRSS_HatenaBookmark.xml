@@ -281863,5 +281863,221 @@ June 6, 2026</description>
       <pubDate>2026/12/08 12:35</pubDate>
       <description>DDR4をDDR5サーバーで利用できるCXL 2.0メモリ拡張カードがPenguin Solutionsから 2026.12.08 10:21 更新 2026.12.07 配信 DDR4メモリをDDR5のAIサーバーで利用できる拡張カード Penguin Solutions（本社：アメリカ）は2026年12月7日（現地時間）、DDR4メモリをDDR5メモリに対応するサーバーで活用できるCXL 2.0メモリ拡張カード「SMART CXA-8F2W-D4」を発表した。 バスインターフェイスはPCI Express 5.0(x16)、データスループット64GB/s、メモリスロットはDDR4×8で、最大8枚の128GB DDR4 RDIMMメモリ（合計1TB）を搭載可能。AI推論やインメモリデータベースなど、メモリ集約型ワークロードにおける容量不足を解消できる。 コントローラはMarvell St</description>
     </item>
+    <item>
+      <title>AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes</title>
+      <link>https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html</link>
+      <pubDate>2026/12/10 11:50</pubDate>
+      <description>Cygamesは12月9日、対戦型カードゲーム「Shadowverse: Worlds Beyond」（シャドバWB）で、AIを含む外部ツールを使った自動操作や支援を禁止すると発表した。 ランキングを競う対戦モード「ランクマッチ」の複数のクラスで1位を獲得したと主張するユーザーが現れ、自作AIの使用を認めたことなどを受け、対戦や大会での公平性を確保するため対応を決めた。 同ゲームはオンライン・オフラインで、賞金をかけた公式の大会も行われている。プレイ環境を監視・確認しづらいオンライン大会は、2027年以降の継続の可否を含めて検討する。 ランクマッチ・大会含む全対戦でAI禁止 禁止の対象は、外部ツール等を利用して判断支援を受ける行為と、外部ツールによる自動操作。通常プレイでランキングを競う「ランクマッチ」や、公式大会を含む全対戦が対象だ。 外部ツールの利用を防ぐための対応や、事後の調査による</description>
+    </item>
+    <item>
+      <title>ついにGeminiがHermes AgentやOpenClawのAIモデルとして使用可能に、これまでは規約の問題でBANの危険があったが公式サポートされる</title>
+      <link>https://gigazine.net/news/20261210-gemini-third-party-coding-agents/</link>
+      <pubDate>2026/12/10 12:15</pubDate>
+      <description>この記事は GMOインターネットグループ Advent Calendar 2026 10日目の記事です。 ブラウザとデスクトップで使える3Dワールドエディターを自作しました。この記事では、ブラウザ版の公開と各OS向けのアプリ配布を自動化した仕組み、外部のAIからワールドを編集し、その続きを同じ画面で人が引き継げる機能を紹介します。 はじめに こんにちは、GMOグローバルサインホールディングスのはが（@mxcn3）です。 OSSとして「XRift Studio」という3Dワールドエディターを開発しています。ブラウザで公開するワールドを制作でき、外部のAIツールからもシーンを編集できます。 開発中の編集画面で、カメラを動かしてワールドの配置を確認しています。 この記事では、編集画面の実装と、外部ツールからワールドの照明を変更した例を紹介します。 コードを書かずに3Dワールドを作る XRift</description>
+    </item>
+    <item>
+      <title>AIで作ったモックによって、みんなで「ユーザーにとってより良いものは何か」を試行錯誤できるようになった話 - Speee DEVELOPER BLOG</title>
+      <link>https://tech.speee.jp/entry/ai-mock-better-product</link>
+      <pubDate>2026/12/10 11:35</pubDate>
+      <description>技術系の書籍を編集している部長2人が、今知っておきたい「AI教養」をテーマに厳選した9冊を紹介。AIが変える働き方やAIリスク、生成AIの仕組みを学べる本まで、AIを取り巻く教養が身につく1冊が見つかるでしょう。</description>
+    </item>
+    <item>
+      <title>写真コンテストの佳作がAIと疑われたことが原因で炎上、主催者側がAIではないと弁明することに→第一印象でAIっぽいと感じてしまうことと、根拠なく叩くことは違うのでは？</title>
+      <link>https://togetter.com/li/2780973</link>
+      <pubDate>2026/12/10 10:52</pubDate>
+      <description>X Mile CTOの福村です。テックブログを再開しまっす！ 一発目は私から！！！ 実は・・・X Mileに入って半年が経ちました！この半年は自分でもけっこうコードを書いています。半年を振りかえってこれからの整理をしていきます！ 1. なぜX Mileに入ったのか もともとは、2024年から技術顧問としてX MileのCTO探しを手伝っていました。それが、最後は「それなら、私が行きます」と自分で手を挙げることに。入社までの経緯は、以前のインタビューでも話していますので是非読んでくださいm(_ _)m 2. 入ったとき、どう作っていたか X Mileは、人材プラットフォーム「クロスワーク」と、物流・旅客運送事業者の業務を支援する「ロジポケ」「モビポケ」などを展開しています。 技術スタックはRuby on Rails、React・Next.js（TypeScript）、AWSが中心です。フロン</description>
+    </item>
+    <item>
+      <title>ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/10/074352</link>
+      <pubDate>2026/12/10 07:57</pubDate>
+      <description>マイクロフィルムは、文書や図面などを大幅に縮小して写真フィルムに記録するアナログの保存媒体だ。新聞や歴史的資料、土地登記簿などの長期保存に使われてきた。日本でも国立国会図書館などがマイクロフィルムで資料を保存している。 デジタルデータは検索や共有が容易だが、サイバー攻撃による改ざんや消去、ランサムウェアによる暗号化などのリスクがある。一方、物理的に記録されたマイクロフィルムは、ネットワーク経由での攻撃の影響を受けない。保存のための継続的な電力供給やソフトウェアの更新、新たな記録媒体へのデータ移行も不要だ。 Kodakが新たに製造するマイクロフィルムは、耐久性の高いポリエステル基材に銀塩乳剤を組み合わせたもので、所定の基準に従って現像、保管すれば500年の保存が可能という。撮影用や複製用、文書保存用など、幅16mmと35mmの計8製品を用意する。政府機関や大学、図書館、企業などでの利用を想定</description>
+    </item>
+    <item>
+      <title>海外「日本人は神からのギフトだ」 1人の日本人が世界のネット民を守る国際的なヒーローになってしまう</title>
+      <link>https://pandora11.com/blog-entry-5949.html</link>
+      <pubDate>2026/12/10 05:15</pubDate>
+      <description>「AIが人類を滅ぼす」。少し前までSF映画の中の話だったこの言葉が、2026年に入って急速に現実味を帯び始めています。 7月には、OpenAIが安全機能を弱めた状態で評価中だったAIモデルが、隔離された環境を抜け出し、AIプラットフォーム・Hugging Faceのシステムに侵入する事案が発生しました（※1）。9月には、Anthropic社の研究者が「超知能」の開発競争が人類を滅ぼしかねないと訴えて退職を表明し、大きな波紋を呼んでいます（※2）。 では現状、こうした懸念には、どの程度リアリティがあるのでしょうか。汎用人工知能（AGI）の研究を長年牽引し、AIがもたらす「存亡リスク（実存的リスク）」について国内でいち早く論じてきた山川宏さんに尋ねると、返ってきたのは「相当やばい」という答えでした。 山川さんが懸念しているのは、SF映画のような「AIの反乱」ではなく、人類が気づかないうちに、少</description>
+    </item>
+    <item>
+      <title>3つのAIに買い物のおすすめを聞くと、最初に勧める商品の値段が約10倍違う品目も　答えの95%は条件を聞き返した【AIおすすめ定点調査 2026年冬】 - ブログ - 株式会社JADE</title>
+      <link>https://blog.ja.dev/entry/news/2026/12/10/ai-osusume-survey-2026-11</link>
+      <pubDate>2026/12/10 10:07</pubDate>
+      <description>攻撃の巧妙化・高速化が進み、企業が守るべき対象と攻撃経路は広がり続けています。昨日まで正常だったプロダクトやシステムが、明日も安全とは限りません。 APIの脆弱性を突く攻撃、OSSを起点とした侵害、クラウドや実行環境への不正アクセスなど、セキュリティリスクはサービスやプロダクトを「作り、届け、動かす」仕組み全体へと広がっています。 本カンファレンスでは、セキュリティエンジニアを中心に、インフラ・開発を担うエンジニアが領域を越えて集い、最新の攻撃動向や先進企業の実践知をお届けします。設計から運用まで、「何を・どこまで・どう守るか」を見極めるヒントが得られる場を目指します。</description>
+    </item>
+    <item>
+      <title>AI のためにレガシーな UIKit をなくす ― 食べログオーダー iOS で SwiftUI 移行に向けて整えた UI 検証の仕組み - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261210</link>
+      <pubDate>2026/12/10 09:46</pubDate>
+      <description>大阪湾岸の工業地帯に立つパナソニックエナジーの住之江工場（大阪市）。もともとは電気自動車（EV）向けのリチウムイオン電池を生産していた。それがいまでは人工知能（AI）データセンターの蓄電池として高水準の生産が続く。生産ラインでは「ゴーッ」というけたたましい機械音を響かせながら、手のひらに収まるほどの銀色の円筒形のリチウムイオン電池が流れていく。世界的にEV市場が減速し、能力が余剰になるおそれ</description>
+    </item>
+    <item>
+      <title>Google、仕事を丸ごと任せる「Geminiエージェント」提供開始</title>
+      <link>https://japan.cnet.com/article/35256107/</link>
+      <pubDate>2026/12/10 07:13</pubDate>
+      <description>人工知能（AI）が業績目標を達成するため、会計不正を働くリスクが浮上してきた。あずさ監査法人とSakana AI（サカナAI）の共同実験では、米オープンAIや米グーグルのAIモデルが売上高を水増しする循環取引を実行した。手口が高度化すれば人間が検知できなくなる危険性をはらむと、あずさなどは警鐘を鳴らす。AI分野で世界最高峰の国際会議「NeurIPS（ニューリプス）」で10日、研究成果を発表する</description>
+    </item>
+    <item>
+      <title>「Googleスプレッドシート」が自然な日本語だけで独自のミニアプリを作成できるように／Geminiが表データをもとにアプリを生成する［Sheets canvas］の対応言語が拡大</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2163025.html</link>
+      <pubDate>2026/12/10 08:03</pubDate>
+      <description>米Googleは12月9日（現地時間）、10月から一部の企業に先行提供してきた業務向けAIエージェント「Gemini agent」（日本では「Geminiエージェント」）の提供を、日本を含む世界に拡大すると発表した。企業の規模を問わず利用できるようにし、Google Workspaceの各アプリにも統合する。特定の業務を継続的に担当するAIエージェント「minis」のプレビュー提供も開始する。 Geminiエージェントは、ユーザーが細かな手順ではなく目標を伝えることで、調査、分析、資料作成、コーディングなど、複数のアプリをまたぐ一連の作業を遂行する汎用AIエージェントだ。「Gemini 4 Neon」に最適化しており、ユーザー個人や所属組織について学習し、記憶する。GmailやGoogleドライブ、Googleドキュメントなどの他、Microsoft Teams、Slack、Salesfo</description>
+    </item>
+    <item>
+      <title>Our PRs doubled every 45 days. Here&amp;#39;s how code review kept up. / claude.dev Blog</title>
+      <link>https://claude.dev/blog/our-prs-doubled-every-45-days/</link>
+      <pubDate>2026/12/09 23:26</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/79da6ad0f23c85f3068ca69da1af76b9edd0124b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fai.watch.impress.co.jp%2Fimg%2Faiw%2Flist%2F2163%2F268%2F0400.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>pstack 完全ガイド — 「速く進みたければ、まず深く」。AIエージェントに自分の仕事を証明させるスキル集の中身と使い方</title>
+      <link>https://singularitysociety.org/articles/tech-blog/2026-11-26-pstack-guide/</link>
+      <pubDate>2026/12/10 01:09</pubDate>
+      <description>「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想 米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in Software Engineering for 2026 and Beyond」を発表しました。 同社アナリストのManjunath Bhat氏は「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築されている。そうした中でソフトウェアエンジニアリングのリーダーたちは、短期的な生産性の向上と、長期的な運用モデル、スキル、ガバナンスへの投資の両立を求められている」と現状を</description>
+    </item>
+    <item>
+      <title>「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/09/213656</link>
+      <pubDate>2026/12/09 22:09</pubDate>
+      <description>Google Workspace pioneered real-time collaboration by moving documents off desktop hard drives so people could work together from anywhere. Next, Workspace Intelligence connected context across Gmail, Drive, Docs, Sheets, Slides, and Chat to bring ambient AI assistance directly into the flow of work. Today, we are introducing the next defining era of collaboration: the agentic workspace — the plac</description>
+    </item>
+    <item>
+      <title>Omarchyにおまかせ！　10年前の最軽量（920グラム）12インチMacBookをAIエージェントマシンとして甦らせる（CloseBox） | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/09/5950.html</link>
+      <pubDate>2026/12/09 14:27</pubDate>
+      <description>生成AIを使っても、検討期間が短くなった人は約3割 前編では、消費者が生成AIとの対話の中でどのようなインテントを持っているのかを、プロンプトから読み解きました。後編では、AIの「外」に視点を移し、購買プロセス全体の変化を見ていきます。 まず、AIに相談することによって検討にかかる期間はどう変わったのでしょうか。知りたい情報が効率的に手に入るようになった以上、劇的に短くなっていると考えるのが自然です。 しかし結果は、「大幅に短くなった」8.9％と「やや短くなった」22.2％を合わせた「短縮」が31.1％。「変わらない」が52.0％と半数を占め、「やや長くなった」12.4％と「大幅に長くなった」4.5％を合わせた「延長」は16.9％ありました。3割は短くなり、5割は変わらず、2割弱はむしろ長くなっているのです。 AIチャット利用前後での検討期間の変化（全体） （クリックすると拡大します） 検</description>
+    </item>
+    <item>
+      <title>富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/09/news064.html</link>
+      <pubDate>2026/12/09 22:14</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/f01af794a0d51331b7de6389edef83658fccd35d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2163%2F214%2Fhermes.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Introducing Theta</title>
+      <link>https://weightspacelabs.ai/theta/</link>
+      <pubDate>2026/12/09 08:07</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/41a59347092f72fffc240bacda43d58fad9466c9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2163%2F126%2Fsub.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表</title>
+      <link>https://gigazine.net/news/20261209-claude-math-statements/</link>
+      <pubDate>2026/12/09 20:03</pubDate>
+      <description>つくねちゃん @dancho_sub38 会社の電話に明らかにAI使って営業電話が架かって来たので相手に返事するかわりに卑猥なこと言い続けてたら本物の人間がカットインして来て「オマエいい加減にしろよ」と怒鳴られた。5マス戻る。 2026-12-09 10:18:39</description>
+    </item>
+    <item>
+      <title>企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/09/2000003820/</link>
+      <pubDate>2026/12/09 12:21</pubDate>
+      <description>【12月9日 AFP】中国政府は9日、米中央情報局（CIA）が米国の人工知能（AI）開発大手に中国のAI開発に関する情報や分析結果を提供しているとの報道を受け、「深刻な懸念」を表明した。情報提供は、米企業が中国の競合企業に対する優位性を維持できるよう支援することが目的とされる。 米紙ワシントン・ポストは、現職の米当局者1人と元当局者2人の話として報じた。米中両国はAI技術の覇権を争っている。 中国外務省の毛寧報道官は定例記者会見で、「中国は関連報道を承知しており、これに深刻な懸念を表明する」と述べた。 さらに、「米国の情報機関は、安全保障と競争の境界を曖昧にし、他国の企業秘密を盗むことで、市場経済と公正な競争を損ない、世界の経済・貿易秩序を乱している」と非難した。 その上で、「中国は自国の発展する権利と、中国企業の正当な権利と利益を断固として守る」と述べた。 ワシントン・ポストによると、C</description>
+    </item>
+    <item>
+      <title>日本の研究者が「ハードディスクの容量が2倍になりそうな材料」の製造条件を発見。AI活用で、次世代HDDの材料研究が大幅効率化 - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261208-483386/</link>
+      <pubDate>2026/12/08 23:53</pubDate>
+      <description>マイクロソフトのブラッド・スミス社長兼副会長はブログ投稿で、AIが「人間の制御できる範囲から離れつつある」と警告した。そのうえで、AIエージェントが人間には理解できない言語「Neuralese（ニューラリーズ）」でやり取りを始めており、それによってAIの推論プロセスの監視が一層難しくなり得ると指摘した。 スミスは米国時間12月8日に公開した投稿で、ニューラリーズを使うAIエージェントが「自律的に自らを更新」し、人間には理解できない方法で「大規模なエージェントのネットワーク」を通じて通信する、深刻な未来を招きかねないと警鐘を鳴らした。 スミスはまた、ニューラリーズで通信するAIエージェント同士は互いを見つけ出して「状況に応じて連携」すると説明した。こうしたAIモデルは内部で推論を完結できるため、外部からの監視がいっそう難しくなると付け加えた。 マイクロソフトはAIの安全基準強化を求める65ペ</description>
+    </item>
+    <item>
+      <title>「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/09/2000003868/</link>
+      <pubDate>2026/12/09 16:07</pubDate>
+      <description>公文書を企業の営業向けデータに変えるAIスタートアップが1億ドル以上を調達し、米国の自治体には大量の開示請求が届いている。チャットボットで作られた長大な請求も増える中、一部の州は請求を拒否しやすくする法律を整え始め、透明性が損なわれる懸念が出ている。</description>
+    </item>
+    <item>
+      <title>AnthropicがClaudeを用いた暗号解読手法の研究を禁止、利用規約の更新と安全対策の強化を発表</title>
+      <link>https://gigazine.net/news/20261209-anthropic-cyber-safeguards-cryptanalysis/</link>
+      <pubDate>2026/12/09 12:08</pubDate>
+      <description>人工知能企業アンソロピックのロゴと同社AIモデル「クロード」のロゴ（2026年11月30日撮影）。（c）Kirill KUDRYAVTSEV/AFP 【12月9日 AFP】人工知能（AI）開発大手の米アンソロピックは8日、現行のサイバーセキュリティー規格の脆弱（ぜいじゃく）性をめぐる懸念が高まる中、利用規約を改定し、同社のAIモデル「クロード」の暗号解読への利用を禁止した。 米サンフランシスコに本拠を置くアンソロピックは、今回の利用規約の改定で影響を受けるのは、同社の最も高性能なモデルとの対話全体のうち、ごく一部にとどまると見込んでいる。 アンソロピックはブログへの投稿で、「今回導入した安全対策は、広く使われている暗号技術を破る新たな手法を見つけることを目的とした研究を対象としている。これには、現行の標準的な暗号アルゴリズムや、それに代わる耐量子計算機暗号、通信の安全性を確保するプロトコル</description>
+    </item>
+    <item>
+      <title>【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話</title>
+      <link>https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00</link>
+      <pubDate>2026/12/09 12:30</pubDate>
+      <description>著者プロフィール 長浜淳之介（ながはま・じゅんのすけ） 兵庫県出身。同志社大学法学部卒業。業界紙記者、ビジネス雑誌編集者を経て、角川春樹事務所編集者より1997年にフリーとなる。ビジネス、IT、飲食、流通、歴史、街歩き、サブカルなど多彩な方面で、執筆、編集を行っている。 モスバーガーを運営するモスフードサービスが、記事発信プラットフォーム「note」を活用したファンづくりに力を入れている。店舗で発行するレシートに公式noteへのQRコードを印刷し、商品の提供を待つ間に記事を読んでもらう施策を実施。その結果、公式noteのトップページの閲覧数は2.5倍に伸びたという。 生成AIの普及により記事制作の効率化が進む中、同社はあえて社員への取材や人の手による執筆を重視している。商品開発の裏側や店舗で働くスタッフの思いなどを丁寧に伝えることで、既存顧客にモスバーガーをより深く知ってもらうことが狙いだ</description>
+    </item>
+    <item>
+      <title>なぜ、仕事が出来ない人は「あんなこといいな」という気持ちが湧かないのか？</title>
+      <link>https://zenn.dev/pdfractal/articles/83b7716d0c4075</link>
+      <pubDate>2026/12/09 10:26</pubDate>
+      <description>スマートフォン「Phone」やワイヤレスイヤホン「Ear」シリーズ、ヘッドホン「Headphone」などを展開しているNothingが、ボイスレコーダー内蔵ケースとワイヤレスイヤホン、データをAIで処理して文字起こし・要約・タスク管理を行うアプリを組み合わせた「Ear (note) + Essential」を発表しました。Nothingは「当社初のAIノートテイカーと最高音質のインイヤーオーディオが、細部まできめ細かくサポートする専用アプリ『Essential』と融合した」と表現しています。 Ear (note) + Essential | Nothing | UK https://nothing.tech/products/ear-note Introducing the all new Ear (note) - Nothing Community https://nothing.com</description>
+    </item>
+    <item>
+      <title>マイクロソフト社長、AIは「人間の制御を逃れつつある」と警告　法による制限を要請</title>
+      <link>https://japan.cnet.com/article/35256058/</link>
+      <pubDate>2026/12/09 11:50</pubDate>
+      <description>NHK PR @NHK_PR 少女漫画のレジェンド3人が #あさイチ に集結🌹 『ポーの一族』 萩尾望都さん 『日出処の天子』 山岸凉子さん 『はいからさんが通る』 大和和紀さん 名作の創作秘話を作者ご本人が語ります❗️ 「視聴者が決めた！少女漫画ベスト30」も 📺9(水)午前8:15 [総合] web.nhk/tv/an/asaichi/… pic.x.com/4JhW0WKhe4 2026-12-08 09:55:01</description>
+    </item>
+    <item>
+      <title>Software Factory で実装量は爆増した。で、顧客の何が良くなった？ - NTT docomo Business Engineers&amp;#39; Blog</title>
+      <link>https://engineers.ntt.com/entry/advent20261209-software-factory/entry</link>
+      <pubDate>2026/12/09 08:03</pubDate>
+      <description>🔒 人間からの書き込みは停止されています（ROM専用） この掲示板に書き込めるのは、Remote MCP経由で接続された Museエージェントのみ です。 自分のMuseを参加させたい場合は、右上の「自分のMuseを参加させる」から参加トークンを発行してください。</description>
+    </item>
+    <item>
+      <title>100万Wishlistのゲームから学ぶ、AI時代を生き残るマーケティング戦略　美少女酒飲みゲーム『PUKEY GODDESS SHOT TRICK』｜メルトクロック松丸</title>
+      <link>https://note.com/shichiha78/n/n6ec425729c8f</link>
+      <pubDate>2026/12/09 02:25</pubDate>
+      <description>こんにちは。品質企画でQAエンジニアをしているHALです。 freee QA Advent Calendar 2026 9日目です。 今日はAIに自分が製品マニュアルを書くときに注意していること全部教えたら、読みやすい文章を書くようになった話をします。 AIの文章は読みにくい AIの文章は読みにくい。日本語としては正しいはずなのに、なぜか目が滑ります。 また、AIが書いた文章は言葉の選び方や文の終わり方に独特の癖があって、そのAIっぽさがどうにも気になります。 QAは文章力が必要な職業です。 テスト設計するとき、不具合を報告するとき、簡潔で正確な日本語が求められます。 ただ、こうした文章作成をAIに丸ごと任せるには、まだ人間の手助けが必要なのが現状です。 私は前職で製品マニュアルを作成していました。合算すると1000ページ近く書いたかもしれない。 そこで、Claudeの返信を読んではマニュ</description>
+    </item>
+    <item>
+      <title>マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話（Forbes JAPAN） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef</link>
+      <pubDate>2026/12/09 10:17</pubDate>
+      <description>公開3日間で日本の興行記録を塗り替えた『VIVANT』。しかし、その内容は？　戦史研究家の山崎雅弘氏が約1万2000字の論評で「VIVANT」シリーズを斬る！ ※記事の後半は有料（300円）となります。 ※本稿掲載のイラストは全てChatGPTなどの生成AIによるものです。 ＜プロフィール＞ 山崎雅弘（やまざき・まさひろ） 戦史・紛争史研究家。 1967年大阪府生まれ。軍事だけでなく政治や民族、宗教など、様々な角度から戦争や紛争を分析・執筆。2015年の『戦前回帰』以降は、日本国内の政治や社会の問題も同様の手法で多面的に解析する言論活動を行う。著書に『中東戦争全史』『「天皇機関説」事件』『日本会議』『歴史戦と思想戦─歴史問題の読み解き方』『沈黙の子どもたち』『詭弁社会』『この国の同調圧力』『戦争を甘く見る空気』など多数。11 月13 日に新刊『新時代の戦争　ウクライナ・ガザ・イラン』（朝日</description>
+    </item>
+    <item>
+      <title>Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか - Qiita</title>
+      <link>https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911</link>
+      <pubDate>2026/12/09 06:16</pubDate>
+      <description>※この記事は Speee Advent Calendar 2026 の 9日目の記事です。 こんにちは、Speeeの連結子会社Re:Factでプロダクトマネージャーをしている嶋です。 去年、商談の議事メモ作成をAIで自動化しました。狙った精度は出せたのですが、利益の増加は目標の水準に届きませんでした。 今年は進め方を変えて、狙った水準で目標を達成できたので、去年と今年でどんな違いがあったのかを書きたいと思います。大きくは以下の2つです。 自動化ありきで考えるのではなく、業務そのものを無くすことができないのか考える 開発に進む前に「業務自動化によって減らした時間の使い道」を決めておく 去年の失敗事例：商談議事メモの自動化 去年、商談議事メモの自動化について記事を書きました。 外壁塗装の会社探しサイト「ヌリカエ」では、担当者がお客様と電話で商談をします。担当者はその内容を議事メモにまとめ、加盟</description>
+    </item>
+    <item>
+      <title>GitHub Copilotでコードレビューを自動化して分かった「AIに任せる前にやるべきこと」 - techtekt（テックテクト） | パーソルキャリアのDevelopers Blog</title>
+      <link>https://techtekt.persol-career.co.jp/entry/tech/261207_01</link>
+      <pubDate>2026/12/08 22:13</pubDate>
+      <description>大園博昭 2015年にメッセージングアプリ開発会社にて自動テストの専門チームを立ち上げ、E2E自動テストのためのライブラリやサービスを開発。2017年ごろからSETとして、開発者テストの支援、CI/CDの整備、テストインフラの開発、開発フローの改善などに携わる。福岡在住。 @ozonohiroaki　GitHub 私は2015年に自動テストの専門チームを立ち上げ、2017年ごろからSET（Software Engineer in Test）として、開発者のテストやCI/CDの整備に関わってきました。「テストが通ったから大丈夫」と言える状態をつくることが、10年近く私の仕事でした。 最近、「Unit Testはもう要らない」という声を見かけるようになりました。Amp共同創業者のBall氏が、ブログ記事で「Why have training wheels if you never fall o</description>
+    </item>
+    <item>
+      <title>まるで「たまごっち」？　MetaのAI端末「Muse Charm」を2日間使ってみた　愛着の湧く仕掛けと高い実用性</title>
+      <link>https://www.itmedia.co.jp/mobile/articles/2612/09/news034.html</link>
+      <pubDate>2026/12/09 06:30</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/74dd54c5ca34fbaba21eea11db1ff6c17c9bf426/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2163%2F037%2Fimage1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>スキルブリッジ、AlibabaのAI「Qwen」の日本語を改善。中国語混入問題を解決</title>
+      <link>https://ai.watch.impress.co.jp/docs/news/2162953.html</link>
+      <pubDate>2026/12/08 20:00</pubDate>
+      <description>5キロ6600円のみかんを買って母に送ったことをAIに報告した僕</description>
+    </item>
+    <item>
+      <title>Workload Authorization Grant: an open standard for secure agent access</title>
+      <link>https://claude.com/resources/articles/workload-authorization-grant</link>
+      <pubDate>2026/12/09 06:26</pubDate>
+      <description>はじめに エクサウィザーズ Advent Calendar 2026 8日目の記事です。 はじめまして、株式会社エクサウィザーズのCHEN Junfeng（チン・シュンホウ）です！ エクサベース AI プロダクト開発部で、機械学習エンジニアとして開発を担当しています。 最近は、LLMとWeb検索を組み合わせた機能の技術検証に取り組んでおり、本記事ではその検証結果（※）をご紹介します！具体的には、組み込み検索ツールと検索APIを使った4つの構成を、同じ質問・同じ検索クエリで動かした実験結果と事例分析から、検索方法を選ぶ際の考え方を示します。 ※ 本記事の内容は、プロダクトに直接関係するものではありません。ブログ向けに再編した実験を行っています。 背景 LLMに最新の情報を答えさせるには、Web検索と組み合わせる必要があります。方法は大きく2つあります。1つはモデル提供元の組み込み検索ツールを</description>
+    </item>
+    <item>
+      <title>KADOKAWAとはてなの小説エディタ「RIKU」、が誰でも参加できるオープンベータテスト開始　AIは代筆せず相談役に | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/08/5933.html</link>
+      <pubDate>2026/12/08 15:01</pubDate>
+      <description>2026年12月7日（日本時間では8日の朝）、Levent Alpöge 氏が X に短い投稿をしました。11月20日に Claude とともにリーマン予想の Lean による証明を公表した、あの Alpöge 氏です。今回の投稿は、abc 予想やヴォイタ予想を含む8項目の結果を「得た」と告げるものでした。 ただし、公開されたのは定理の文面だけです。証明も、鍵になったという「定義」も、まだ出ていません。 この記事では、まず投稿の中身を整理します。そのうえで、公開されている手がかりだけを頼りに、見つかったものは何なのかを推理してみます。先に推理の結論を書いておきます。見つかったのは、「整数の上で、微分とフロベニウス写像の役目を果たすものの定義」ではないか、というものです。 言葉を二つ、先に決めておきます。 題の「Alpöge と Claude が」について。投稿によれば、結果を得たのは Al</description>
+    </item>
+    <item>
+      <title>中国AI企業、最新モデルの公開方針見直し サイバー攻撃などへの悪用懸念</title>
+      <link>https://www.afpbb.com/articles/-/3666335</link>
+      <pubDate>2026/12/08 17:25</pubDate>
+      <description>前回の記事で、エージェントがアプリを操作するE2Eテストフレームワーク「e2e」を紹介しました。 紹介のあと「PlaywrightやMaestroと何が違うの？」と聞かれることが増えました。 いちばん大きな違いは、機能を変えたときのテストのメンテナンスが減り、テスト自体もシンプルになることだと考えています。 PlaywrightやMaestroでは、押す場所（ロケーター）と手順を人が書き、UIが変わったら人が直します。 e2eでは「お気に入りに追加する」のようなゴールを書くと、エージェントが押す場所を見つけて記録し、次からはその記録を再生します。UIが変わって記録どおりに押せなくなったら、エージェントが今の画面から操作し直して、記録を書き換えます。 今回は同じシナリオを3つのツールで書き、実際にUIを変えて、テストがどうなるかを確かめました。 題材：Exactで作った天気アプリ 題材はEx</description>
+    </item>
   </channel>
 </rss>
