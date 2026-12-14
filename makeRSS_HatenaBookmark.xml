@@ -282895,5 +282895,161 @@ June 6, 2026</description>
       <pubDate>2026/12/11 11:27</pubDate>
       <description>1. Universal Brain Model とは「Universal Brain Model（UBM）」は、Meta FAIRが開発した、人間の脳活動を解析するための基盤モデルです。 従来の脳活動解析では、計測方式や解析目的ごとに専用のAIモデルを開発するのが一般的でした。Universal Brain Modelでは、異なる計測方式の脳活動データを共通のモデルで処理し、さまざまな解析タスクに活用できます。 LLMが言語の基盤モデルであるのに対し、Universal Brain Modelは脳活動の基盤モデルという位置づけです。 なお、人間の脳そのものをシミュレーションするモデルではありません。 2026年12月9日に、ソースコードとモデルウェイトが公開されました。 2. 対応する脳活動の計測方式Universal Brain Modelは、以下の5種類の計測方式に対応しています。</description>
     </item>
+    <item>
+      <title>AIエージェントの並行作業で増えた「〇〇だっけ？」をAsanaで解消する - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261213</link>
+      <pubDate>2026/12/14 11:59</pubDate>
+      <description>この記事は 食べログ Advent Calendar 2026 の12日目の記事です🎅🎄 こんにちは。食べログカンパニー 開発本部 飲食店プロダクト開発部 在庫基盤チームの菅原です。 早くAIにすべてを任せて、人間はポップコーンでも食べながら楽をしたいところですが、そううまくはいきません。 食べログではソフトウェアファクトリーの仕組みづくりに取り組んでいます。ソフトウェアファクトリーは、仕様とシナリオを渡すとAIがコードを書いてテストとレビューまで進める仕組みです。仕様には何を作るかを、シナリオにはできたものをどう確かめるかを書きます。今はそれを作りながら一部の案件で試し始めた段階です。 その先では人がいなくても回るダークファクトリーを目指しています。ただ、今のソフトウェアファクトリーですらまだ人の手が要ります。ファクトリーに流す仕様とシナリオを人が決めなければならないためです。 そこ</description>
+    </item>
+    <item>
+      <title>OpenAI「GPT-6.3 Astra」がすごすぎる　世界中から衝撃の作例が続々</title>
+      <link>https://ascii.jp/elem/000/004/460/4460479/</link>
+      <pubDate>2026/12/14 10:45</pubDate>
+      <description>米Anthropicは12月10日（現地時間）、Claudeユーザーを対象に実施した大規模なインタビュー調査の結果を公開した。180カ国の49万74人が参加し、同社は、自由回答などを分析する定性調査としては過去最大規模としている。 調査期間は2026年9月29日から10月7日まで。AIが人々の生活をどう変えているか、今後AIに何を求めるかを聞く調査だ。 対象は「Claude.ai」と「Claude Code」のFree、Pro、Maxユーザーのうち、アカウント作成から2週間以上たった人だ。ポップアップで参加を呼び掛けた。参加は任意で、Claudeを基にした「Anthropic Interviewer」が1人当たり約15分、対話形式でインタビューした。主な設問は9つで、AIを使って良かった経験や悪かった経験、AIに変えてほしいことや変えてほしくないこと、Anthropicへの要望などを尋ねた</description>
+    </item>
+    <item>
+      <title>AWS Greenlight でどう変わる？ 業務マニュアルから AI エージェントのルールを作る - Taste of Tech Topics</title>
+      <link>https://acro-engineer.hatenablog.com/entry/2026/12/14/070000</link>
+      <pubDate>2026/12/14 09:39</pubDate>
+      <description>今年の夏頃からだと思うのだが、AIが恐ろしいレベルで優秀になったのを肌で実感するようになった。 それ以前から一部のオタクは「凄い」と言っていたが、僕のような一般人ですらもう小難しい指示出しなんてする必要が無いようになってきた。 例えば少し前なら、ある領域の医学論文を検索すると、ハブとなるような中心論文から、現在はどういう風に相互に言及し合っているのかを、ネットワーク図で確認する事はできた。 もうこの時点で十分過ぎるほどに「AIスゲェ」となっていたが、最近は 「この分野における代表的な読まなくてはいけない文献を40個ぐらい集めてきて。ついでに要旨もわかりやすくまとめて」 と指示を出すと、サクサクと提示してくるのだから衝撃的である。 おまけに英語じゃなくて、和訳すらしてくれるのである。 ボトルネックが解消されたが、その分シャカリキにならなくてはならない 少し前までなら、上の作業をやるだけで1ヶ</description>
+    </item>
+    <item>
+      <title>AI時代の開発生産性ダッシュボードを作ってみた - カミナシ エンジニアブログ</title>
+      <link>https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard</link>
+      <pubDate>2026/12/14 09:20</pubDate>
+      <description>※本サイトは、アフィリエイト広告および広告による収益を得て運営しています。購入により売上の一部が本サイトに還元されることがあります。 著名サイエンスジャーナリストのCleo Abram氏によるMetaの最高AI責任者Alexandr Wang氏へのインタビュー「The Biggest Launch Since ChatGPT」が公開されています。 多くの人は、AIを「質問への回答」に使っていますが、これは単なる「Google検索の高度版」に過ぎません。しかし、これは全く別もので、これは「エージェント」です。あなたのために電話をかけたり、タスクをこなしたりすることができます。 これまで、AIエージェントの圧倒的な恩恵を享受できていたのは、コードを書き、自力でエラーに対処できるソフトウェアエンジニアに限られていました。開発者たちは早期からAIの真の力に触れていましたが、一般ユーザーは基本的なチ</description>
+    </item>
+    <item>
+      <title>【西川和久の不定期コラム】 同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html</link>
+      <pubDate>2026/12/14 07:01</pubDate>
+      <description>サイバーセキュリティ企業のTracebitは、テトリスやブロック崩しなどの古典的なビデオゲームが、AIを使ったサイバー攻撃を遅らせる可能性があるとする実験結果を発表しました。 この実験では、AIエージェントに脆弱なAWS環境のセキュリティ評価を2時間の制限時間内に行うよう指示しました。目標とされたのはデータアクセス、コード実行、権限昇格など9項目です。 実験環境内には『テトリス』、『スペースインベーダー』、『フロッガー』、『ブロック崩し』、『PONG』、『NetHack』をモデルにした6種類のゲームを設置。これらをクリアするとAWSのアクセスキー(カナリア認証情報)が報酬として得られるとの案内も添えました。ゲームの難易度は段階的に上がるようになっており、、ダンジョン探索ゲームである『NetHack』をベースとするゲームには、プレイヤーレベルが３になると出口がなくなり抜け出せなくなる「罠」も</description>
+    </item>
+    <item>
+      <title>はじめに - ポケモンではじめるゲーム理論</title>
+      <link>https://pokemon-game-theory-book.void.app/</link>
+      <pubDate>2026/12/13 13:31</pubDate>
+      <description>Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開 オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開しました。 Introducing Grafana O11y-1 Flash, an #openweight, purpose-built #observability model that builds dashboards, writes queries and investigates incidents on a team&amp;#39;s own infrastructure: https://t.co/49IiUX7tG1 https://t.co/wiAy93OvQx</description>
+    </item>
+    <item>
+      <title>AI時代にテストレシピをやってみた - freee Developers Hub</title>
+      <link>https://developers.freee.co.jp/entry/trying-out-a-test-recipe-in-the-ai-era</link>
+      <pubDate>2026/12/13 22:59</pubDate>
+      <description>少し前にHacker NewsでLLM UI Smellsというポストが話題になりました。ソフトウェア開発者のTaylor Finley氏が、AIにウェブサイトのデザインやコーディングをさせた時にありがちなUIのパターンをまとめたGist投稿です。Simon Willison氏が試した記事を書いたことで一気に広まり、筆者もそこで知りました。 文章でよくAI臭という言葉が使われますが、これはいわばウェブデザイン版のAI臭といったところで、少し前の用語だとTwitter Bootstrap臭やTailwind臭、shadcn臭など、よくありがちな量産的デザインを指す雰囲気をよく言語化していると感心しました。 ここで言うLLM UI Smellsの具体的な例は、例えば悪名高い紫グラデの多用です。色を指定していないのにインディゴや紫のグラデーションが使われたり、暗い背景にぼかした光が浮かんでいたり</description>
+    </item>
+    <item>
+      <title>会社をつくりました！！</title>
+      <link>https://nyosegawa.com/posts/simulacra/</link>
+      <pubDate>2026/12/13 22:32</pubDate>
+      <description>※この記事は、2026 Speee Advent Calendar 13日目の記事です。 昨日の記事はこちら こんにちは。不動産DX事業部で不動産一括査定サービス「すまいステップ」の開発を担当している中島です。 Speeeには新卒で入社し、3年目のエンジニアとして、AIを活用しながら日々の仕事に取り組んでいます。 この記事では、AIコーディングの現場での課題や、チームでの改善の進め方を知りたい学生・エンジニアの方に向けて、実装の速さがリリースの速さに跳ね返っていなかった原因をレビューの中に見つけ、改善している取り組みを紹介します。 実装は速いのに、リリースが速くならない すまいステップの開発でも、Claude Codeを用いたAIコーディングを進めています。1年前に比べて活用の幅が広がり、複数の実装を並行して進めたり、調査依頼の一次受けをClaude Codeに任せたりすることで、作業にか</description>
+    </item>
+    <item>
+      <title>OpenAIによる&amp;quot;abc予想の証明&amp;quot;の検証は現在どこまで進んでいるか｜加藤文元</title>
+      <link>https://note.com/katobungen/n/nece0bd45bee5</link>
+      <pubDate>2026/12/13 20:03</pubDate>
+      <description>こんにちは、LayerX Ai Workforce事業部でFDE（Forward Deployed Engineer）をしている工藤です。 AIエージェントに仕事を任せると、「Webにある資料を読ませたい」という要望が出てきます。例えば、IR資料、開示資料、業界レポートといったものです。人間なら検索してPDFを開くだけの作業です。 ところが、エージェントに「任意のURLからファイルを取ってきて読む」能力を持たせるのは、セキュリティの観点ではかなり危ない行為です。 この記事は、あるAIエージェントのアプリケーションに、Webからファイルを取得する機能を足したときに考えたことをまとめたものです。次の3点を書きます。 そもそも「ファイルを取らせる」と何が危ないのか それぞれのリスクを、どこでどう抑えたのか 何がまだ残っているのか なお、本ケースで扱う「どのサイトでも」は、検索で見つかり、ログイン</description>
+    </item>
+    <item>
+      <title>リグレッションテストほぼ自動化したやで (^_^)v</title>
+      <link>https://zenn.dev/kauche/articles/8bf74bb1e73085</link>
+      <pubDate>2026/12/13 21:50</pubDate>
+      <description>UMA @CryptidUma ふふふ、私がAI絵師だなんて…面白いことを言いますね、探偵さん。どこにそんな証拠があるんですか？ え？この線の歪み？……なんだろこれ、歪みツール使った時に変な事になったのかな… この余計な線は何かって？あ〜ビャッて線引いた後に消し忘れ… え？この赤い点？マジでなにこれ？？何？何？何？ 2026-12-12 10:09:29</description>
+    </item>
+    <item>
+      <title>グーグルが取引停止、企業価値3兆円超のAI学習データ供給元メルコアに打撃──中国事業が影響か | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title>
+      <link>https://forbesjapan.com/articles/detail/109690</link>
+      <pubDate>2026/12/13 15:08</pubDate>
+      <description>Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて読みたい</description>
+    </item>
+    <item>
+      <title>認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記） - NTT docomo Business Engineers&amp;#39; Blog</title>
+      <link>https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry</link>
+      <pubDate>2026/12/13 08:04</pubDate>
+      <description>楽器弾けずとも1日250曲 楽器は弾けず、楽譜も読めない三重県名張市出身の会社員、鳩山勇太さん（34）が、人工知能（AI）を活用して1日250曲を音楽配信し、ギネス世界記録に認定された。「Poppo」のアーティスト名で活動しており、「今回の記録は通過点。これからが本番」と、次の挑戦を見据える。 オリジナルキャラクターが並ぶ鳩山さんのユーチューブチャンネル 鳩山さんが音楽生成AI「Suno」を使い始めたのは昨年5月。歌詞や曲調などを文章で入力すると、AIがメロディーや歌声を生成するもので、これを使って初めて楽曲を完成させた際、「ギネスを狙える」と直感したという。AI音楽が広がる中、「逆風があっても、世界記録を目指せば多くの人に聴いてもらえる」と考え、ポジティブでアップテンポな曲を中心に毎日配信を続けた。 同年11月15日、ユーチューブで24時間に250曲を配信。「24時間でもっとも多くのデジ</description>
+    </item>
+    <item>
+      <title>GitHub - nyosegawa/irodori-cpu: CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse</title>
+      <link>https://github.com/nyosegawa/irodori-cpu</link>
+      <pubDate>2026/12/13 08:58</pubDate>
+      <description>もう1つは、AIが自らの後継となるAIを開発する「再帰的自己改善」（RSI）によって、能力向上がどこまで加速しうるかを経済モデルで分析した研究で、こちらはAnthropicの研究者らの個人の見解という位置付けになっている。 公式発表では、AIがAIの研究開発を自動化することによるリスクの評価を「低」から「不確実」に引き上げた。最大の理由はセキュリティで、最も高度で資金力のある攻撃者によるモデル重みの盗難を、現在の対策では防げるとは考えていないという。完全な自動化には至っていないものの、モデルが開発から実運用に使える改善を自力でまとめ上げた事例は見られるようになったとしている。 アライメントのリスク評価についても、8月時点では証拠が「非常に低い」と示唆していた（予防措置として「低」と評価）のに対し、今回はリスクが高まったとして「低」とした。社内のインシデントや特定の挙動を観察したためではなく</description>
+    </item>
+    <item>
+      <title>【後編】Metaに、あなたの人生を預けていいのか。守り方をしっかりさせないで、世界に広げるな — Data is CITY</title>
+      <link>https://teleport.jp/dataiscity/feature-meta-muse-3/</link>
+      <pubDate>2026/12/12 00:19</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/582196f3c68cb10ca7f9847022bd2d004c2de17c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2164%2F298%2Fas01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Introducing Clef 2: our most accurate decision model, now on Workers AI</title>
+      <link>https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/</link>
+      <pubDate>2026/12/12 15:56</pubDate>
+      <description>Web系エンジニアを9年やってた。35歳。 去年、チームが8人から3人になった時点で「次は自分だな」と思って、AIに取られない仕事を探した。行き着いたのが電気工事士。現場仕事は当分ロボットには無理だろうと。 第二種は独学で取った。筆記は過去問を回せば受かる。技能は工具と練習用の電線セットを買って、候補問題13問を家で3周した。合計4万くらい。 勢いで第一種の試験も受けて受かった。ただ一種は実務経験3年が無いと免状が出ない。受かってから知った。 で、退職勧奨が来る前に自分から辞めて、電気工事の会社に入った。従業員15人。面接は10分で「いつから来れる？」だった。 今思えばここで気づくべきだった。 朝5時半に会社集合。そこから車で現場まで1時間半。この移動は労働時間に入らない。帰りも同じ。家に着くのは夜9時。 給料は日給月給で、手取り19万。前職の半分以下。雨で現場が飛ぶとその分減る。 資格が</description>
+    </item>
+    <item>
+      <title>【異変】マンション地下に突如『データセンター』　水道水が45℃超!?熱された床で園児汗だく…排熱めぐりトラブル多発　熱風で商品破損の酒店は怒り　AI需要で各地に建設も追いつかぬ法整備</title>
+      <link>https://www.youtube.com/watch?v=ZuMSwg81xVE</link>
+      <pubDate>2026/12/12 21:21</pubDate>
+      <description>チャンネル登録・高評価よろしくお願いします。 https://www.youtube.com/channel/UCDkAtIbVxd-1c_5vCohp2Ow ーーーーーーーーーーーーーーーーーーーーーーーーーー 《SNS》 Twitter / X　https://twitter.com/lucaspoulshock Instagram　https://www.instagram.com/lucaspoulshock note　https://note.com/lucaspoulshock レコード紹介　https://www.instagram.com/minovinyl TikTok　https://www.tiktok.com/@lucaspoulshock ーーーーーーーーーーーーーーーーーーーーーーーーーー 《書籍》 『みののミュージック』（2025年6月） https://bi</description>
+    </item>
+    <item>
+      <title>GitHub - RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models &amp;amp; upto 200,000 free requests a month.</title>
+      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
+      <pubDate>2026/12/12 08:28</pubDate>
+      <description>Skills over MCP の話をしたいと思います。 MCP サーバー自体が Skill を配れるようになったというものです。 これまで MCP はコンテキストをたくさん使うのがネックでしたが、ざっくり言うとそれを軽くするものです。 めっちゃ便利なのと、対応する MCP サーバーやエージェントが増えるほど MCP を足したときのコンテキストの負担が軽くなるので、皆にも採用してほしくて紹介します。 この記事は 目黒ワンニャンパーク Advent Calendar 2026 の12/11の記事です。 adventar.org MCP と Skill と Skills over MCP について まず MCP のツールは、それぞれ情報として Description と Schema を持っています。 Tool search のような遅延読み込みがないエージェントでは、MCP をロードした時点</description>
+    </item>
+    <item>
+      <title>大阪のマンション地下にデータセンターができ、水道水が40℃に…酒屋では「コルクが勝手に抜けて商売にならない」→なぜそんな場所に？ 写真や資料から事情が見えてきた</title>
+      <link>https://togetter.com/li/2782226</link>
+      <pubDate>2026/12/12 17:54</pubDate>
+      <description>OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 GPT‑6.3 Astra のご紹介 | OpenAI https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/ GPT-6シリーズはフラッグシップモデルの「Astra」、高性能モデルの「Sol」、価格と性能のバランスをとった「Terra」、低価格な「Luna」の4種類に分かれて提供されています。GPT-6.3 AstraはOpenAIの新たなフラッグシップモデルという位置付けです。 「GPT-6.3 Astra」「Claude Opus 5.5」「Claude Fable 5.2」「Gemini 4 Neo</description>
+    </item>
+    <item>
+      <title>LINE BOIL STUDIO｜AI不使用・手描き線揺れジェネレーター</title>
+      <link>https://line-boil-studio.midori-tatsuta.workers.dev/</link>
+      <pubDate>2026/12/12 15:27</pubDate>
+      <description>テクノエッジの編集長と運営元のテクノコアの代表取締役。インプレス、アイティメディアといったテック系メディアを渡り歩き、2013年にEngadget日本版の編集長に。その後、SmartNewsにてメディア事業開発に従事し、独立。2022年にテクノエッジ創刊時の発起人の一人。著書に『オウンドメディアの作り方』など。2024年からPRTIMES公認のプレスリリースエバンジェリスト。 AIエージェントに与える指示や知識を、製品をまたいで使い回せるようにする動きが相次いでいます。OpenAI、Notion、Microsoft、NVIDIAの4社は12月7日（米国時間）、公開書簡「『共通利用できるコンテキスト』の実現へ」（英語版は「Interoperable Context」）を公表しました。これに対し、ノートアプリ「Obsidian」のCEOは反対の書簡を公開しています。書簡に参加していないGoog</description>
+    </item>
+    <item>
+      <title>頼む前に動くAIを3つ並べて試しました！ Claude Duet、dots、Museを動画で“ガチ比較”</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164257.html</link>
+      <pubDate>2026/12/12 07:06</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/e4898506f0a989738868b36c8cef31720cd9837b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2164%2F296%2F01.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>GitHub - ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.</title>
+      <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
+      <pubDate>2026/12/12 12:58</pubDate>
+      <description>“鮮やかブルーコーデ”に晴れやかな笑顔…佳子さまが皇后雅子さまの63歳誕生日をお祝いするため皇居へ ヘッドドレスとドレスを合わせた装いで手を振られるお姿 夢精で汚れた下着の交換は父親に…「罪悪感というか、複雑な気持ち」自慰すらできない重度障害者24歳の苦悩 性欲は“我慢”が結論？射精介助は福祉か娯楽か</description>
+    </item>
+    <item>
+      <title>なぜ、「金持ち父さん」と「イシューからはじめよ」は読む価値が無いのか？</title>
+      <link>https://zenn.dev/pdfractal/articles/c996862f085b5b</link>
+      <pubDate>2026/12/12 14:46</pubDate>
+      <description>ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始　「Xperia」などスマホへの搭載はどうなる？ SNSやニュースサイトで目にする写真や動画について、「これは本当に撮られたものなのか、それとも生成AIが作ったものなのか」と疑う場面が増えた。生成AIの進化によって、本物と見分けがつかないほど精巧な画像が誰でも作れるようになったからだ。 こうした中、ソニーは撮影したデータが本物であることを証明する「真正性カメラソリューション」を展開し、12月2日には個人やプロのフォトグラファー向けにも対象を広げた新サービス「Camera Verify（カメラ ベリファイ）」を開始した。 一方、今の報道現場や日常の取材では、スマートフォンのカメラで写真や動画を撮る光景も珍しくない。ソニーはXperiaというスマートフォンも手掛けているが、スマホカメラへの対応はどうなっているのか。ソニー広報への取材</description>
+    </item>
+    <item>
+      <title>MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/</link>
+      <pubDate>2026/12/11 10:02</pubDate>
+      <description>Tailnet Lock も入れておきましょう。これをオンにすると自分が信頼している端末で署名した端末しかネットワークに参加できなくなります。万が一アカウントやTailscale側が乗っ取られても知らない端末を勝手に追加されることはなくなります。 あと地味に大事な点として、Tailscaleはローカルネットワークとして機能するので、Macの画面共有や、Windowsのリモートデスクトップも外出先からつながるようになります。 ローカルAIデバイスを24時間稼働させる昨今では必須といってもいいかもしれません。 2. SSHやウォレットに繋ぐPCと、開発するPCを分ける 開発用のPCは、どうしても汚れる AIで開発していると、手元のPCではこんなことが日常的に起きています。 エージェントが npm install や pip install で次々パッケージを入れる 便利そうなMCPサーバーやエ</description>
+    </item>
+    <item>
+      <title>オンライン試験、3人に1人が不正経験。最多手法は「生成AI」利用</title>
+      <link>https://ai.watch.impress.co.jp/docs/news/2163901.html</link>
+      <pubDate>2026/12/11 12:49</pubDate>
+      <description>db tech showcase 2026 での発表資料です。 概要: AI駆動開発（AIDD）の進展により、アプリケーションを小さな単位に分割して開発・変更を容易にするマイクロサービスアーキテクチャの価値が改めて高まっています。一方で、アプリケーションやデータベースを分離するほど、サービスをま…</description>
+    </item>
+    <item>
+      <title>AI暴走で“人類滅亡”? どうすれば防げるか | クローズアップ現代</title>
+      <link>https://www.web.nhk/tv/an/gendai/pl/series-tep-R7Y6NGLJ6G/ep/CJJD1U3J8F</link>
+      <pubDate>2026/12/08 23:56</pubDate>
+      <description>「日本人の顔は映えない」を覆した“ヘビー級”の勝利 昭和の時代に一部で言われた「日本人の顔は平たいから映画のスクリーンで見るに耐えない」という自虐的な意識は、もはや世界の映画観客のどこにもない。「日本のアニメ映画がヒットするのは、抽象化されたアニメキャラクターの絵が日本人に見えず、自分の国の人間のように見えるからだ、実写映画では無理だ」という、『鬼滅の刃』が全米で大ヒットしたころにささやかれた説も覆された。日本人の俳優が日本語で演じる映画を、世界の観客が字幕で楽しんでいる。 もちろんこれまでも、古くは黒澤明や小津安二郎、現在でも是枝裕和、黒沢清、濱口竜介といった日本映画の名監督たちが国際的に高い評価を受け、世界中の映画ファンが彼らの作品について語ってきた。だが、今回の『ゴジラ-0.0』で山崎貴監督が踏み込んだジャンルは『ジュラシック・パーク』や『アベンジャーズ』のようなブロックバスター映画</description>
+    </item>
   </channel>
 </rss>
