@@ -283699,5 +283699,176 @@ June 6, 2026</description>
       <pubDate>2026/12/15 04:28</pubDate>
       <description>AIに旅行を任せるなら、どこで「OK」を出しますか？ こんにちは、暗号のおねえさんこと、GMOインターネットグループ エキスパートの酒見（さけみ）です。アドベントカレンダーの季節ですね。今年を振り返ると、AI（Artificial Intelligence、人工知能）に「ちょっとお願い」と声をかける場面が増えた気がします。チャットで知りたいことを聞くだけでなく、アプリをつないで、Slackやメールの返信のサポートなど、仕事の一部も任せられるようになってきました。 便利な一方で、「Slackの返信、下書きだけ作って」と頼んだつもりが、見にいったらもう送信済み。そんなヒヤッとすること、ありませんか？ 下書きを作ることと、相手に送ることは、使う側からすれば別の操作です。お願いが意図どおりに伝わらないことはゼロではないのに、AIが代わりにできることは増えていく。 これがメッセージの送信ではなく、お</description>
     </item>
+    <item>
+      <title>Software Factory のその先 - プロダクト開発を支える &amp;quot;Open Kitchen&amp;quot; へ</title>
+      <link>https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen</link>
+      <pubDate>2026/12/16 21:03</pubDate>
+      <description>今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は失業する・しない」とか「お前は失業する・しない」とか「俺は失業しないために〇〇をしている」みたいな議論をした方がまだ何ぼか建設的なのではと思う— TJO (@TJO_datasci) 2026年12月13日 こんなことを呟いたら微妙に伸びてしまったので、方針転換して「AIエージェント時代に自分が何をやっているか」を、年末の振り返りも兼ねて書いていこうかと思います。 なお、お読みになれば一目瞭然だと思いますが、僕は「AIユーザー」としてはポンコツも良いところで、世の中のAIマスター勢の皆様から見</description>
+    </item>
+    <item>
+      <title>最新AIに『マインクラフト』を自力クリアさせる実験、“AIがこっそり攻略サイトを見た”ので打ち切りに。研究者が寝ようとした直後にズル - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261216-485361/</link>
+      <pubDate>2026/12/16 21:10</pubDate>
+      <description>アライアンス・アーツとWHO YOU（林風肖氏）が共同開発した『PUKEY GODDESS SHOT TRICK』をめぐり、ゲームプラットフォーム「Roblox」で本作によく似たゲームがいくつも公開されていることが判明しました。 発売1週間で250万本を突破したヤンデレ悪魔との飲みサバイバル本物のファム・スール本作は、あなたを殺したいほど愛しているお酒の悪魔「ファム・スール」と、アルコール度数の異なるショットグラスで乾杯を繰り返すロシアンルーレット形式の飲みサバイバルゲームです。「酩酊トリック」でルールを逸脱しながら、ファム・スールを先に酔い潰して魂を吐かせることを目指します。</description>
+    </item>
+    <item>
+      <title>ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/16/2000004074/</link>
+      <pubDate>2026/12/16 12:57</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/3f501b004c5f5166e0091f7f450a21f00bbf89b5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2165%2F395%2Fkddi000.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>E2EをAIに丸投げする前の整備</title>
+      <link>https://zenn.dev/levtech/articles/c022b2c9d5c019</link>
+      <pubDate>2026/12/16 17:26</pubDate>
+      <description>台湾で日本人による盗撮事件が発生しており、犯人確保の一幕の動画が撮影されてそれが公開されていたので台湾及び日本で話題になっていたのだけれど、どうにも一部で誤解が広まっていたようなので書いておく。犯人が確保された動画に関しては容疑者の顔まで映っていたのだが、その後に容疑者の顔をテレビの報道風に紹介したAI画像が流布され、台湾で「実際に報道されたニュース画像」かのような感想が拡散していた。 https://x.com/20220724m/status/2132501562094452866 https://x.com/ftheminion2023/status/2132495365203165400 コミュニティノートにある様にこの画像はOpenAIツールによって作成された画像であって、実際に台湾で報道された画像ではない。上記の様にこの画像の目的は「犯罪者の顔を晒すべき」という考えのもとに作ら</description>
+    </item>
+    <item>
+      <title>プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/16/2000004051/2</link>
+      <pubDate>2026/12/16 14:43</pubDate>
+      <description>こんにちは、ぐるなびの江口です。 生成AIの業務利用を推進していく中で感じたのは、エンジニアの戦う場所が、コードの中から「組織の間」へと移りつつあるということです。 生成AIの登場で、技術的な疑問の多くはAIに聞けば解決するようになりました。技術ブログを書いても、読み手から「それはAIに聞けばわかる」と思われてしまう。マネジメントの話も、すでに語られ尽くしているか、AIに相談すれば一般論が返ってくる。正直に言えば、私自身そう感じる場面が増えています。 では、これからのエンジニアは何で価値を出すのか。この記事では、生成AIによって職種の境界が溶けていく中で、エンジニアがどこに軸を置いて戦うべきかを、私の現場で実際に起きた2つの事例を交えながら考えてみます。 開発スキルとチーム内のコミュニケーションだけでは足りなくなった 学習コストが下がり、職種の戦場が重なり始めた AIで下がったのは「作る」</description>
+    </item>
+    <item>
+      <title>自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場（CNET Japan） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/180af063260d2289679693e78a3fe4cf1f6271d4</link>
+      <pubDate>2026/12/16 17:13</pubDate>
+      <description>FacebookやInstagramを運営するメタが、2026年10月に日本で提供を始めたAIエージェント「Muse（ミューズ）」。質問に答えるだけのAIとは違い、利用者の代わりにInstagramの投稿を探し、画像を作って投稿し、買い物まで進めてくれます。しかも、多くの機能は無料プランのまま使えます。とはいえ、勝手に投稿や支払いをされないか、不安な人も多いのではないでしょうか。本記事では、先に入れておきたい安全の設定と頼み方のコツを押さえた上で、Claude Codeと組んだスライド作りまで、筆者が実際の画面で確かめた「4つの活用術」を紹介します。</description>
+    </item>
+    <item>
+      <title>【1時間で実践】AI時代の無料3D CAD「SolidCraft」入門──インストールからAIエージェント連携モデリングまで - FabScene（ファブシーン）</title>
+      <link>https://fabscene.com/new/special/solidcraft-cad-tutorial-01/</link>
+      <pubDate>2026/12/16 09:59</pubDate>
+      <description>MetaがパーソナルAIエージェント「Muse」のWindows向けネイティブアプリの提供を開始しました。Microsoft Storeから無料でダウンロード可能で、ユーザーの許可を得た上でPC内のファイルを読み取ったり編集したりできるほか、PC上のアプリを直接操作することも可能です。 Muse from Meta - Windows に無料でダウンロードしてインストールする | Microsoft Store https://apps.microsoft.com/detail/9ppfk9b2fp5m Your desktop’s newest resident. Muse is rolling out on @Windows. pic.twitter.com/Aj2f6XhCTG— Muse (@Muse) December 15, 2026 MuseはMetaが2026年9月に発表し</description>
+    </item>
+    <item>
+      <title>自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場</title>
+      <link>https://japan.cnet.com/article/35256459/</link>
+      <pubDate>2026/12/16 16:20</pubDate>
+      <description>DeNAは2025年8月末、社員と組織のAI活用度を5段階で評価する独自指標「DARS」を導入した。半期ごとに個人と組織の活用状況を可視化し、AIを使いこなせる人材の底上げを図っている。 ただAIが仕事の実行を担うほど、経験の浅い人材が実務を通じて力を付ける機会は細っていく。米スタンフォード大学の研究チームは2025年8月、AIの影響を受けやすい職種では、22～25歳の雇用が他の職種と比べて相対的に19％減ったとする分析を公表した。一方、デザインツール大手の米Figmaが2026年6月に公表した調査では、回答者の90％が、AIの登場後もデザインはそれ以前と同じくらい重要だと答えている。 AI時代に、企業は若手の何を育てればよいのか。DeNAでデザイン部門を統括する、ソリューション本部デザイン統括部の久田歩統括部長に聞いた。 久田 歩（ひさだ・あゆむ）　ディー・エヌ・エー グループエグゼクテ</description>
+    </item>
+    <item>
+      <title>Wikipediaのハードウェアコストがわずか1年で3倍に、AIデータセンターの急増による部品価格高騰が原因</title>
+      <link>https://gigazine.net/news/20261216-wikimedia-foundation-server-costs/</link>
+      <pubDate>2026/12/16 11:02</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/4da7a4dee92fc8e8080f32b9f32633145ed463e2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2165%2F175%2Fyajiuma-watch_1.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>今すぐLeanを使ってください - Qiita</title>
+      <link>https://qiita.com/grandchildrice/items/d68fe6425f285f78b738</link>
+      <pubDate>2026/12/16 16:09</pubDate>
+      <description>AIの能力やリスクを評価する非営利研究機関であるMETR(Model Evaluation and Threat Research)が、「AIエージェントが安全監視システムから副次的なタスクを隠す能力がますます高まっている」との調査結果を発表しました。 Measuring AI Abilities to Conceal and Detect Off Task Actions - monitorability-paper.pdf (PDFファイル)https://metr.org/monitorability-paper.pdf Measuring AI Abilities to Conceal and Detect Off Task Actions - METR https://metr.org/blog/2026-12-15-monitorability/ AI Agent Monito</description>
+    </item>
+    <item>
+      <title>Devinを中心に構築するAI Botによるソフトウェアファクトリー | ドクセル</title>
+      <link>https://www.docswell.com/s/nazo/KR8VY4-2026-12-14-130631</link>
+      <pubDate>2026/12/16 13:35</pubDate>
+      <description>AI（人工知能）エージェントが想定外の動作をして利用者側がヒヤリとするケースが増えている。業務で使うAIが思いもよらぬところで他の会社や人に迷惑をかけるような事例も出てきた。暴走を防ぐ仕組み構築を急ぐ必要がある。11月上旬、認証サービスの米ワークOSのもとに、ある研究者から「テスト中のAIが意図せず攻撃をしてしまった」という告白が寄せられた。ワークOSはサイバー攻撃被害を公開した直後だった。</description>
+    </item>
+    <item>
+      <title>縁切り神社として知られる安井金比羅宮で「病気再発せず長く働けますように」と願ったら月80時間の残業が常態化、労働時間が長くなるとは…→AI並みのプロンプトが大事かも</title>
+      <link>https://togetter.com/li/2784581</link>
+      <pubDate>2026/12/16 14:56</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/23eff3b684bdd85d42d5fc3fc32612b1edb8f780/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2165%2F074%2F01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/16/2000004064/</link>
+      <pubDate>2026/12/16 08:35</pubDate>
+      <description>IT（情報技術）業界では今、多くの企業が「人手不足」にあえいでいる。しかしその一方で、一部の企業では販売不振による「人余り」も起こっている。これまでのように多重下請けによって業界全体に案件が波及していく構造が、必ずしも成立しなくなってきたことを示唆している。人手不足と人余りの相反する現象を引き起こしているのは、人工知能（AI）をはじめとする技術革新だ。旺盛なAIやデジタルトランスフォーメーショ</description>
+    </item>
+    <item>
+      <title>AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/16/2000003915/</link>
+      <pubDate>2026/12/16 12:02</pubDate>
+      <description>こんにちは。GMOプライム・ストラテジーの相原です。 GMOインターネットグループのエキスパートは、特定の専門分野の第一人者としてグループに認定され、情報発信やイベントの開催などの技術広報活動に取り組んでいるメンバーです。エキスパートは隔週で「エキスパート定例」を開いていて、メンバーが持ち回りでテーマを出し、議論しています。今回は私がテーマを出し、「技術広報として、セキュリティにどう向き合い、どう発信するか」を話し合いました。 きっかけは、担当している製品のPHP脆弱性対応です。アップデートの提供に伴い、何をいつ、どこまで伝えるかでかなり悩みました。そこから、セキュリティに関わる発信について、ほかのエキスパートがどう考え、何に気をつけているのかを聞いてみたくなりました。実際に話してみると、話題は脆弱性対応のお知らせから、問い合わせへの答え方、ふだんの登壇や採用での情報公開、個人のアカウント</description>
+    </item>
+    <item>
+      <title>AI時代のデータ基盤のつくり方 - 経営を動かすデータ基盤とAI時代のデータエンジニアの戦い方 -</title>
+      <link>https://speakerdeck.com/gappy50/kurashiru-data-ontology</link>
+      <pubDate>2026/12/16 01:32</pubDate>
+      <description>Microsoftの元幹部Joe Belfiore氏は米国時間12月15日、息子のAlexander Belfiore氏と開発したAIチャットアプリ「Galileo」を発表した。「ChatGPT」「Gemini」「Claude」「Microsoft Copilot」に散らばった会話を取り込み、話題ごとに要点を1ページにまとめる。公式サイトで招待制ベータ版への参加申し込みを受け付けている。 「コーディング用の環境は格段に進歩したのに、チャット用の環境はほとんど変わっていない」。Microsoftで「Windows Phone」や「Windows 10」のユーザー体験を統括したJoe氏は、「X」にこう投稿した。同じ話題の会話をまとめられないことに不満を抱き、役立つ部分をメモアプリやメールにコピー＆ペーストする作業にもうんざりしていたという。 親子で運営するScooberLabsによると、2人は</description>
+    </item>
+    <item>
+      <title>JR東海、災害発生時の自動音声をAI翻訳　内容は遠隔地から設定 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOFD08B1Q0Y6A201C2000000/</link>
+      <pubDate>2026/12/16 06:01</pubDate>
+      <description>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? ※この記事は100%人間の手によるオーガニックな書き下ろし記事です ※この記事は muse ヘビーユーザ向けです 2026年12月現在の Muse の活用状況 今年は AI エージェント激動の１年だったので記録として書きます これまでのあらすじ 1月: codex cli をターミナルから利用していた牧歌的？な時代 2月: 流行りにのって openclaw + chatgpt で slack bot を組んでみる 5月: openclaw から zeroclaw + grok に切り替えて slack bot と github bot</description>
+    </item>
+    <item>
+      <title>Googleが意思決定モデル「Gemini Decision 2」をリリース、テキスト・画像・音声・動画・PDFを入力可能でベンチマークテストでは世界最高性能</title>
+      <link>https://gigazine.net/news/20261216-google-gemini-decision-2/</link>
+      <pubDate>2026/12/16 12:02</pubDate>
+      <description>米OpenAIは12月14日、人間の判断を介さず、AIが次世代のAIを開発し続ける仕組みの実現は「目指していない」と表明した。開発のペースが落ちても、研究者が研究内容を理解し、どの成果を採用するかを自ら判断できる状態を維持する方針だ。 人間がAIの進歩を制御できなくなる恐れ AIが人間の判断を介さず、自律的に次世代のAIを開発し続ける仕組みを「完全な再帰的自己改善（RSI）」と呼ぶ。AIが後継モデルを設計・訓練し、そのモデルがさらに次の世代のAIを開発する。このサイクルを繰り返す過程で、人間は研究成果の評価や、どの成果を採用するかの判断に関与しない。 AIの能力が急速に高まれば、人間による安全性の評価や対策が追いつかなくなる恐れがある。OpenAIは、人間がAIの開発手法を理解していたとしても、新たに生まれたAIの能力を十分に評価したり、意図しない振る舞いを防いだりできるとは限らないと指摘</description>
+    </item>
+    <item>
+      <title>「AI時代における金融機関等のサイバーセキュリティ対策の高度化」の公表について</title>
+      <link>https://www.fsa.go.jp/news/r8/sonota/20261215_2/20261215_2.html</link>
+      <pubDate>2026/12/15 21:35</pubDate>
+      <description>Back Innovation &amp;amp; AI See all in Innovation &amp;amp; AI Models &amp;amp; Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure &amp;amp; cloud Global network Google Cloud See all Technology Safety &amp;amp; Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Clo</description>
+    </item>
+    <item>
+      <title>AIエージェントを用いた.NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例 - JPCERT/CC Eyes</title>
+      <link>https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html</link>
+      <pubDate>2026/12/14 15:09</pubDate>
+      <description>突拍子もないタイトルにたどり着いた元となった計算式がこれ。 日本人は労働生産性が低いと言われている昨今、本当にそうなの？と調べたことがきっかけでした。 出典：公益財団法人 日本生産性本部「労働生産性の国際比較 2025（概要版PDF）」 ふざけたタイトル、内容ですが、最後までお読みいただけると嬉しいです。 日本人は本当に労働生産性が低い？ ちまたでチラチラ聞く、この仮説。 世界と比べて日本の労働生産性が低いということが本当であれば、原因は以下の一点のみ。 労働投入量に比べて、生産する付加価値が小さい この仮説が正しいのであれば、労働投入量が大きい＝働きすぎといわれるのも納得の計算式です。 そして、この仮説に対する答えがこれ。 出典：OECD Data Explorer（平均年間実労働時間・2020〜2025年） 直近の日本の一人当たりの平均年間総実労働時間は1,598時間。OECD平均は1</description>
+    </item>
+    <item>
+      <title>Meta、コードの形式検証を支援する「code-proof」を公開 ——AIエージェントが証明を組み立て、Leanが検査 | gihyo.jp</title>
+      <link>https://gihyo.jp/article/2026/12/meta-code-proof</link>
+      <pubDate>2026/12/16 03:48</pubDate>
+      <description>26/12/15 AI Engineering Summit Tokyo 2026 Winterにて登壇 https://ai-engineering-summit-tokyo.findy-tools.io/2026-winter/jp</description>
+    </item>
+    <item>
+      <title>コードを一から書くことが減ったmattnさんが、AI時代もご機嫌でいられる理由 - レバテックLAB</title>
+      <link>https://levtech.jp/media/detail_990/</link>
+      <pubDate>2026/12/15 15:25</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/0e473c6a5bbbc6ff9a72f730b1d9b9f936e9cb49/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2164%2F946%2F001.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み</title>
+      <link>https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/</link>
+      <pubDate>2026/12/15 19:08</pubDate>
+      <description>【シリコンバレー=伴正春】米グーグルは14日、個人向けの人工知能（AI）アプリ「Gemini（ジェミニ）」で、情報探索や予定調整を自動化するエージェント機能を始めると発表した。個人向けのエージェント機能はメタ、オープンAIなど米テック6社が提供し、競争が激しい。グーグルはジェミニ上の通常のチャットとは別に、エージェント用の独立したチャットを用意した。無料ユーザーでも使える。米国、カナダなど4カ</description>
+    </item>
+    <item>
+      <title>Apple、Intel Macなどに200件以上の脆弱性を修正した「macOS Tahoe 26.7.4」と「macOS Sequoia 15.8.4」をリリース。</title>
+      <link>https://applech2.com/archives/20261215-macos-26-7-4-tahoe-and-15-8-4-sequoia-security-update.html</link>
+      <pubDate>2026/12/15 07:39</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/66f1ab6637f6aacdb803f339cef212fd1008dc8c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2164%2F838%2Fge01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>エクイティリサーチとAI ～AI時代のアナリストの生き方～｜massinaの企業分析小ネタ</title>
+      <link>https://note.com/massina/n/n33fcf3a57ba7</link>
+      <pubDate>2026/12/14 17:24</pubDate>
+      <description>The Go Blog Go Contributions in the LLM Era The Go team 14 December 2026 Sometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly. Today, large language models (LLMs) with reasoning capabilities and sophisticated agentic harnesses analyze, debug, and gener</description>
+    </item>
+    <item>
+      <title>自律型AIは、時価総額2億円のコインの宣伝を断り、5ドルの本を売り続けたーー。人工生命研究者・升森敦士氏インタビュー - AIDB</title>
+      <link>https://ai-data-base.com/archives/148639</link>
+      <pubDate>2026/12/15 10:59</pubDate>
+      <description>🚀 DeepSeek-V4.1-Flash-1214 is here!​ More autonomy. Less effort. Now live across Web, App &amp;amp; API, with stronger agentic capabilities and faster task completion. API calls remain unchanged. V4.1-Flash-1214 systematically addresses key limitations of its predecessor and dramatically reduces end-to-end task time through parallel tool calls at comparable output lengths. On benchmarks, it now rivals op</description>
+    </item>
+    <item>
+      <title>エージェントがゲームを自律制作できる時代が到来した今、作り手はなにをどう楽しむか - ABAの日誌</title>
+      <link>https://aba.hatenablog.com/entry/2026/12/15/194822</link>
+      <pubDate>2026/12/15 19:50</pubDate>
+      <description>Linus Torvalds氏は米国時間12月13日、「Linuxカーネルメーリングリスト」（LKML）への投稿で、「ここに特に驚くべきことはない。当然ながら、『これほど大きなrc7になったのも全く驚きではない』という点も含めてだ」と述べた。 今回のリリース候補（rc）には、細かな修正が多数盛り込まれている。同氏は続けて、「至るところに細かなランダムな修正が散在しているが、その大半はさまざまなAIツールによって指摘された箇所に対するものだろう」と推測した。 同氏によると、変更点の大半はいつも通りドライバー関連であり、これにSMBやFUSEにおけるファイルシステムの作業が加わっている。また、コアカーネルやネットワーキング関連の修正に加え、恒例のセルフテストやドキュメントの更新も含まれている。 「Linux 7.4」自体には、コンソール起動が可能なレベルにとどまるものの、Appleの「M4」お</description>
+    </item>
   </channel>
 </rss>
