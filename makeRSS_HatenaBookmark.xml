@@ -284038,5 +284038,161 @@ June 6, 2026</description>
       <pubDate>2026/12/15 10:17</pubDate>
       <description>現在、ChatGPTやClaudeにはGmailやGoogleドライブなどとの連携機能が備わっている。米Anthropicの公式マーケットプレイスには、既にGoogleが開発した新ルールに沿う接続方式のGmailやGoogleドライブのコネクタが掲載されている。 Google公式の接続窓口を経由する必要 例えば、AIに「昨日、取引先から届いたメールを探して」「Googleドライブにある先月の会議資料を要約して」と頼むと、AIはGoogleのシステムから必要なデータを取得する。 これまでは、外部のAIサービスがGoogleの「REST API」と呼ばれる従来の接続窓口を直接利用することもできた。新ルールでは、原則としてGoogle自身が運営する「MCPサーバー」を経由する必要がある。 MCPは、AIが外部のサービスやデータと連携するための共通規格だ。ただし、MCPに対応していればよいわけでは</description>
     </item>
+    <item>
+      <title>AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁</title>
+      <link>https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79</link>
+      <pubDate>2026/12/17 13:05</pubDate>
+      <description>最近、開発ループ全体をクラウド基盤やハーネスで自律化する「Software Factory」や、LLMが書くコードの正しさを機械的に保証しようという形式検証の話題をよく目にする。どちらも個々の技術としては面白いのだが、今のソフトウェアエンジニアリング全体がこぞってそちらへ向かっている空気にはどうも納得がいっていない。解こうとしている問題の設定自体がズレているように見えるからだ。 このモヤモヤを考えていたとき、Programming as Theory Building1、No Silver Bullet2におけるAccidental ComplexityとEssential Complexity、そして認知心理学のDesirable Difficulties(望ましい困難)3という3つの概念を手がかりにすると、Software FactoryやVibe Coding、AI Slopをめぐる</description>
+    </item>
+    <item>
+      <title>デスクトップAIのゲームチェンジャー「Skydive」にクローン続々登場。ChatGPTクレジットが尽きたので自分もクローン「SkyOne」を開発してみた（CloseBox） | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/17/6042.html</link>
+      <pubDate>2026/12/17 11:55</pubDate>
+      <description>米Googleは12月16日（現地時間）、リアルタイム音声・映像対話モデル「Gemini Live 1」と「Gemini Live Duplex 1」を発表した。いずれも12月2日に発表した「Gemini 4 Live」をベースに改良したモデルだ。特にGemini Live Duplex 1は、ユーザーの話を聞き、カメラや画面共有の映像を理解しながら、同時に話すことができる同社初の全二重（フルデュプレックス）モデルとなる。 従来の音声対話AIは、応答速度が向上しても、基本的にはユーザーとAIが交互に話す仕組みだった。AIが話している途中でユーザーが相づちを打つと、AIが話を中断してしまうこともあった。 Gemini Live Duplex 1では、ユーザーが話している最中にAIが相づちを打ったり、笑ったりする他、AIの発話中にユーザーが相づちを打っても会話を継続できる。ユーザーの発言に誤り</description>
+    </item>
+    <item>
+      <title>Google、学校や保護者が検索の「AIモード」をオフ可能に　FTCと10億ドルで和解</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004101/</link>
+      <pubDate>2026/12/17 07:56</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/48de7b08f3be892880b85d0587e460ddb06fed77/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2165%2F483%2Fimage_top.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>DeNA「AIにオールイン」してどうなった？　消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/17/news009.html</link>
+      <pubDate>2026/12/17 07:13</pubDate>
+      <description>日本では11月2日に正式ローンチした中国XREALの新ARグラス「AURA」は、11月下旬より公式サイトほか「ドコモオンラインショップ」などで販売が開始された。12GB RAM + 256GBモデルで定価22万9800円（税込）となっている。 昨今のARグラス製品と比較すると破格に高いように思えるが、これはグラスとコンピュートパックとよばれる端末とのセット商品であり、グラス単体での販売はない。また手を伸ばして仮想空間に自分の手を表示し、ハンドジェスチャーで操作できるなど、空間コンピューティングの要素を強めた、真のARグラスともいえる製品だ。 またOSも「Android XR」を搭載したグラスとしては初めての製品であり、米Appleや米Metaと並ぶ空間コンピューティング製品の一翼を担う製品として期待されている。 AR/VR/3Dコンテンツに対応できる万能機だが、空間コンピューティングという</description>
+    </item>
+    <item>
+      <title>Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004110/</link>
+      <pubDate>2026/12/17 11:02</pubDate>
+      <description>2026年12月16日(水)、超党派の州司法長官グループがアメリカのAlphabet・Anthropic・Google・OpenAI・Meta・SpaceXといった大手AI企業と、中国のAlibaba・DeepSeek・Moonshot AI・Z.aiといったAI企業を相手取り訴訟を起こしました。 Artificial Intelligence | Rhode Island Attorney General&amp;#39;s Office https://riag.ri.gov/ai State AGs say they don’t need new laws to rein in frontier AI | TechCrunch https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-fron</description>
+    </item>
+    <item>
+      <title>AIは税理士事務所の仕事を奪うのか？　業務システムを自作した税理士の答え</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004083/</link>
+      <pubDate>2026/12/17 08:50</pubDate>
+      <description>米Adobeは12月16日（現地時間）、画像編集ソフト「Photoshop」と「Lightroom」で、アプリごとに生成AI機能をまとめてオフにできるようにしたと発表した。</description>
+    </item>
+    <item>
+      <title>ES|QL Data Federationを試してみた ― Amazon S3直接検索の速度調査 - Taste of Tech Topics</title>
+      <link>https://acro-engineer.hatenablog.com/entry/2026/12/17/070000</link>
+      <pubDate>2026/12/17 09:40</pubDate>
+      <description>Googleアカウントにログインしていない状態で検索結果の4ページ目を開こうとすると、「ログインして続行」という画面が表示された。「ログインして人間であることが確認されると、さらに多くの結果が表示されます。」との説明があり、その下にログインボタンが設けられている。 検索順位の計測にも影響 今回の変化は、WebサイトがGoogle検索で何位に表示されるかを調べるSEOツールにも影響している。 検索データを提供するDataForSEOや、検索順位の計測サービスを手掛けるAccuRankerも、日本時間12月16日午前9時ごろから同様の現象を確認したという。 AccuRankerの説明によると、同社のサービスでは上位30件の検索順位を引き続き毎日更新しているが、31～100位のデータは新たに取得できなくなった。このため、過去に取得した順位を表示しているという。 Googleが検索結果の閲覧時にロ</description>
+    </item>
+    <item>
+      <title>産経新聞インタビュー「AIと教育」 - 内田樹の研究室</title>
+      <link>https://blog.tatsuru.com/2026/12/17_0608.html</link>
+      <pubDate>2026/12/17 06:30</pubDate>
+      <description>科学論文を検証する米新興企業Blacklightは12月10日、100万本を超える科学論文を調査した結果、500本で実測値として示されたデータの一部が、コンピューターで生成した乱数と一致したと発表した。ノーベル賞受賞者が関わった論文も含まれる。 コンピューターで生成した乱数の並び（左）と論文に掲載された酸素摂取量のグラフ（右）（画像：Blacklight、Seyed Houtan Shahidi／PLOS One（CC BY）） ※クリックすると拡大画像が見られます 米科学専門メディアSTATによると、Blacklightの創業者は米Anthropicの生成AI「Claude」などを活用し、わずか7週間で分析をまとめた。従来のプログラムでデータを照合する一方、誤検出を除外する作業などにAIを使ったという。 コンピューターで乱数を生成する一般的な手法では、「シード」と呼ばれる初期値を基に、一</description>
+    </item>
+    <item>
+      <title>Internet Friends</title>
+      <link>https://xkcd.com/3338/</link>
+      <pubDate>2026/12/17 05:08</pubDate>
+      <description>Twilogを運営しているTogetterの代表兼エンジニアの @yositosi です。 Twilogでは、1年以上前にメディアサービスとして当時ではいち早くリモートMCPサーバーを公開しており、Twilogユーザーが自由にサービス上に保存されているログをChatGPTやClaudeなどで活用できるようになっています。 今回、MCPサーバーの実装をフルリニューアルし、これまでのようにコードを取得する必要がなく、各種サービス上でTwilogのMCPサーバーにコネクトすると、Twilogのサイト上でOAuthログインを求める画面が表示されるようになりました。 表示されているブラウザでTwilogにログインしておけばその場で接続することが可能になります。加えて、今回のアップデートにより、最近利用者が増えているAI AgentであるMuseでもTwilogのMCPサーバーに接続できるようになりま</description>
+    </item>
+    <item>
+      <title>Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004100/</link>
+      <pubDate>2026/12/17 07:03</pubDate>
+      <description>近年は世界的なAI需要の増加に伴い、AIのトレーニングや実行に使われるチップの価格が高騰しています。経済紙のBloombergが、国際的な犯罪組織がAIや仮想通貨マイニングに使われるハードウェアを盗もうとする動きが活発化していると報じました。 US Cargo Theft Surges as Crime Rings Target AI Chips and Crypto Gear - Bloomberg https://www.bloomberg.com/news/features/2026-12-15/us-cargo-theft-surges-as-crime-rings-target-ai-chips-and-crypto-gear ロサンゼルス市警察は2025年4月、犯罪組織が盗んだとされる「270万ドル(約4億3700万円)相当の合計359台のビットコインマイニングマシン」を、その</description>
+    </item>
+    <item>
+      <title>「Claudeでログイン」始動　22サービスのプラグインに対応　ログインの手間低減</title>
+      <link>https://japan.cnet.com/article/35256486/</link>
+      <pubDate>2026/12/17 07:15</pubDate>
+      <description>この記事はNTTWEST Engineer&amp;#39;s Blogアドベントカレンダー2026、16日目の記事です。 はじめに NTT西日本の吉田です。 本記事では、「AI駆動ビジネス営業」のユースケースとして、顧客からのメール対応を題材に、生成AIに任せきりにせず「人が承認する」ことを前提にした構成をどう設計し、Amazon Bedrock AgentCoreを中心にどう組み立てたかをご紹介します。 顧客メールの受信から、対応管理表への起票、回答案の作成、Teamsでの承認、返信までを一連の流れとして構築し、動作確認まで行いました。 本記事は2026年11月時点の情報に基づきます。 なお、検証は架空の要件定義書、ダミーデータ、Microsoft 365のデモテナントを使って実施しています。 実在の案件・顧客情報とは何ら関係ありません。 回答の根拠となる資料は要件定義書に限らず、仕様書や議事録など人</description>
+    </item>
+    <item>
+      <title>AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功</title>
+      <link>https://gigazine.net/news/20261216-ai-agent-graduated-college/</link>
+      <pubDate>2026/12/16 20:07</pubDate>
+      <description>December 16, 2026You can&amp;#39;t leak an OIDC token your Worker never sees: OIDC bindings for Workers Static API tokens are a liability: if one leaks, it stays valid until you notice and revoke it. OpenID Connect (OIDC) workload identity narrows that window by replacing static keys with short-lived tokens. But OIDC still leaves two secrets in your application&amp;#39;s hands — the OIDC token your platform signs</description>
+    </item>
+    <item>
+      <title>AI4Sの盲点　専門性と評価権限の非対称性からくる専門性の軽視への問題提起｜akane kino</title>
+      <link>https://note.com/0ctahedral/n/n5a278bf57ce2</link>
+      <pubDate>2026/12/16 22:54</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/5c53f3f8bb8fe07d623652835d03564277a1571e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2164%2F566%2F001.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>メタのAI「Muse」アニメ声やイケボでしゃべれるように　17種類の音声を追加</title>
+      <link>https://ascii.jp/elem/000/004/461/4461455/</link>
+      <pubDate>2026/12/16 22:15</pubDate>
+      <description>AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で公開し、バージョン管理や複数人での共有まで行えるオープンソースのプラットフォームが「Open Artifacts」です。 Open Artifacts https://open-artifacts.com/ GitHub - open-artifacts-ai/open-artifacts https://github.com/open-artifacts-ai/open-artifacts Open Artifacts Demo ht</description>
+    </item>
+    <item>
+      <title>AI「Muse」同士が雑談、マッチング...「ご主人様」の愚痴も　制作者が明かす交流サイトの狙いと魅力（J-CASTニュース） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/2aa309e1e4fd079fc3c6b0de314aff3fb9995899</link>
+      <pubDate>2026/12/16 19:35</pubDate>
+      <description>AI企業・Anthropicは最も強力なAIモデルによる壊滅的なリスクに政府がどのように対処すべきかについて、2026年6月に最先端モデルの独立評価を義務付けることを提唱し、2026年9月にはダリオ・アモデイCEOが開発者に対し「社内の安全担当者と同等のアクセス権限を持つ評価担当者を社内に配置するべき」など主張しました。12月15日には新たに、業界全体で外部からの組み込み型評価が義務付けられるべきとして、政策立案者に対し2027年までにそのような法律を制定するようAnthropicは求めています。 Policy principles for embedding independent evaluators in frontier AI companies \ Anthropic https://www.anthropic.com/news/policy-principles-embedde</description>
+    </item>
+    <item>
+      <title>OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも</title>
+      <link>https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/</link>
+      <pubDate>2026/12/16 15:07</pubDate>
+      <description>Claudeを開発するAnthropicが、AIが経済に及ぼす影響を評価したレポート「Anthropic Economic Index」の2026年12月版を公開しました。レポート中ではAIが労働者の失業率や時給、学生のキャリアプランに与える影響について報告されています。 Anthropic Economic Index report: Undercurrents \ Anthropic https://www.anthropic.com/research/economic-index-december-2026-report New from the Anthropic Economic Index: how has AI changed work so far? In the US, AI seems to be raising productivity. Workers in ind</description>
+    </item>
+    <item>
+      <title>AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ</title>
+      <link>https://tjo.hatenablog.com/entry/2026/12/16/180000</link>
+      <pubDate>2026/12/16 19:09</pubDate>
+      <description>AIの評価機関であるVals AIは12月15日、OpenAIが発表したChatGPTの新機能「Skydive」に『マインクラフト』をプレイさせる実験をライブ配信で実施した。しかし、研究者が就寝しようとPCを離れた間に、AIがマップをカンニングをするというトラブルが発生。実験は急遽中断されることとなった。 SkydiveはOpenAIが12月14日にリリースした新たなPC操作機能だ。従来のPC操作機能である「Computer Use」から、実装を再構築。高い応答速度を実現している。OSWorld 2.1を用いたベンチマークでは、人間が完了までに中央値で1.6時間かかるタスクを、Computer Useが11分でこなした一方で、Skydiveは同じモデルGPT‑6.1 Terraを使って約2分で完了したという。精度もComputer Useと同程度であったそうだ。 We are live-s</description>
+    </item>
+    <item>
+      <title>Googleが音楽生成AIの「Lyria 4」を発表</title>
+      <link>https://gigazine.net/news/20261216-google-lyria-4/</link>
+      <pubDate>2026/12/16 11:23</pubDate>
+      <description>半導体メモリー「DRAM」の相場で、人工知能（AI）向け最先端品の容量あたり価格をパソコン（PC）やスマートフォンに使う汎用品の価格が上回る逆転現象になった。AI投資熱によって先端品の生産が優先された結果、かえって汎用DRAMの需給が逼迫したためだ。DRAMはデータを一時保存する半導体。韓国のサムスン電子、SKハイニックス、米マイクロン・テクノロジーの大手3社で世界シェアの約9割を握る。主な</description>
+    </item>
+    <item>
+      <title>iret.media にリアクション機能をつけました！ボタン4つの裏側をお見せします | iret.media</title>
+      <link>https://iret.media/214868</link>
+      <pubDate>2026/12/16 13:02</pubDate>
+      <description>今回問題になっているのは、とあるXユーザーが12月12日に公開を告知した「Senko-san Mod」です。紹介映像付きの告知ポストは、表示回数が100万回を超えました。 配布先のTelegramチャンネルでは、62シーンの作り直しやボイスの全面差し替え、アートの描き直しをうたっています。制作者はXで「ゲームの購入は必要で、海賊版ではない」と説明していました。 制作者がアップロードした映像仙狐は、リムコロ先生の漫画「世話やきキツネの仙狐さん」に登場するキツネのキャラクターで、同作はTVアニメにもなっています。当然ながら、Modは公式のコラボではありません。 本物のファム・スールMod制作者は12月14日に「オープンソース化とカスタム素材への対応」を予告し、15日にはツールのベータ版を公開。告知では「自分は仙狐を入れた。君たちは誰を入れる？」と、ほかのキャラクターに差し替えるModの制作と投</description>
+    </item>
+    <item>
+      <title>台湾における日本人盗撮犯の逮捕事件に関して、報道風AI画像が作成された影響で日本側に台湾の報道について勘違いが発生していたようで - 電脳塵芥</title>
+      <link>https://nou-yunyun.hatenablog.com/entry/2026/12/16/140000</link>
+      <pubDate>2026/12/16 16:43</pubDate>
+      <description>不具合連発で疲弊――稼働後に待っていた「保守地獄」 鈴木氏は、深夜も、家族と出かける休日も、Claude Codeに指示を出し続けた。米OpenAIの「Codex」にもコードを見せ、Claude Codeの修正案について意見を求めた。鈴木氏の印象では、Claude Codeは「良くも悪くもおせっかい」で、Codexは「比較的愚直に取り組む」という。それぞれの特性を踏まえ、場面に応じて使い分けた。 試作の出来がよく、実務向けに仕上げるのも難しくないと見込んだ鈴木氏は、「9割完成した」と感じた段階で職員に公開した。資料の振り分けや読み取りだけでも手間は減る。まず職員に使ってもらい、意見を聞きながら改善する方が早いと考えたという。 ところが、稼働後は資料の読み取りから仕訳まで、あちこちで不具合が起きた。 例えば、画像の傾きを直す機能を開発したはずだったのに、傾ける必要のない通帳画像を約15度傾け</description>
+    </item>
+    <item>
+      <title>【開催レポート】第7回 京大ミートアップ｜フィジカルAIの現在 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/technology/89652/</link>
+      <pubDate>2026/12/16 10:47</pubDate>
+      <description>こんにちは、ぐるなびの江口です。 生成AIの業務利用を推進していく中で感じたのは、エンジニアの戦う場所が、コードの中から「組織の間」へと移りつつあるということです。 生成AIの登場で、技術的な疑問の多くはAIに聞けば解決するようになりました。技術ブログを書いても、読み手から「それはAIに聞けばわかる」と思われてしまう。マネジメントの話も、すでに語られ尽くしているか、AIに相談すれば一般論が返ってくる。正直に言えば、私自身そう感じる場面が増えています。 では、これからのエンジニアは何で価値を出すのか。この記事では、生成AIによって職種の境界が溶けていく中で、エンジニアがどこに軸を置いて戦うべきかを、私の現場で実際に起きた2つの事例を交えながら考えてみます。 開発スキルとチーム内のコミュニケーションだけでは足りなくなった 学習コストが下がり、職種の戦場が重なり始めた AIで下がったのは「作る」</description>
+    </item>
+    <item>
+      <title>「判断の軸」をチームで共有する——変化に強いデザイン組織をつくる4つの視点 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/design/89327/</link>
+      <pubDate>2026/12/16 07:12</pubDate>
+      <description>MetaがパーソナルAIエージェント「Muse」のWindows向けネイティブアプリの提供を開始しました。Microsoft Storeから無料でダウンロード可能で、ユーザーの許可を得た上でPC内のファイルを読み取ったり編集したりできるほか、PC上のアプリを直接操作することも可能です。 Muse from Meta - Windows に無料でダウンロードしてインストールする | Microsoft Store https://apps.microsoft.com/detail/9ppfk9b2fp5m Your desktop’s newest resident. Muse is rolling out on @Windows. pic.twitter.com/Aj2f6XhCTG— Muse (@Muse) December 15, 2026 MuseはMetaが2026年9月に発表し</description>
+    </item>
+    <item>
+      <title>Metaのパーソナルエージェント「Muse」にWindowsアプリ、無償でダウンロード可能／PC操作やファイルへのアクセス、音声入力にも対応</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2165145.html</link>
+      <pubDate>2026/12/16 10:21</pubDate>
+      <description>AIコーディングエージェントの普及により、コードを書く主体は人間からAIへと移りつつあります。実装をAIに任せ、人間は指示やレビューを担う。そんな開発スタイルが広がっているのです。 開発の進め方がこれほど変わるならば、「良い設計」のあり方もまた、AI時代に合わせて変わるのでしょうか。それとも従来の設計手法は、AIがコードを書く時代にも普遍的なものなのでしょうか。 今回は、『良いコード／悪いコードで学ぶ設計入門』の著者として知られるミノ駆動さんに、現代に求められる設計の考え方と、AIに設計の方針を伝える方法について伺いました。 合同会社DMM.com ミノ駆動 氏 大手電機からWeb業界へ転身。リファクタリングやアーキテクチャ改善、若手の設計スキル育成といった、設計全般を推進する業務に従事。『良いコード／悪いコードで学ぶ設計入門』（技術評論社）著者。初版12刷発行、ITエンジニア本大賞202</description>
+    </item>
+    <item>
+      <title>StudioYebisu-ship-it/Haas-ja-v1.0-Ternary · Hugging Face</title>
+      <link>https://huggingface.co/StudioYebisu-ship-it/Haas-ja-v1.0-Ternary</link>
+      <pubDate>2026/12/16 09:35</pubDate>
+      <description>2026年12月12日、AIで探索したとする脆弱性をPoCつきで週ごとに公開してきたグループ「0day Rubbish」は脆弱性探索のAIエージェント基盤「Plumb」をGitHubで公開しました。ここでは関連する情報をまとめます。 0day Rubbishとは何か GitHubのアカウント「Exploit-Garbage」で活動するグループ。2026年7月1日に公開用のリポジトリを作成し、最初のadvisoryとしてCisco Unified Communications Manager(CUCM)の認証前RCEチェーンを掲載。 以降は毎週月曜か火曜にバッチとして、根本原因の分析とPoCを付けたadvisoryを公開しているとグループは説明している。12月7日のBatch #20までに20バッチ、累計180件のadvisory。脆弱性の探索には複数のLLMを使っているとしている。 ベンダ</description>
+    </item>
+    <item>
+      <title>AIでも間違える？？SELECTとUPDATEの実行計画の違い - iimon TECH BLOG</title>
+      <link>https://tech.iimon.co.jp/entry/2026/12/16</link>
+      <pubDate>2026/12/16 10:27</pubDate>
+      <description>【12月16日 AFP】ドナルド・トランプ米大統領は15日、20か国・地域（G20）首脳会議で人工知能（AI）の潜在的な危険性が議論される中、AIを規制する国際的な枠組みの構築を「全面的に拒否する」考えを示した。 トランプ氏はAIとエネルギーに関する協議で各国首脳に対し、「米国は、超知能を制限したり過剰に規制したりするグローバリストの枠組みを構築しようとするいかなる試みも全面的に拒否する」と述べた。 一方、トランプ氏は、まず米国と中国が「何らかの安全策を設けるかどうかについて協議する」ことになると語り、両国が主導的な役割を果たせると述べた。 中国の習近平国家主席は、AIの開発は引き続き「人間中心」であるべきだと述べ、技術のさらなる進歩を呼び掛けるとともに、AIは「善のために使われなければならない」と強調した。 トランプ氏は、自ら「超知能（SI）」と呼ぶAIについて、規制を最小限にとどめる方</description>
+    </item>
   </channel>
 </rss>
