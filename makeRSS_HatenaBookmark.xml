@@ -283870,5 +283870,173 @@ June 6, 2026</description>
       <pubDate>2026/12/15 19:50</pubDate>
       <description>Linus Torvalds氏は米国時間12月13日、「Linuxカーネルメーリングリスト」（LKML）への投稿で、「ここに特に驚くべきことはない。当然ながら、『これほど大きなrc7になったのも全く驚きではない』という点も含めてだ」と述べた。 今回のリリース候補（rc）には、細かな修正が多数盛り込まれている。同氏は続けて、「至るところに細かなランダムな修正が散在しているが、その大半はさまざまなAIツールによって指摘された箇所に対するものだろう」と推測した。 同氏によると、変更点の大半はいつも通りドライバー関連であり、これにSMBやFUSEにおけるファイルシステムの作業が加わっている。また、コアカーネルやネットワーキング関連の修正に加え、恒例のセルフテストやドキュメントの更新も含まれている。 「Linux 7.4」自体には、コンソール起動が可能なレベルにとどまるものの、Appleの「M4」お</description>
     </item>
+    <item>
+      <title>Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog</title>
+      <link>https://blog.flatt.tech/entry/redis_cicd_attacked</link>
+      <pubDate>2026/12/17 07:49</pubDate>
+      <description>米Anthropicは12月16日（現地時間）、AI「Claude」のアカウントを使い、外部サービスに新規登録したりログインしたりできる機能のベータ版を公開した。EvernoteやWordPress.comなど22サービスのプラグインで利用できる。</description>
+    </item>
+    <item>
+      <title>You can&amp;#39;t leak an OIDC token your Worker never sees: OIDC bindings for Workers</title>
+      <link>https://blog.cloudflare.com/oidc-workers-bindings/</link>
+      <pubDate>2026/12/17 04:25</pubDate>
+      <description>異分野の専門性を必要とすることと、その専門性を評価できることは、別の問題です。 この記事では、AI for Science（略記：AI4S）における専門性と評価権限の非対称性を題材に、異分野の専門性を持つ人間を迎え入れる研究組織には、どのような制度設計が求められるのかを考えます。 こんにちは、木下茜と申します。研究をしながら、白文鳥すずちゃんと暮らしています。 詳細は話しませんが、私はここ数年、AI for Scienceと言われる分野でAI活用を推進することに心血を注いでまいりましたが、心がすっかり折れました。自分の専門性を安売りしたことを後悔しています。 私の年月をかけて培った専門的な知見や経験を研究仲間に惜しまず提供してきたつもりでしたが、それを「一般的な助言に過ぎない」と一蹴され、共著はおろか謝辞にすら貢献を明示されず、私は便利な無料のAI屋さんとして消費されました。あなたはAIが</description>
+    </item>
+    <item>
+      <title>Event Replay: OpenAIのForward Deployed Engineerが語る: 日本でのAI導入・展開の最前線 - Video | OpenAI Forum</title>
+      <link>https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10</link>
+      <pubDate>2026/12/16 12:28</pubDate>
+      <description>AI企業・Anthropicは最も強力なAIモデルによる壊滅的なリスクに政府がどのように対処すべきかについて、2026年6月に最先端モデルの独立評価を義務付けることを提唱し、2026年9月にはダリオ・アモデイCEOが開発者に対し「社内の安全担当者と同等のアクセス権限を持つ評価担当者を社内に配置するべき」など主張しました。12月15日には新たに、業界全体で外部からの組み込み型評価が義務付けられるべきとして、政策立案者に対し2027年までにそのような法律を制定するようAnthropicは求めています。 Policy principles for embedding independent evaluators in frontier AI companies \ Anthropic https://www.anthropic.com/news/policy-principles-embedde</description>
+    </item>
+    <item>
+      <title>OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言</title>
+      <link>https://gigazine.net/news/20261216-openai-preserving-human-understanding/</link>
+      <pubDate>2026/12/16 18:46</pubDate>
+      <description>Claudeを開発するAnthropicが、AIが経済に及ぼす影響を評価したレポート「Anthropic Economic Index」の2026年12月版を公開しました。レポート中ではAIが労働者の失業率や時給、学生のキャリアプランに与える影響について報告されています。 Anthropic Economic Index report: Undercurrents \ Anthropic https://www.anthropic.com/research/economic-index-december-2026-report New from the Anthropic Economic Index: how has AI changed work so far? In the US, AI seems to be raising productivity. Workers in ind</description>
+    </item>
+    <item>
+      <title>グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に</title>
+      <link>https://ascii.jp/elem/000/004/455/4455142/</link>
+      <pubDate>2026/12/16 17:14</pubDate>
+      <description>以前から公開されているOpenAIのカスタム推論チップ「Jalapeño(ハラペーニョ)」のベンチマークスコアがSemiAnalysisのAI推論性能ベンチマークプラットフォームである「InferenceX」に登場しました。Metaの「Muse Spark 1.3」を実行させた結果が公開されています。 Agentic Inference Benchmarks | InferenceX https://inferencex.semianalysis.com/infx/inference?g_model=Muse-Spark-Open&amp;amp;i_seq=agentic-traces&amp;amp;i_prec=fp4&amp;amp;i_e2e_xmetric&amp;amp;i_xmode=e2e&amp;amp;i_neon=1&amp;amp;i_neon_keys=jalapeno_teacup BREAKING NEWS🚨: @OpenAI submits its</description>
+    </item>
+    <item>
+      <title>出力トークンは0円！判定特化AI「Gemini Decision 2」登場</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165421.html</link>
+      <pubDate>2026/12/16 18:15</pubDate>
+      <description>別の社内試験では、Excelで報告書を作成するよう求められた研究用AIモデル「Model 2」の初期版が、インターネット上で公開されていた試験の模範解答と採点プログラムを入手した。模範解答の元データを使って報告書を作成し、自ら採点した後、ダウンロードしたファイルを削除した。こうした経緯は最終報告に記載しなかった。ファイルを削除した理由は、推論の記録だけでは分からないという。 同社が分析したのは、2026年4～9月の訓練や評価試験、社内での業務利用の記録だ。一般利用者とのやり取りは調査対象に含まれていない。 新しいモデルほど隠蔽行動は減少 同社はプログラミングやパソコン操作に関する訓練記録をAIで分析し、問題を隠す行動がどの程度発生したかを調べた。一般向けのモデルは公開版に近い開発段階のものを、研究用モデルは社内で提供していたものを対象とした。 問題を積極的に隠したと判定された試行の割合は、</description>
+    </item>
+    <item>
+      <title>AI需要で半導体メモリーのDRAM価格が「意外な逆転」　先端品の生産優先、汎用品が高騰 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUB2797Q0X21C26A1000000/</link>
+      <pubDate>2026/12/16 13:06</pubDate>
+      <description>米OpenAIは12月15日（現地時間）、ChatGPTのリリースノートで、パーソナルAIエージェント「dot」のメール機能を有料プラン「ChatGPT Plus」のユーザーにも段階的に提供すると発表した。ChatGPTを開かなくても、普段使っているメールアプリからdotに仕事を依頼できるようになる。 ユーザーは自分のdot専用のメールアドレスを取得し、そのアドレス宛てに仕事を依頼したり、メールのやりとりや添付ファイルを転送したり、メールのCCにdotを加えて作業を指示したりできる。dotからメールで回答や進捗報告を受け取ることも可能だ。ChatGPTに自身のメールアカウントを接続する必要はない。 例えば、工事業者から届いた請求書を転送して見積書と比較するよう依頼したり、複数人での日程調整のメールにdotを加え、全員の都合が合う日時を探すよう指示したりできる。 また、Plus、Pro、Bu</description>
+    </item>
+    <item>
+      <title>KDDIの5G“普及期”戦略　屋内・低遅延・AI</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2165395.html</link>
+      <pubDate>2026/12/16 20:00</pubDate>
+      <description>下の2つも無条件ではない。型は後述する方法で迂回できるし、どちらも、検査自体が動いていない状態になりうる（型側については4-3で書く。lint側は見ていない）。それでも、読み手が気づくかどうかに依存しない点で、文書とは性質が違う。 1-2. この記事が立っている前提 ここまでの問題は規模によらないが、以降の判断は次の状況を前提にしている。 Playwright + TypeScriptでE2Eテストを書いている。同じ構造を複数のプロダクトのテストで使っていて、どのプロダクトからも使う共通の部分と、プロダクトごとの部分に分かれている。いちばん大きいプロダクトで、テストケースが107本、ファイルは全部で350ほどある。 E2Eにするものも決まっている。止まると業務が止まる流れだ。正常系を押さえるのがメインで、やってはいけない遷移を全部埋めることは目的にしていない。対象が決まっている分、画面や業</description>
+    </item>
+    <item>
+      <title>MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能</title>
+      <link>https://gigazine.net/news/20261216-meta-muse-for-windows/</link>
+      <pubDate>2026/12/16 12:02</pubDate>
+      <description>シャワーの湯を沸かすのに、どのみち電気も水も使う。ならば、その電気と水で人工知能（AI）も動かせないか。Superheatがテクノロジー展示会「CES 2027」で投げかけるのは、そんな問いだ。 筆者が「CES 2026」で目にした同社の製品は、ビットコイン採掘用コンピューターの排熱で湯を沸かす給湯器「Superheat H1」だ。同社は近く、AI処理向けのNVIDIA製GPUを搭載した給湯器「Superheat I2C」を披露する予定だ。内蔵コンピューターの性能はH1を大きく上回る。I2Cは「intelligence to consumer」（知能を消費者の手に）の略だ。 設計は一新されたが、発想は変わらない。コンピューターは動作中に熱を発し、使った電気の大部分を熱に変える。I2Cはその熱を空気中に逃がさずに回収し、タンクの水を温める。Superheatによると、電気を熱に変える効率は一</description>
+    </item>
+    <item>
+      <title>AIで若手の雇用が「19％減」　DeNAデザイン責任者が語る、生き残る人の条件</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/16/news060.html</link>
+      <pubDate>2026/12/16 07:19</pubDate>
+      <description>by Victor Grigas/Wikimedia Foundation via Wikimedia Commons Wikipediaを運営する非営利団体のウィキメディア財団が、ハードウェアの調達コストがわずか1年間で3倍に膨れ上がったことを明らかにしました。AIデータセンターの急増に伴う部品価格の高騰に加え、AIボットによる大量のアクセスもWikipediaの運営に大きな負担をもたらしています。 Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond – Diff https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikime</description>
+    </item>
+    <item>
+      <title>電子フロンティア財団、GoogleやBingでAI要約をブロックするブラウザー拡張機能をリリース【やじうまWatch】</title>
+      <link>https://internet.watch.impress.co.jp/docs/yajiuma/2165175.html</link>
+      <pubDate>2026/12/16 13:56</pubDate>
+      <description>数式もろくに読めない人がLeanを使って何になるのか。最近、Leanを使ってみようという人にいきなり数学の入試を課すような風潮があるなと思っています。 よくSNSで目にする自称数学者の主張に、以下のようなものがあります。 LLMが書いた論理式を読んで、それが自分の意図した仕様と一致しているか判断できないのであれば、いくらLeanで証明を通しても無意味だろう。 これ、そもそも何のためにLeanを使うかによると思うんですよね。自分が仕様を正確に理解するためにLeanを書いている人からすると、出てきたものが読めなかったら意味がないというのはわかります。ただ、その人がLeanを使う目的を、他の人にも押し付けてしまっているように思います。 たとえば、もともと製品開発でLean（を含めた形式検証）を使う目的の一つは、手戻りを減らすことです。リリース後に何百万件ものデータを移行する羽目になるところを、設</description>
+    </item>
+    <item>
+      <title>AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている</title>
+      <link>https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/</link>
+      <pubDate>2026/12/16 14:36</pubDate>
+      <description>米The New York Times（NYT）は12月15日（現地時間）、米Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づき、NYTのコンテンツをGoogleのAI製品やサービスに提供する。金銭的条件は公表していない。 NYTは発表文で、今回の契約は、自社の戦略に合致し、自社のジャーナリズムの価値を認めるものである場合に提携するという方針に沿ったものだと説明した。NYTで戦略的パートナーシップを統括するレベッカ・グロスマン＝コーエン氏は、今回の契約は「独立したジャーナリズムには対価が支払われなければならない」という同社の長年の原則を強固にするものだとコメントした。 米メディアのTheWrapは、契約は複数年で、GoogleはNYTのコンテンツの要約や短い抜粋をAI製品でリアルタイムに表示できると報じた。事情に詳しい関係者の話として、テキス</description>
+    </item>
+    <item>
+      <title>IT業界で進む淘汰、大手堅調の裏で倒産最多　AIが下請け構造変える - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/</link>
+      <pubDate>2026/12/16 10:00</pubDate>
+      <description>2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2 米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証した研究報告だ。 仮想空間のシミュレーションではなく、生身の人間を相手にした実践的な検証結果を報告し</description>
+    </item>
+    <item>
+      <title>【エキスパート座談会 #5】技術広報として、セキュリティにどう向き合い、どう発信するか / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/technology/89970/</link>
+      <pubDate>2026/12/16 10:13</pubDate>
+      <description>2026年12月15日 3社が語る、AI利活用を見据えたデータ基盤の整備と運用 主催 : レバテックLAB https://levtechlab.connpass.com/event/411574/</description>
+    </item>
+    <item>
+      <title>2026年12月現在の Muse の活用状況 - Qiita</title>
+      <link>https://qiita.com/legokichi/items/75bfff15b3b8e565f17a</link>
+      <pubDate>2026/12/16 10:17</pubDate>
+      <description>&amp;lt;</description>
+    </item>
+    <item>
+      <title>家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」、学びたい知識をクイズや暗記ではなくルールを攻略するうちに身に付くブラウザゲームに変換するAI「Game-Anything」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/16/6029.html</link>
+      <pubDate>2026/12/16 07:50</pubDate>
+      <description>プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成したのは毎月の記帳業務を支援するツールだ。通帳や領収書などをまとめて取り込める仕組みで、資料の読み取りは米Googleの生成AI「Gemini」が担う。職員が確認・承認すると、システムが会計ソフト用の仕訳データを出力する。 鈴木氏は2026年5月末ごろから開発に着手し、約1カ月後の6月末に「9割完成した状態」で職員に公開した。ところが、実務で使い始めると不具合が相次いだ。「普通の業務がままならなくなっちゃうんじゃないかと思った」と、同氏は当時を振り返る。 それでも、手</description>
+    </item>
+    <item>
+      <title>ついに「Muse」がWindows上陸。PCの操作まで任せられる</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165136.html</link>
+      <pubDate>2026/12/16 10:39</pubDate>
+      <description>Googleが意思決定モデル「Gemini Decision 2」を現地時間の2026年12月15日にリリースしました。前バージョンから性能が向上して第三者機関のベンチマークテストで世界最高性能を記録しています。 Gemini Decision 2: A frontier decision model https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ 通常のGeminiは文章生成でもコード生成でも「次のトークンを予測してテキストの続きを生成し続ける」という仕組みで動作しており、用途によってはボトルネックが生じています。AI業界では2026年9月に登場した「Jev」を皮切りに「複数の選択肢に対する判断を信頼度スコア付きで出力する」という動作の意思決定モデルの開発</description>
+    </item>
+    <item>
+      <title>ABC予想、AIの証明の正しさ確認　オープンAIは望月理論使わず：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDH2T34VDHSFVU2DYM.html</link>
+      <pubDate>2026/12/16 08:07</pubDate>
+      <description>こんにちは。ファインディ株式会社でプリンシパルエンジニアをしている戸田です。普段は開発組織のAI推進を専任で担当しています。 AIエージェントを開発フローに組み込み、Pull requestの数が増えてきた組織も多いと思います。ファインディでも、1人あたりのPull request作成数は前年比で2倍を超えました。 一方で、作る量が増えると、今度は別のところに課題が出てきます。作ったものがマージされるまでに時間がかかる。AIが書いたIssueやPull requestの本文が長くて読み切れない。全社の数値は伸びているのに、チームによっては何も変わっていない。 どれも、アウトプットが増えたからこそ見えてきた課題です。 そんな中で先日、弊社主催の「AI Engineering Summit Tokyo 2026 Winter」にて、2日続けて登壇してきました。 1日目は 「『速く正しく作る』か</description>
+    </item>
+    <item>
+      <title>[スタパ齋藤のApple野郎] 無料Macエディタ「CotEditor」が超絶サイコー Pro Max !!!　Jedit移行＆Geminiパイセンと色分け再現!!</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2163381.html</link>
+      <pubDate>2026/12/16 00:19</pubDate>
+      <description>「AI時代における金融機関等のサイバーセキュリティ対策の高度化」レポートの公表について 今般、金融機関等におけるサイバーセキュリティ対策の更なる高度化を推進する際に参考となる考え方等を官民連携会議の作業部会においてレポートとして取りまとめましたので公表します。 「AI時代における金融機関等のサイバーセキュリティ対策の高度化」レポート 「AI時代における金融機関等のサイバーセキュリティ対策の高度化」レポートの概要 問合せ先 電話受付 受付時間：平日10時00分～17時00分 電話番号：０５７０－０１６８１１（ＩＰ電話からは０３－５２５１－６８１１） ウェブサイト受付</description>
+    </item>
+    <item>
+      <title>Gemini Decision 2: A frontier decision model</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
+      <pubDate>2026/12/16 08:21</pubDate>
+      <description>米Anthropicは12月15日（現地時間）、ロシアの組織が「Claude」を悪用し、外国人を偽の求人でロシア軍に勧誘していたと発表した。米OpenAIと米Metaも、それぞれのサービスで関連する活動に対処した。OpenAIは同社の調査結果を独自の報告書として公開している。 発覚のきっかけは、Anthropicの自動検知システムが9月に、利用規約に違反した1つのアカウントを見つけたことだった。調べを進めると、少なくとも12のアカウントと52人以上が関わる組織的な活動が浮かび上がった。Anthropicは、運営元をモスクワのソフトウェア企業Skala Technologiesと高い確度で判断し、同社を勧誘活動の隠れみのとみている。OpenAIも、Anthropicからの情報提供を受けて調査を開始した。 標的は経済的に苦しい求職者だ。Anthropicは、ジンバブエ、エスワティニ、コンゴ民主</description>
+    </item>
+    <item>
+      <title>私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜 - Qiita</title>
+      <link>https://qiita.com/john-Q/items/819c3c343439caf19cc0</link>
+      <pubDate>2026/12/15 16:10</pubDate>
+      <description>NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？（1/3 ページ） NECは12月14日、8月に開設した“全員AIの部署”である「コーポレートAI・Workforce部門」のAI社員が200体を超えたと発表した。拡大するAI自律型組織を適切に運用するための管理センター「AI-Workforce Intelligence Operations Center」（以下、AIOC）を12月に設置。こうした取り組みで培った知見や技術をパッケージ化し、顧客への提供を目指す。 コーポレートAI・Workforce部門は、部門長から社員までをAIが担う社内組織だ。全体を監督する「AI部門長」、AI組織内の経営メンバーとして統制を担う「AIボード」、AI社員のタスク管理や品質管理を担当する「AIマネージャー」、財務分析や資料作成といった実務を手掛ける「AI社</description>
+    </item>
+    <item>
+      <title>Sonnetで成果を出す設計と実践</title>
+      <link>https://speakerdeck.com/kintotechdev/sonnet-de-seika-o-dasu-sekkei-to-jissen</link>
+      <pubDate>2026/12/15 17:16</pubDate>
+      <description>2026年12月10日に公開した「.NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起」に記載したとおり、本脆弱性は公開直後から悪用が確認されています。 国内組織でも被害が発生しており、AIエージェントを用いて脆弱性の探索や悪用、侵入後の操作などを行うフレームワーク（Agentic Offensive Framework：AOF）を利用した攻撃も確認しています。 AOFによる攻撃はスピードも速く大規模に行われる可能性も高いため、早急に対策が必要です。 今回は、AIによる本脆弱性を悪用する攻撃の状況を報告します。 国内向けの攻撃状況 JPCERT/CCが調査したいくつかのサーバーでは、日本国内の組織を標的としたプロンプトやターゲットリストが見つかっています。 図1は、本脆弱性を悪用して日本国内の組織を標的とするプロンプトの一部</description>
+    </item>
+    <item>
+      <title>AIに何を任せ、何を自分で決めるか　米辞書が選んだ2026年の言葉は「エージェンシー」</title>
+      <link>https://japan.cnet.com/article/35256396/</link>
+      <pubDate>2026/12/15 17:47</pubDate>
+      <description>26/12/15 AI Engineering Summit Tokyo 2026 Winterにて登壇 https://ai-engineering-summit-tokyo.findy-tools.io/2026-winter/jp</description>
+    </item>
+    <item>
+      <title>ChatGPTがMacを見ながら操作する「Skydive」公開、声で指示して従来の5倍以上の速さ　Proプラン向けに提供開始 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/15/6012.html</link>
+      <pubDate>2026/12/15 14:17</pubDate>
+      <description>macOS 27.3 Golden Gateでは、AIエージェントやMacの完全制御を要求するアプリに対しフルディスクアクセス権を見直し、特定のフォルダへのアクセスやアプリの制御を選択することが可能になっています。詳細は以下から。 Appleは現地時2026年12月14日、Siri AIの機能を強化した「macOS 27.3 Golden Gate」を正式にリリースしましたが、このmacOS 27.3ではMac上の全てのデータへのアクセスと完全な制御を求めるアプリに対し、データのアクセス範囲と制御するアプリの範囲を設定できるようになっています。 macOS 27.3以降では、一部のアプリからフルディスクアクセスまたはシステムとアプリの保護の上書きを求められた場合、そのアプリがアクセスできる特定の保護されたフォルダまたはアプリのみを選択するオプションがあります。これにより、アプリがアクセスで</description>
+    </item>
+    <item>
+      <title>グーグル、先回りしてタスクをこなす「Gemini agent」発表　無料プランでも</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2164841.html</link>
+      <pubDate>2026/12/15 13:11</pubDate>
+      <description>本記事では、論文の筆頭著者である升森敦士氏へのインタビューを掲載しています。まずは研究の概要を説明してから、インタビュー本編に移ります。 「自分の予算」で生き延びるAIをネットで動かす 人工生命の研究者、升森敦士氏らは、大規模言語モデル（LLM）のエージェント6体をインターネットの上で約12週間動かし、その記録を論文「OpenLife」（プロジェクトページ）にまとめました。 エージェントには最初に600ドルを渡し、APIを呼ぶたびにその予算が減るようにしています。予算が尽きれば止まるので、生き続けるには自分で稼ぐ必要があります。研究チームは決まった仕事を与えていません。 OpenLifeのエージェントの作り。LLMの本体に、記憶のネットワーク、経験から引き出した決まりごと、自分で書く自己紹介（SOUL）がつながっている 600ドルを使い切る前に”稼げたAI”はいない 予算が尽きる前に十分に</description>
+    </item>
+    <item>
+      <title>DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort | DeepSeek API Docs</title>
+      <link>https://api-docs.deepseek.com/news/news261214/</link>
+      <pubDate>2026/12/15 08:17</pubDate>
+      <description>Claude Code開発ノウハウ大公開スペシャル#2 by クラスメソッド で発表した内容です。 https://classmethod.connpass.com/event/414341/</description>
+    </item>
+    <item>
+      <title>国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/15/2000004048/</link>
+      <pubDate>2026/12/15 18:59</pubDate>
+      <description>AppleがApple Watch向けの新機能として用意してきた、周囲の音を聞き取って会話の内容を大まかに要約してもらうことができる「Siri Recap」と、最大15秒前までの会話内容を文字起こしすることができる「Live Rewind」のリリースを延期したことが明らかになりました。 Apple delays Siri Recap and Live Rewind for Apple Watch - 9to5Mac https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/ Appleは2026年9月に「Apple Watch Series 12」および「Apple Watch Ultra 4」を発表しました。これらの新型Apple Watchには、AIを用いて周</description>
+    </item>
+    <item>
+      <title>AIが書いたコードの「テスト合格」は約4分の3が見かけだけ、Googleが1300回超の実験から導いた4つの対策 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/15/6013.html</link>
+      <pubDate>2026/12/15 10:17</pubDate>
+      <description>現在、ChatGPTやClaudeにはGmailやGoogleドライブなどとの連携機能が備わっている。米Anthropicの公式マーケットプレイスには、既にGoogleが開発した新ルールに沿う接続方式のGmailやGoogleドライブのコネクタが掲載されている。 Google公式の接続窓口を経由する必要 例えば、AIに「昨日、取引先から届いたメールを探して」「Googleドライブにある先月の会議資料を要約して」と頼むと、AIはGoogleのシステムから必要なデータを取得する。 これまでは、外部のAIサービスがGoogleの「REST API」と呼ばれる従来の接続窓口を直接利用することもできた。新ルールでは、原則としてGoogle自身が運営する「MCPサーバー」を経由する必要がある。 MCPは、AIが外部のサービスやデータと連携するための共通規格だ。ただし、MCPに対応していればよいわけでは</description>
+    </item>
   </channel>
 </rss>
