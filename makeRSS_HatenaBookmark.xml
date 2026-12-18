@@ -284794,5 +284794,17 @@ June 6, 2026</description>
       <pubDate>2026/12/16 19:46</pubDate>
       <description>米Googleは12月16日（現地時間）、リアルタイム音声・映像対話モデル「Gemini Live 1」と「Gemini Live Duplex 1」を発表した。いずれも12月2日に発表した「Gemini 4 Live」をベースに改良したモデルだ。特にGemini Live Duplex 1は、ユーザーの話を聞き、カメラや画面共有の映像を理解しながら、同時に話すことができる同社初の全二重（フルデュプレックス）モデルとなる。 従来の音声対話AIは、応答速度が向上しても、基本的にはユーザーとAIが交互に話す仕組みだった。AIが話している途中でユーザーが相づちを打つと、AIが話を中断してしまうこともあった。 Gemini Live Duplex 1では、ユーザーが話している最中にAIが相づちを打ったり、笑ったりする他、AIの発話中にユーザーが相づちを打っても会話を継続できる。ユーザーの発言に誤り</description>
     </item>
+    <item>
+      <title>AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers&amp;#39; Blog</title>
+      <link>https://engineers.ntt.com/entry/202612-cognium-world-model/entry</link>
+      <pubDate>2026/12/16 14:16</pubDate>
+      <description>SNSで大流行したブラウザの人生シミュレーション『80億分の1（1 in 8 Billion）』。 国連やWHOの統計をもとに、地球のどこかにランダムで生まれて一生を見届けるだけのシンプルなゲームだが、広告もPR案件も一切なしで、ピーク時は同時接続12万人に達したらしい。 どうやってあんなに広がったのか気になって、作者の制作記『八行』や日韓の報道をざっと追ってみた。 結論から言うと、緻密なマーケ戦略というより「AI時代の爆速リリース」と「あえてゲームっぽさを捨てた引き算」がきれいに噛み合った結果だった。 ■ 始まりは「前日のスベり」とAIへの8行の指示 作者は韓国の匿名個人開発者「ジン・フィウス（運営名義 Jin’s Earth）」。顔も本名も出しておらず、企業からの提携打診も開発に集中するため断っている。 面白いのが公開前日の話だ。 作者は2026年10月4日、AIと「エレベーターを手で</description>
+    </item>
+    <item>
+      <title>グーグル、「Gemini」のAIエージェントを提供開始--「Muse」や「Dots」に対抗</title>
+      <link>https://japan.zdnet.com/article/35256429/</link>
+      <pubDate>2026/12/16 16:11</pubDate>
+      <description>Googleが日本時間の2026年12月17日に、サイバーセキュリティに特化したAIモデル「Gemini Titanium」を発表しました。Gemini Titaniumはソフトウェアの脆弱(ぜいじゃく)性の発見や修正などに優れており、競合AIモデルを上回る性能を複数のベンチマークで記録したほか、Google Chromeの基盤から140件の未知の脆弱性を発見しています。 Introducing Gemini Titanium for frontier cyber defense https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Gemini Titanium is our new frontier cybersecu</description>
+    </item>
   </channel>
 </rss>
