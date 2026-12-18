@@ -284545,5 +284545,176 @@ June 6, 2026</description>
       <pubDate>2026/12/16 06:03</pubDate>
       <description>OpenAIのサム・アルトマンCEOによる「人類は高性能AIがどれだけ賢くなれるか決める必要がある」という発表に続いて、アライメント担当責任者のカイ・チェン氏が「超知能の時代における人間の理解の維持」という記事を発表しました。 Preserving human understanding in the age of superintelligence | OpenAI https://openai.com/index/preserving-human-understanding/ 超知能の時代における人間の理解の維持 | OpenAI https://openai.com/ja-JP/index/preserving-human-understanding/ チェン氏は「AIが科学的発見や物質的繁栄の時代を広く切り開く」という言説を「AIがもたらす恩恵の1つにすぎない」とした上で、AIの能</description>
     </item>
+    <item>
+      <title>ラクスベトナムと進めるグローバル開発 ― AIで顧客視点とスピードの両立を目指す開発プロセス改善 - RAKUS Developers Blog | ラクス エンジニアブログ</title>
+      <link>https://tech-blog.rakus.co.jp/entry/20261218/vietnam</link>
+      <pubDate>2026/12/18 15:34</pubDate>
+      <description>2026-12-18 xkcd ♯3338「ネットの友だち」日本語版（注釈付き） Randall Munroeのxkcd #3338「Internet Friends」をChatGPTに日本語に訳してもらった。ライセンスはCC BY-NC 2.5。 「もうすぐ電話使うからね」。当時は家の電話回線でネットにつないでいたので、ネットを使っているあいだは電話が使えなかった。 画面のロゴはAOL（America Online）。「ピーガガガガ」はモデムの接続音。 A/S/LはAge（年齢）、Sex（性別）、Location（住んでいるところ）の略。当時の英語圏のチャットでおなじみの質問。 「ケムトレイル」は、飛行機雲の正体は誰かがこっそり空からまいている化学物質だ、という陰謀論。「はじめまして」の返事がいきなりこれなので、話しかけたほうも「やっぱいいや」。 写真の隅のAPODは、NASAが毎日1枚</description>
+    </item>
+    <item>
+      <title>「2030年、学術ジャーナルはどうなっているのか？」</title>
+      <link>https://www.sunmedia-community.com/post/academic-journals-2030</link>
+      <pubDate>2026/12/18 14:15</pubDate>
+      <description>2026年後半、（おそらくはAIの進化によって）言語の壁は急激に低くなったようだ。この時期を境に、米国や欧州に拠点を置くデジタル終活サービスやAI故人サービスの案内が、筆者の元に頻繁に届くようになった。いずれも日本語を含む複数の言語に対応している。 11種の言語版に対応するAI故人作成アプリ 「RightBack.ai」もその一つだ。欧州各地のデザイナーやエンジニアが設立したソフトウェア開発チーム、Rebordが開発したiPhone向けアプリで、会話できるAI故人を素早く生成できる。2026年12月時点の対応言語は、英語、フランス語、イタリア語、ドイツ語、ポルトガル語、スペイン語、フィリピノ語、日本語、韓国語、中国語（簡体字／繁体字）だ。 最大の特徴は、故人の正面写真1枚と10秒以上の音声データがあれば、1分程度で対話できるAI故人を作れることだ。アプリのインストールからAI故人の生成まで</description>
+    </item>
+    <item>
+      <title>攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/18/2000004079/</link>
+      <pubDate>2026/12/18 12:44</pubDate>
+      <description>ターミナルを Rex に移管したら最高すぎた！ ターミナルを Ghostty と Orca から Rex に移行した感想です。Ghostty のようなシンプルさ、フロントエンドとバックエンドの分離、スマホでの使い心地、API で自作したオーケストレーションについて書いています。 ashunar0.dev その記事の最後で、API を使ってオーケストレーションの仕組みを自作したって話をちょろっとしたんですが、今回はその続きです。 今回言いたいのは、Rex は、ただのターミナルじゃないんだぜ！ってことです。 Rex には API がたくさんあって、タブを立てる、画面を読む、タブの中で起きたことを受け取る、みたいなことが全部コマンドからできちゃいます。 で、Rex がたまたま自分にすごいフィットしたので、もっとどんどんやっちゃおう！ってなって、これを使っていろいろ作ってます。 ということで今回は</description>
+    </item>
+    <item>
+      <title>誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/18/2000004160/</link>
+      <pubDate>2026/12/18 09:23</pubDate>
+      <description>LayerX Fintech 事業部から三井物産デジタル・アセットマネジメント(以下、MDM)に出向している piroshi です。 今回は、AI エージェントの活用を進める AI Product 室の取り組みを、コーポレートシステム室がインフラ整備や統制の面からサポートした話です。ChatGPTから自前の MCP Server を介して社内システムにアクセスできるよう、Amazon Bedrock AgentCore を利用して共通基盤を整備しました。 ざっくりお伝えすると、Amazon Bedrock AgentCore Gateway を接続のための共通エンドポイントとして用意し、社内 IdP である Microsoft Entra ID での認証、ワークロード単位での MCP Server 分離、利用者ごとの OAuth 権限委任を組み合わせた構成です。 背景：AI エージェントを</description>
+    </item>
+    <item>
+      <title>Kibana 9.6のCustom Panelを試す！AIに指示を出して売上実績と目標を可視化 - Taste of Tech Topics</title>
+      <link>https://acro-engineer.hatenablog.com/entry/2026/12/18/120000</link>
+      <pubDate>2026/12/18 12:46</pubDate>
+      <description>農家が農産物を販売して売上と利益率を上げるための販路の一つにECがあります。自社で商品と価格を決めてユーザーに直接販売できるECでは、工夫次第で販売機会と売上規模を拡大することができます。 直接販売では、通常の農産物取引ではJA（農業協同組合）が行っている商品や産地のブランディングをはじめとするすべての販売活動を、生産者が自力で行う必要があります。そのため、成功させるにはブランドの確立が喫緊の課題となります。 農業EC運営において、自社のブランディングに有効な施策は以下の6つです。 ① 加工食品販売 ② 試食・試飲×ECサイトのPR ③ ギフト対応 ④ 問い合わせ窓口の設置 ⑤ SNS対応 ⑥ ふるさと納税との連携 この記事では、インターファクトリーでマーケティングを担当している筆者が、農業ECで自社のブランド力を高めるための施策に加え、自社ECサイトに必要な4つの機能について詳しく解説し</description>
+    </item>
+    <item>
+      <title>AI時代でも学び続ける｜すてぃお</title>
+      <link>https://note.com/suthio/n/n0d5f1fd7ea09</link>
+      <pubDate>2026/12/18 11:41</pubDate>
+      <description>この記事はGMOインターネットグループ Advent Calendar 2026 18日目の記事です。 GMOインターネットグループ株式会社の真次です。 普段はヒューマノイド（人型ロボット）のAIに関する研究開発に従事しており、その開発の様子はこちらのGMO AIRブログにてご覧いただけますので是非。 今日はその開発にて兼ねてより利用していたCursor、もといGrok Buildに関するお話です。 色んなモデルを組み合わせて使うことが珍しくなくなってきた今日、この子をどのように使っていくのが良さそうか、自分なりの暫定解を紹介します。 CursorがGrok Buildになった 11月30日、CursorがGrok Buildになっちゃいました。 12月7日からはSlackやGitHubで呼び出すときのメンションまで@Cursorから@Buildに変わっています。細かい経緯と更新内容は公式</description>
+    </item>
+    <item>
+      <title>2026年のローカルLLMまとめ - きしだのHatena</title>
+      <link>https://nowokay.hatenablog.com/entry/2026/12/18/030822</link>
+      <pubDate>2026/12/18 04:44</pubDate>
+      <description>メルカリ社内で開発運用しているAI Agent Platformの紹介スライド AIエージェントの実行基盤や戦略を各社が共有するイベントで発表された内容です。 https://mercari.connpass.com/event/411234/</description>
+    </item>
+    <item>
+      <title>「黒塗りしたから大丈夫」は間違い!? AI時代にPDFの機密情報の漏洩を防ぐひと手間【教えて！助けて!! Adobe先生】</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/adobetech/2164943.html</link>
+      <pubDate>2026/12/18 09:16</pubDate>
+      <description>JR西日本の倉坂昇治社長が産経新聞のインタビューに応じ、独自の画像解析ソリューション「mitococa（ミトコカ）」事業で、2030年度までに売上高10億円を目指す考えを明らかにした。目標達成に向け、既存の2製品に加え、生成人工知能（AI）を活用した新製品「ミトコカ　スー」を来年初旬にも市場投入する。 JR西日本グループは、今年度から30年度までの中期経営計画で、事業ポートフォリオの変革を掲げ、生活サービスとインフラソリューションなどの非鉄道分野で営業利益の約6割（1350億円）を稼ぐ目標を設定。倉坂氏は「鉄道分野も成長させた上で、培った技術やノウハウを生かして他の分野も伸ばしていく」と強調する。 そのインフラソリューション分野で期待するのが、画像認識AI技術を中核とするミトコカ事業だ。既存製品には、監視カメラ映像を現場の小型コンピューターで完結処理し、異常を即時検知する「ミトコカ　エッジ</description>
+    </item>
+    <item>
+      <title>【西川和久の不定期コラム】 1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2165716.html</link>
+      <pubDate>2026/12/18 07:15</pubDate>
+      <description>人工知能（AI）の普及と人口減少が進む日本では、人手不足よりも人材のミスマッチが深刻な課題となる。経済産業省の推計では、2040年に事務職が437万人余る一方で、AIやロボットの利活用を担う人材は339万人不足する見通しだ。人材は石油のようには備蓄できず、新たな世代の成長を待つ時間もない。国家が環境変化に適応するためには、働く大人のリスキリング（学び直し）やリカレント教育を通じて人材の流れを円滑にする必要がある。情報や資金、技術よりもはるかに遅い「人材の流れ」こそ、AI時代の国家競争力を左右する鍵になる。</description>
+    </item>
+    <item>
+      <title>淫夢KINGで学ぶ中国共産党の歴史｜TEN</title>
+      <link>https://note.com/tenfirefighter/n/na6f2aee38807</link>
+      <pubDate>2026/12/18 09:46</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/b40ce2cb5b9a51dab5e02027f8e5d1884a956b57/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2165%2F856%2FPC00008a.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘</title>
+      <link>https://gigazine.net/news/20261218-ai-miserable/</link>
+      <pubDate>2026/12/18 08:04</pubDate>
+      <description>米Anthropicは12月17日（現地時間）、外部サービスを通じて生成AI「Claude」を使う企業も、入力内容や回答をAnthropicに残さずに済む仕組みを公開ベータ版で提供し始めたと発表した。サービスの提供元と利用企業の双方が同社の条件を満たす必要がある。</description>
+    </item>
+    <item>
+      <title>Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/18/2000004168/</link>
+      <pubDate>2026/12/18 07:19</pubDate>
+      <description>Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来していた調査が、一度の質問で済むようになりました。 この記事では、Cloudflare の MCP サーバーの種類を整理したうえで、Claude への導入手順と実際の使用例を紹介します。 同じ MCP サーバーは ChatGPT からも、Cloudflare 公式のプラグインで使えます。こちらもあわせて紹介します。 EC-CUBE のショップを Cloudflare で護る設定については、EC-CUB</description>
+    </item>
+    <item>
+      <title>無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作</title>
+      <link>https://gigazine.net/news/20261218-opensky/</link>
+      <pubDate>2026/12/18 07:00</pubDate>
+      <description>デジタル庁は12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック」（DS-930）を公表しました。作業の多くをAIコーディングエージェントに担わせ、人間が成果を確認・判断する開発を「AI駆動開発」と定義し、行政機関の職員と受託事業者向けに考え方と具体的な手順をまとめています。 ガイドブックは基本方針として、セキュリティ・プライバシーと法令遵守を最優先とする「安全第一」、AIが作業を担っても検証結果と重要な事項は人間が確認し、最終判断と責任は人間が負う「人間中心」、AIを使っても政府システムとして求められる品質を保つ「品質志向」、知見を組織で蓄積・共有する「継続改善」の4つを掲げています。 ツールについては、Claude Code、Gemini CLI、Codex CLIを例に、Amazon Bedrock、Google CloudのVertex A</description>
+    </item>
+    <item>
+      <title>Mac Studio（96GBメモリ）で5つのローカルLLMを検証 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/technology/88859/</link>
+      <pubDate>2026/12/17 07:14</pubDate>
+      <description>総務省は生成AI（人工知能）向けデータセンターの火災を水で消火できるようにする検討に入る。現在はガスなどによる消火を義務づけている。AIの普及をにらみ、インフラの事故への備えを手厚くする。2027年4月以降に水をまくスプリンクラーの実証実験を計画する。有識者会議で海外事例の調査も進める。省令の改正などを視野に入れる。国内にある従来型のデータセンターは鉛蓄電池が主流だ。現在は精密機器の保護や、</description>
+    </item>
+    <item>
+      <title>豪・NZの農業テック、世界を耕す　IoT・ロボット駆使し省人化 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGM140PZ0U6A211C2000000/</link>
+      <pubDate>2026/12/17 12:49</pubDate>
+      <description>Googleが日本時間の2026年12月17日に、サイバーセキュリティに特化したAIモデル「Gemini Titanium」を発表しました。Gemini Titaniumはソフトウェアの脆弱(ぜいじゃく)性の発見や修正などに優れており、競合AIモデルを上回る性能を複数のベンチマークで記録したほか、Google Chromeの基盤から140件の未知の脆弱性を発見しています。 Introducing Gemini Titanium for frontier cyber defense https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Gemini Titanium is our new frontier cybersecu</description>
+    </item>
+    <item>
+      <title>政府 データセンターの円滑な整備に向け行動計画を公表 | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261217de93318</link>
+      <pubDate>2026/12/17 19:56</pubDate>
+      <description>この記事は e2e Advent Calendar 2026 の17日目の記事です。 開発本部でQA組織とデザイン組織のマネージャーをやっている磯野です。 AI にアプリの実装を頼むとき、テストコードも一緒に書いてもらう。画面の変更でテストが壊れたら、その修正も AI に頼む。そこまでできるなら、今使っている Playwright で十分ではないでしょうか。 2026年10月に公開されたオープンソースの E2E テストフレームワーク「e2e」を調べていて、私が最初に引っかかったのはこの点でした。e2e はテストの実行中にも AI に画面を見せて操作手順を決められますが、あえて新しいフレームワークを選ぶだけの理由があるのか。逆に、どんなケースなら選ばなくていいのか。 まだ私のチームでは e2e を使っていません。この記事は、導入するかを考えるために調べたことのまとめです。同じように「試す価値</description>
+    </item>
+    <item>
+      <title>「Google Chrome」に搭載されている「Gemini」のスキル機能に3つの新機能／スキルへの参照ファイル追加やチャットでのスキル作成、スキル自動適用が可能に</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2165713.html</link>
+      <pubDate>2026/12/17 19:34</pubDate>
+      <description>素数の謎を解くのに必要な電線の長さ　正三角形の３つの頂点に、それぞれコンピュータが置かれているとします。この３台のコンピュータで同じ情報を共有するためには、どれだけの長さの通信回線が必要でしょうか。 正三角形の一辺の長さを1とします。二辺を使って３台を接続すれば、回線の総延長は2になります。真ん中に中継点を設けて、そこから３つの頂点に回線を延ばせば、総延長は3の平方根、すなわち約1.732になります。 それでは、情報の表現方法そのものを工夫すれば、もっと少ない通信資源で目的を達成できるでしょうか。いかにも情報通信工学の試験に出てきそうな問題です。 ところが、この問題とよく似た数学的な考察が、あのリーマン予想を証明するために使われました。 2026年12月、OpenAIは、AIによって得られた一連の数学の研究成果を公開しました。そのなかに、算術テンソル幾何学という名前の論文があります。 英語</description>
+    </item>
+    <item>
+      <title>使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場</title>
+      <link>https://gigazine.net/news/20261217-hermes-agent-mobile-app/</link>
+      <pubDate>2026/12/17 18:31</pubDate>
+      <description>Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のように、coding agent を組み込んだ GUI のアプリがいくつも出てきている。エージェントとの会話や差分、worktree がアプリの画面に並んでいて、エージェントを動かすこと自体がアプリの機能になっている。 Rex はそういうものではない。Claude Code も Codex も、ほかのコマンドと同じくターミナルの中で動くプログラムの1つで、Rex</description>
+    </item>
+    <item>
+      <title>Advancing frontier cyber defense with Gemini Titanium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
+      <pubDate>2026/12/17 07:20</pubDate>
+      <description>特許庁は特許権や商標権を持つ個人の住所を非開示とする方向で検討する。2028年にも始める。現在は特許の内容などを掲載する特許公報で、住所情報を一切省略せず記載している。市や区など基礎自治体までの記載に改め、個人情報の転用や拡散リスクに対応する。産業構造審議会（経済産業相の諮問機関）の特許制度小委員会で議論している。近く方向性をまとめる。適用は28年1月以降となる見通しだ。特許権など権利者本人</description>
+    </item>
+    <item>
+      <title>⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀 - Qiita</title>
+      <link>https://qiita.com/aktsmm/items/3e3ae684c67fb701a778</link>
+      <pubDate>2026/12/17 15:36</pubDate>
+      <description>NVIDIAがAIモデルやAIエージェントがタスクに失敗した原因を自動分析することができるオープンソースツールキット「AutoFA」の研究プレビュー版を公開しました。 AutoFA: Towards Targeted AI Improvement https://huggingface.co/blog/nvidia/autofa Your agent failed an eval. Where did it go wrong? 👀 AutoFA is an open-source research preview from @NVIDIA that analyzes agent traces, surfaces recurring failure patterns, and turns them into checks you can rerun after a fix. Try it:</description>
+    </item>
+    <item>
+      <title>AdobeがPhotoshopやLightroomの生成AI機能を一括で無効化できる設定を追加</title>
+      <link>https://gigazine.net/news/20261217-adobe-generative-ai/</link>
+      <pubDate>2026/12/17 13:33</pubDate>
+      <description>中のキャラクターをリアルタイムで動かせる世界を生成するAI「HappyOyster 1.5」がリリースされました。前モデルに比べて映像品質と動きの自然さが向上しているとのことです。 ​‬﻿⁢​⁢⁡⁡‍⁡​⁢‌⁢‬‍‍‌​⁢‍‌‬﻿‌‍﻿﻿﻿‌⁢​⁢‬⁡﻿⁣‬⁣⁣‍⁢​‬‍‌﻿‬‬⁣​⁡⁣‬‍‌﻿﻿⁡‍﻿⁢⁣‌‬﻿⁢‍‌⁡Introducing HappyOyster 1.5 https://alidocs.dingtalk.com/i/nodes/Y1OQX0akWmzdBowLFN4YGlK6VGlDd3mE 「HappyOyster」は2026年6月にAlibabaが公開したAIです。テキストや画像を参照して動画を生成可能で、映像中に描写されたキャラクターを実際に動かしたり、3Dゲームのようにカメラ(視点)を操作したりできるのが特徴です。 ゲームみたいに移動可能な世界をリアルタイム生成</description>
+    </item>
+    <item>
+      <title>AI駆動開発実践ガイドブック</title>
+      <link>https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf</link>
+      <pubDate>2026/12/17 15:08</pubDate>
+      <description>Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を現地時間の2026年12月16日にリリースしました。どちらもAIエージェントのMuseに指示して使用可能なほか、API経由でも実行できます。 Introducing Muse Video 2 and Muse Image 2 https://research.meta.ai/blog/muse-video2-and-image2 Introducing Muse Video 2 and Muse Image 2, our most capable media models yet, built to take creation from initial ideas to complete films. Designed to work together across the full creati</description>
+    </item>
+    <item>
+      <title>Rethinking Claude Code best practices / claude.dev Blog</title>
+      <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+      <pubDate>2026/12/17 10:34</pubDate>
+      <description>AIのパフォーマンスを評価する企業Intelligenceが、OpenAIやAnthropicなど各社のAIモデルを使って「スマートフォンのロック解除時の映像を見せてパスコードを推測させる」という実験を行いました。その結果が報告されています。 OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam | Tom&amp;#39;s Hardware https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-ast</description>
+    </item>
+    <item>
+      <title>大企業を襲う「AI疲れ」　生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html</link>
+      <pubDate>2026/12/17 14:18</pubDate>
+      <description>AI の前と後 5,000 10,000 15,000 2020 年 2021 年 2022 年 2023 年 2024 年 2025 年 2026 年 月平均 2,363 件 月平均 14,244 件 公開された脆弱性（件／月） 37 種類に分類 Broken Authentication Missing / Incorrect Authorization IDOR Mass Assignment Confused Deputy（SSRF 以外） SQL Injection NoSQL / LDAP などの Injection OS Command Injection Code / Template Injection CRLF / Log / CSV Injection XSS CSRF Open Redirect SSRF HTTP Request Smuggling Path Tr</description>
+    </item>
+    <item>
+      <title>ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能</title>
+      <link>https://gigazine.net/news/20261217-comfy-tatami/</link>
+      <pubDate>2026/12/17 13:07</pubDate>
+      <description>GeForce RTX 4090を2基搭載した「AI給湯器」発表。お湯を沸かしつつお金も稼げる“ハイエンドモデル”、月額レンタル料は約13万円 Superheatは、AIの推論処理に伴う排熱を利用した給湯器「Superheat I2C」を発表した。NVIDIAのハイエンドGPU「GeForce RTX 4090」が2基搭載されており、演算能力を活かしつつ、排熱で水を温めるのだという。 給湯器メーカーのSuperheatはこのたび、AIの推論処理に伴う排熱を利用した給湯器「Superheat I2C」を発表した。同製品の試作機にはNVIDIAのハイエンドGPU「GeForce RTX 4090」が2基搭載されているという。海外メディアVideoCardzなどが報じている。 GeForce RTX 4090は、NVIDIAが2022年10月に発売したGeForce RTX 40シリーズの最上位</description>
+    </item>
+    <item>
+      <title>Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004104/</link>
+      <pubDate>2026/12/17 09:11</pubDate>
+      <description>こんにちは！ CAMPFIREで情シス（コーポレートエンジニア）を務めております、いたがきと申します！ この記事はCAMPFIRE Advent Calendar 2026の16日目の記事です。 今回はセキュリティに関するお話です。 はじめにここ数年で、サイバー攻撃をめぐる状況は大きく変わりました。 CrowdStrikeが公開している「2026 Global Threat Report」によると、攻撃者が最初の侵入から内部での横展開に移るまでの平均時間（ブレイクアウトタイム）は29分まで短くなり、最速のケースでは27秒だったと報告されています。 早い。あまりにも早すぎますね。 こうした状況では、人間が一件ずつセキュリティアラートを開いて確認して、調査をして…という従来型の手法のままだと、対応スピードが攻撃の速さに追いつかなくなるおそれがあります。 そこで私たちは、セキュリティにまつわるオ</description>
+    </item>
+    <item>
+      <title>自分の記憶や思考をMuseに！TwilogMCPならMuseが勝手にあなたのXポストを見るようになる｜Togetter（トゥギャッター ）</title>
+      <link>https://note.com/togetter/n/nb1661dd4647a</link>
+      <pubDate>2026/12/17 01:15</pubDate>
+      <description>米Googleは12月16日（現地時間）、サイバーセキュリティに特化した新たなフロンティアAIモデル「Gemini Titanium」（チタニウム）を発表した。AIを悪用したサイバー攻撃が増加する中、重大な脆弱性の発見から検証、修正までを迅速化し、防御側の能力を高めることを目的とする。Google社内の一部のチームや、厳格な審査を通過したサイバー防御組織への提供を開始した。 Googleは9月以降、「Gemini 4 Argon」「Gemini 4 Carbon」「Gemini 4 Hydrogen」と、元素名を冠した汎用AIモデルを相次いで発表してきた。Titaniumはこれらとは異なり、汎用モデルとして安全に提供できる範囲を超えた高度なサイバーセキュリティ能力を備える専用モデルだ。 脆弱性の発見、悪用可能性の検証、侵入テスト、修正パッチの生成に加え、従来のGeminiモデルには専用の訓</description>
+    </item>
+    <item>
+      <title>国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている</title>
+      <link>https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/</link>
+      <pubDate>2026/12/16 22:16</pubDate>
+      <description>2026 年 12 月 14 日（UTC）、Redis の開発者 2 人の GitHub アカウントが何者かに悪用され、同社の CI/CD（GitHub Actions）に対する攻撃が発生しました。 12 月 16 日には Redis 社からも公式のインシデント報告が公開され、社内リポジトリにおいても悪性ワークフローの実行が確認され、一部のクレデンシャルが露出したと報告されています。 現時点で Redis パッケージやコンテナイメージの改ざんは確認されていません。しかし同社報告の中でも、一部調査は未完とされており（2026年12月17日 03:00現在）、今後のビルドや公開への影響に備える必要があります。 なお、その攻撃手法自体はオーソドックスであるものの、2026年前半の攻撃に比べては「こなれ感」があるものでした。また、ARTEX等の攻撃用AIエージェントフレームワークが用いられていた可</description>
+    </item>
   </channel>
 </rss>
