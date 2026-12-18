@@ -284482,5 +284482,68 @@ June 6, 2026</description>
       <pubDate>2026/12/16 20:06</pubDate>
       <description>ホームプレスルームAIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します 公開日：2026年12月17日 デジタル庁は、AIを活用して政府情報システムを開発するための実践的な指針として、「AI駆動開発実践ガイドブック」（DS-930）を、デジタル社会推進標準ガイドライン群の一つとして公表します。AIに開発作業の多くを担わせ、判断と責任は人間が負うという考え方のもと、行政機関の職員と受託事業者がAIを安全かつ効果的に活用するための考え方と方法をまとめたもので、どなたでもご覧いただけます。 1. 背景AI技術の急速な進展に伴い、作業を計画し、要件定義書、設計書の作成、プログラムの作成・修正・テストまで行うことができる「AIコーディングエージェント」の利用が広がって</description>
     </item>
+    <item>
+      <title>AIで大きく変わった開発プロセスを1年分振り返り、AIが力を発揮できる環境の整え方を考えてみる - ぐるなびをちょっと良くするエンジニアブログ</title>
+      <link>https://developers.gnavi.co.jp/entry/ai-dev-process-retrospective-2026</link>
+      <pubDate>2026/12/18 13:09</pubDate>
+      <description>こんにちは、ノムラです。 この記事は、Elastic Stack (Elasticsearch) Advent Calendar 2026の18日目の記事です。 今回は、Kibana 9.6で新しく追加されたCustom Panelを使い、AIとの対話で、以前作成したECサイトの売上ダッシュボードをよりリッチなものにしてみます。 はじめに 1. Kibana 9.6のCustom Panelとは 2. 検証環境と利用データ 3. Agent BuilderでCustom Panelを作成する 4. 完成したダッシュボードを確認する 5. 補足：ES|QLで実績と目標を結び付ける まとめ はじめに 以前の記事では、Elastic DashBuilder MCP Appを使い、自然言語でECサイトの売上ダッシュボードを作成しました。 acro-engineer.hatenablog.com 総</description>
+    </item>
+    <item>
+      <title>脆弱性の探し方 - 株式会社ヘンリー エンジニアブログ</title>
+      <link>https://dev.henry.jp/entry/2026/12/18/102144</link>
+      <pubDate>2026/12/18 10:55</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/255526550e82f94cc2b649db1006dae896b88901/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2164%2F943%2F00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>金曜17時の「ちょっといいですか？」から考える、「いつかやる」がない組織 ― EMがAIで現場に戻ってみた話 - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261218</link>
+      <pubDate>2026/12/18 10:49</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/4f23bd8837807f09a943e089542590b62dcae1c4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2165%2F716%2FC00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>【特集】 SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html</link>
+      <pubDate>2026/12/18 09:50</pubDate>
+      <description>AIは人間の作業を効率化したり、さまざまな数学の難問を解決したりと、大きな成果をもたらしています。一方で、AIは多くの人々を不幸にしているとして、現在のAIの方向性が効果的な問題解決に関する数十年にわたる研究をいかに損なっているかをサンフランシスコ大学応用データ倫理センター創設者のレイチェル・トーマス氏が解説しています。 AI Undermines Decades of Research on Human Happiness – fast.ai https://www.fast.ai/posts/2026-12-15-ai-miserable/ トーマス氏は2026年12月に開催された「ニューラル情報処理システム会議(NeurIPS)」で実施した基調講演に基づいて、AIと問題解決に関する2部構成のエッセイを公開しています。第1部では、AIが「問題を解決すること」に最適化されている一方で、ほ</description>
+    </item>
+    <item>
+      <title>Claudeの入出力をAnthropicに残さない「ゼロデータ保持」　外部サービスにも対象拡大</title>
+      <link>https://japan.cnet.com/article/35256564/</link>
+      <pubDate>2026/12/18 07:46</pubDate>
+      <description>米Anthropicは12月17日（現地時間）、AIアシスタント「Claude」のデスクトップアプリに、声で文章を入力、編集できる新機能「クイック入力」（英語名は「quick write」）をβ版として追加したと発表した。PCで使っているほぼ全てのアプリやWebサイトが対象で、無料プランでも利用できる。スマートフォンアプリには、言語の異なる2人の会話を音声で通訳するリアルタイム翻訳のβ版も加わった。 クイック入力が使えるのは、個人向けのFree、Pro、Max、Ultraの各プラン。法人向けのTeamとEnterpriseは未対応だ。追加料金についての記載はないが、Claudeへの依頼や、Claudeが整えた音声入力はプランの利用枠を消費する。 声で他のアプリに入力、返信の下書きも 利用にはバージョン19.28495.0以降のデスクトップアプリが必要で、macOS 14以降、Windows</description>
+    </item>
+    <item>
+      <title>Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる</title>
+      <link>https://zenn.dev/nanasess/articles/cloudflare-mcp-claude</link>
+      <pubDate>2026/12/18 01:29</pubDate>
+      <description>OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。 GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · GitHub https://github.com/saadkam</description>
+    </item>
+    <item>
+      <title>Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見</title>
+      <link>https://gigazine.net/news/20261217-google-gemini-titanium/</link>
+      <pubDate>2026/12/17 17:44</pubDate>
+      <description>全国でデータセンターの建設が相次ぐなか、政府は周辺住民の理解も得て円滑に整備を進めていくための新たな行動計画をまとめ、公表しました。懸念の声が上がる騒音に関しては、データセンターの一部が騒音の規制対象…</description>
+    </item>
+    <item>
+      <title>e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono</title>
+      <link>https://note.com/hideaki_isono/n/n1ac7f7496349</link>
+      <pubDate>2026/12/17 12:29</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/2960f755389e5baa1fad8e9550cb42377fbc2033/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2165%2F713%2Fchrome.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Google、「Gemini」がMacを操作して仕事してくれる機能　日本の無料ユーザーにも提供</title>
+      <link>https://japan.cnet.com/article/35256408/</link>
+      <pubDate>2026/12/16 06:03</pubDate>
+      <description>OpenAIのサム・アルトマンCEOによる「人類は高性能AIがどれだけ賢くなれるか決める必要がある」という発表に続いて、アライメント担当責任者のカイ・チェン氏が「超知能の時代における人間の理解の維持」という記事を発表しました。 Preserving human understanding in the age of superintelligence | OpenAI https://openai.com/index/preserving-human-understanding/ 超知能の時代における人間の理解の維持 | OpenAI https://openai.com/ja-JP/index/preserving-human-understanding/ チェン氏は「AIが科学的発見や物質的繁栄の時代を広く切り開く」という言説を「AIがもたらす恩恵の1つにすぎない」とした上で、AIの能</description>
+    </item>
   </channel>
 </rss>
