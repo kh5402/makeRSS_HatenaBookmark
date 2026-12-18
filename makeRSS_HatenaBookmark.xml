@@ -284716,5 +284716,83 @@ June 6, 2026</description>
       <pubDate>2026/12/16 22:16</pubDate>
       <description>2026 年 12 月 14 日（UTC）、Redis の開発者 2 人の GitHub アカウントが何者かに悪用され、同社の CI/CD（GitHub Actions）に対する攻撃が発生しました。 12 月 16 日には Redis 社からも公式のインシデント報告が公開され、社内リポジトリにおいても悪性ワークフローの実行が確認され、一部のクレデンシャルが露出したと報告されています。 現時点で Redis パッケージやコンテナイメージの改ざんは確認されていません。しかし同社報告の中でも、一部調査は未完とされており（2026年12月17日 03:00現在）、今後のビルドや公開への影響に備える必要があります。 なお、その攻撃手法自体はオーソドックスであるものの、2026年前半の攻撃に比べては「こなれ感」があるものでした。また、ARTEX等の攻撃用AIエージェントフレームワークが用いられていた可</description>
     </item>
+    <item>
+      <title>2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261218-485974/</link>
+      <pubDate>2026/12/18 22:44</pubDate>
+      <description>はじめに こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるために自分がやっていることをまとめました。 情報は直接読まず、AIをプロキシにする まずベースにあるのは、生成された情報を自分の目で直接読まないという方針です。 最初は自分も、AIが出力したドキュメントやコード、調査結果を直接読んでいました。ただ、そのまま読んでも99.9%くらい頭に入ってきません。前提情報が抜け</description>
+    </item>
+    <item>
+      <title>AIツールをガンガン使って研究する（2026年版） - 実践的倫理学</title>
+      <link>https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407</link>
+      <pubDate>2026/12/18 09:55</pubDate>
+      <description>この記事は、私用のMacを使って個人的に行った検証をもとにしています。業務で私用のMacを使うことはありません。 記事中の検証結果や考察は個人の見解であり、所属する会社を代表するものではありません。 はじめに 先日、私用のMacBook Proを買い替えました。 M1世代から買い替えを我慢して待っていたOLEDモデルが出たので、ローカルLLMも試せるようメモリを多めにして購入しました。 この記事では、ローカルLLMを使ったコーディングエージェントがどこまで実用的に使えるのか、普段自分が使っているクラウドのエージェントと比べてみた結果を紹介します。 なお、結果は要件定義の内容や課題、マシンの構成によって変わると思われるので、一例として見ていただければ幸いです。 ローカルLLMを使うメリット ローカルLLMは、手元のマシン上でモデルを動かします。一般に、クラウドのAPIを使う場合と比べて、次の</description>
+    </item>
+    <item>
+      <title>「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと　AI音声「Kata」は“割と使える”が、設定のハードルは高い</title>
+      <link>https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html</link>
+      <pubDate>2026/12/18 16:56</pubDate>
+      <description>国内大手が出資するAI企業Noetraは12月18日、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。非商用・国内限定で無償提供する。 「Noetra-110B」と「Noetra-226B-A20B」という2種類のLLMを開発した。Noetra-110Bは、1100億パラメーターのモデル。日本の文化や知識に関する理解、日本語の指示に従う性能、安全性などに強みを持つという。 Noetra-226B-A20Bは、2260億パラメーターのモデル。入力内容に応じてモデルの一部だけを動かし、処理効率を高める仕組み「MoE」を採用した。ベンチマークの総合スコアでは、同サイズ帯の米OpenAIのAIモデル「gpt-oss-120b」や、中国Alibaba Cloudの「Qwen3-235B-A22B-Thinking</description>
+    </item>
+    <item>
+      <title>1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を</title>
+      <link>https://ascii.jp/elem/000/004/462/4462158/</link>
+      <pubDate>2026/12/18 16:42</pubDate>
+      <description>年末年始こそ「振り返り」 目前の課題解決、緊急の障害対応など、IT部門の日常は非常に多忙。そうした中で、「中長期的な視点を持とう」「攻めと守りを両立せよ」「ビジネスに貢献せよ」「漏えいしていないのか」などと言われても、なかなか難しいものです。それならば、せめて年末年始の間だけでも今年の振り返りをしてみてはいかがでしょうか。ここでは、この冬にもう一度読みたい「ヒットニュース」をピックアップ。働いている人もそうでない人も、温かい飲み物片手に追えていなかった情報を見返してみてはいかがでしょうか。 初出：2026年07月23日　文中の記述は掲載当時のママ Google Cloudは2026年6月12日（米国時間）、大規模言語モデル（LLM）を活用するAIエージェントが必要とするナレッジを表現するためのオープンフォーマット「Open Knowledge Format」（OKF）のバージョン0.1を公</description>
+    </item>
+    <item>
+      <title>xkcd ♯3338「ネットの友だち」日本語版（注釈付き）</title>
+      <link>https://kdmsnr.com/2026/12/18/index</link>
+      <pubDate>2026/12/18 14:48</pubDate>
+      <description>米国Society for Scholarly Publishing（SSP）New Directions in Scholarly Publishing “What is a Journal in 2030？” より 文責：株式会社サンメディア　山下 幸侍 先日2026年9月15日、米国Society for Scholarly Publishing（SSP）がMITで開催した「2026 New Directions in Scholarly Publishing」にオンライン参加しました。　AI、研究公正、編集・査読、そして学術出版の将来について、世界の学術出版・研究情報に携わる専門家が議論するフォーラムです。 Editorial Judgment in the Age of AIより その中でも特に興味深かったのが、“Editorial Judgment in the Age of</description>
+    </item>
+    <item>
+      <title>日本は日常の延長、欧米は「区切り」　約1分でAI故人を生成できる「RightBack.ai」で日本語版だけに見られる“ある傾向”とは？</title>
+      <link>https://www.itmedia.co.jp/pcuser/articles/2612/18/news071.html</link>
+      <pubDate>2026/12/18 12:03</pubDate>
+      <description>2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2</description>
+    </item>
+    <item>
+      <title>Rex はただのターミナルにあらず！AI をオーケストレーションして並列開発しよう | ashunar0</title>
+      <link>https://ashunar0.dev/posts/rex-api/</link>
+      <pubDate>2026/12/18 12:39</pubDate>
+      <description>AIの話題が大手メディアでも取り上げられるようになったのは、2022年12月ごろの話である。もう4年が経過したわけだが、今年は特にAIに振り回された1年といえるのではないだろうか。職場で導入され、恩恵を受けているという人も多いだろうが、各個人が直接的な被害を受けたという点では、今年9月ごろから始まった一連の情報漏えい事件が思い当たる。とくに「タイムズカー」の免許証情報の漏えいは、集団訴訟にまで発展するといった動きを見せている。 今回は今年1年、話題になったことや筆者がトライしたことなどを中心に、AIの利用範囲や立ち位置はどのように変化したのかを、カテゴリー別に振り返ってみたい。 変わる日本語入力のカタチ これは個人的な取り組みだが、2024年5月に『そろそろ「日本語入力」にもAIパワーを注入してみないか？』という記事を書いた。当時AIの中心は生成AIだったが、その加速度的な進化に比べれば、</description>
+    </item>
+    <item>
+      <title>AIエージェントを全社で活用するために- Amazon Bedrock AgentCore による共通基盤の整備 - LayerX エンジニアブログ</title>
+      <link>https://tech.layerx.co.jp/entry/agentcore-mcp-platform</link>
+      <pubDate>2026/12/17 15:46</pubDate>
+      <description>こんにちは。Restaurant Platform Devグループの高岡です。 昨年のこの時期はウエディング検索システムのリニューアルプロジェクトに取り組んでいました。あれから1年、現在は同システムの運用を続けつつ、社内向けの店舗運用業務を効率化するシステムの開発をメインに担当しています。 この1年間で、私自身の開発スタイルやチームの進め方は大きく変わりました。 本記事では去年と今年で開発がどう変わったのかを振り返ります。そのうえで変化を支えるためにチームで重ねてきた工夫と、AIが力を発揮できる環境を整えるうえで見えてきた課題をまとめます。 先に結論を書くと、1年やってみて一番効果があったのはアーキテクチャをベストプラクティスに沿って整えておくことでした。AIはリポジトリにある既存のコードを真似して書くので、整った構成そのものがAIへの一番強い指示になります。 1. 去年と今年で開発はどう</description>
+    </item>
+    <item>
+      <title>8文字で読む遺伝暗号とは…？クロードが「生物学の仮説」を大量に見つけてきた件 | ギズモード・ジャパン</title>
+      <link>https://www.gizmodo.jp/article/2612-claude-biology-hypotheses/</link>
+      <pubDate>2026/12/18 10:36</pubDate>
+      <description>こんにちは、ノムラです。 この記事は、Elastic Stack (Elasticsearch) Advent Calendar 2026の18日目の記事です。 今回は、Kibana 9.6で新しく追加されたCustom Panelを使い、AIとの対話で、以前作成したECサイトの売上ダッシュボードをよりリッチなものにしてみます。 はじめに 1. Kibana 9.6のCustom Panelとは 2. 検証環境と利用データ 3. Agent BuilderでCustom Panelを作成する 4. 完成したダッシュボードを確認する 5. 補足：ES|QLで実績と目標を結び付ける まとめ はじめに 以前の記事では、Elastic DashBuilder MCP Appを使い、自然言語でECサイトの売上ダッシュボードを作成しました。 acro-engineer.hatenablog.com 総</description>
+    </item>
+    <item>
+      <title>事務職437万人余剰、AI人材339万人不足　人手不足より深刻な人材ミスマッチ</title>
+      <link>https://business.nikkei.com/atcl/gen/19/00800/120700057/</link>
+      <pubDate>2026/12/18 00:09</pubDate>
+      <description>はじめにこのNoteの元ネタはイキスギ日中友好さん（@yanikikanemoto）の「MAO ZEDONG｜【毛沢東×INMU KING】」です。 https://www.youtube.com/watch?v=XZZjrf4JA5M MAO ZEDONG(繁体字訳、解説付き） この動画の出来があまりに素晴らしかったので、動画の揶揄がどのような歴史背景につながっているのかを、ざっくりと解説してみようと思います。 太字の記述は、動画の描写を指しているので参考に。 毛沢東、登場車で到着した毛沢東のドアを開けているのは周恩来さんですね。 力強く家のドアを開けると朱徳さん、彭徳懐さんの二人が待っています。 ここで、この動画が示す時代背景を、少し動画を先読みして考えてみます。この後、家に入っていく毛沢東が、孫文とハイタッチするシーンがありますが、ここで字幕では「遵義」という単語が出てきます。 これ</description>
+    </item>
+    <item>
+      <title>AIデータセンター、水での消火を容認へ　総務省が検討 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUA2913D0Z21C26A0000000/</link>
+      <pubDate>2026/12/17 23:35</pubDate>
+      <description>【シドニー=今橋瑠璃華】オーストラリアやニュージーランド（NZ）の農業テック企業が海外市場に販路を広げている。農業の現場では人手不足に加え、飼肥料・資材価格の高騰が収益を圧迫する。モノをインターネットにつなげる「IoT」やロボット、画像認識技術を使い、省人化を後押しする。牛の行動、GPSで管理NZ最大の都市オークランド。農業テック企業ホルターの本社内では、巨大スクリーンに農場の地図が広がり、</description>
+    </item>
+    <item>
+      <title>数論的テンソル幾何 - Wikipedia</title>
+      <link>https://ja.wikipedia.org/wiki/%E6%95%B0%E8%AB%96%E7%9A%84%E3%83%86%E3%83%B3%E3%82%BD%E3%83%AB%E5%B9%BE%E4%BD%95</link>
+      <pubDate>2026/12/16 23:05</pubDate>
+      <description>Googleは、「Gemini」においてメール閲覧やスケジュール管理、商品購入、さらには日常の雑用までこなす新しい無料のAIエージェントの提供を開始した。このエージェントは、米国ユーザーを対象に「Android」「iOS」「MacOS」「Windows」およびウェブ向けに順次展開されているが、利用制限が設けられている。 今回のアップグレードは専用のタブに配置され、「Googleドキュメント」「Googleスプレッドシート」「Googleカレンダー」「Gmail」と連携できる。これにより、これまでのように独立したチャットのやり取り（過去のチャットにも引き続きいつでもアクセス可能だ）にとどまらず、1日を通じてユーザーに寄り添い、予定の変化に応じて即座に調整を行う1つのつながった対話へとGeminiを進化させる。 新しいGeminiエージェントができること 例えば、従来の「近くの配管工事会社を3</description>
+    </item>
+    <item>
+      <title>メタは本の背表紙を切り落とし、数百万冊をスキャンしてAIに学習させていた。著者に対価を払わない「プロジェクト・ベラム」の内幕 | Business Insider Japan</title>
+      <link>https://www.businessinsider.jp/article/2612-meta-project-vellum-ai-training-books-without-paying-authors/</link>
+      <pubDate>2026/12/16 19:46</pubDate>
+      <description>米Googleは12月16日（現地時間）、リアルタイム音声・映像対話モデル「Gemini Live 1」と「Gemini Live Duplex 1」を発表した。いずれも12月2日に発表した「Gemini 4 Live」をベースに改良したモデルだ。特にGemini Live Duplex 1は、ユーザーの話を聞き、カメラや画面共有の映像を理解しながら、同時に話すことができる同社初の全二重（フルデュプレックス）モデルとなる。 従来の音声対話AIは、応答速度が向上しても、基本的にはユーザーとAIが交互に話す仕組みだった。AIが話している途中でユーザーが相づちを打つと、AIが話を中断してしまうこともあった。 Gemini Live Duplex 1では、ユーザーが話している最中にAIが相づちを打ったり、笑ったりする他、AIの発話中にユーザーが相づちを打っても会話を継続できる。ユーザーの発言に誤り</description>
+    </item>
   </channel>
 </rss>
