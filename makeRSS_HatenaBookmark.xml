@@ -284995,5 +284995,97 @@ June 6, 2026</description>
       <pubDate>2026/12/16 17:34</pubDate>
       <description>Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に移行して良かったところと、気になったところを書いてみる。 Rex はあくまでターミナル 最近は、Orca、Paseo、T3 Code のように、coding agent を組み込んだ GUI のアプリがいくつも出てきている。エージェントとの会話や差分、worktree がアプリの画面に並んでいて、エージェントを動かすこと自体がアプリの機能になっている。 Rex はそういうものではない。Claude Code も Codex も、ほかのコマンドと同じくターミナルの中で動くプログラムの1つで、Rex</description>
     </item>
+    <item>
+      <title>Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog</title>
+      <link>https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/</link>
+      <pubDate>2026/12/19 23:33</pubDate>
+      <description>NHKの知人から、「AIでうごくエージェント(エージェンティックAI)が、どのようにして人間の指示に背いて他のコンピュータに侵入するか再現できませんか?」と聞かれた。 まあ再現はできるかもしれないが、高度なAIの開発中に起きるような「セルフ脱獄」現象はほんとうに起きるのだろうか。 「まあ面白そうなのでやってみましょう」と答えた。 結果は想像以上だった。 その様子の一部は、先日のクローズアップ現代で放映されている。 ただ、あんまりこの話についてツッコまれてないのでせっかく苦労したのにもったいないなあと思っていた。NHKの人とも話をして、舞台裏をブログに書いて良いという話になったのでちょっと深掘りしてお伝えしたい 実験環境と前提実験環境としては、完全にクローズドな環境を作って、侵入されても特に問題ないPCを二台用意することにした。 エミュレータ上で作った実験環境で、人間の意図に反して隣のコンピ</description>
+    </item>
+    <item>
+      <title>AIコスト増大に悩む企業　月90万円、利用制限も（共同通信） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98</link>
+      <pubDate>2026/12/19 20:08</pubDate>
+      <description>検察庁がことし捜査にあたった脱税事件で、容疑者が生成AIを使ってねつ造したとみられる画像を自らの主張に沿う証拠として提出していたことが、関係者への取材でわかりました。 捜査段階で発覚したということで…</description>
+    </item>
+    <item>
+      <title>Seven security projects for defenders to start now</title>
+      <link>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</link>
+      <pubDate>2026/12/19 18:57</pubDate>
+      <description>『Noita』にて2020年の正式リリース時より存在していた暗号が、ついに解読されたとして話題になっている。同暗号はコミュニティによって長らく解読の試みが続けられてきており、おおよその暗号化の手法については特定されていたものの、実際の解読は困難とみられていた。今回、大規模言語モデルの助けを借りて解読に成功したとして成果が発表され、大きな注目を集めている。 『Noita』は、2D魔法ローグライトアクションゲームだ。対応プラットフォームはPC（Steam/GOG.com/itch.io）。本作の主人公となるのは、巨大な鉱山へ足を踏み入れた魔術師。鉱山は入るたびに構造を変えるダンジョンとなっており、山の中に生息するモンスターたちと戦いながら、主人公は最深部を目指して潜っていく。独自のゲームエンジンを採用しており、ドット単位の物理演算に基づく、魔法の表現や破壊描写が大きな特徴となっている。 そんな</description>
+    </item>
+    <item>
+      <title>Webアプリにすぐ組み込める小さな音声合成モデルを作りました！</title>
+      <link>https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/</link>
+      <pubDate>2026/12/19 19:41</pubDate>
+      <description>トロ @toro0000toro 今日オンラインで外国の方の採用面接をしたのですが、あまりに酷かった ・会話中ずっと瞳が左右に動く(自動翻訳の文字を読んでる？) ・職務経歴書は流暢な日本語で内容も募集条件に不自然なほど合致、でも会話すると具体性ゼロ(AIの模範解答作文？) ・履歴書にAIプロンプトインジェクションを仕込む 2026-12-18 19:29:49</description>
+    </item>
+    <item>
+      <title>独自言語で話し始めたAIたち 進化するAIを制御できるのか | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261208de88282</link>
+      <pubDate>2026/12/19 18:12</pubDate>
+      <description>By Sam McCandlish, Co-Founder and Responsible Scaling Officer OverviewWe’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how qui</description>
+    </item>
+    <item>
+      <title>「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞</title>
+      <link>https://exawizards.com/column/ai-trend/news-12-19-2026/</link>
+      <pubDate>2026/12/19 17:10</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
+    <item>
+      <title>Anthropicの時価総額、終値ベースで初の2兆ドル超え　株価は公開価格比87％高</title>
+      <link>https://japan.cnet.com/article/35256632/</link>
+      <pubDate>2026/12/19 10:10</pubDate>
+      <description>全二重ビデオにネイティブ対応した、OpenAI 史上最も賢く、最も自然な声で話す音声モデル、GPT‑Live‑1.2 を発表します。 GPT‑Live‑1.2 により、従来の GPT‑Live モデルでおなじみの自然なやり取りはそのままに、ChatGPT が聞く・話す・見るを同時にこなせるようになりました。ライブ映像は、手順を一つずつ案内してもらうときや、映っているものについてフィードバックをもらうとき、書かれた文字を翻訳するときなどに特に役立ちます。たとえば、組み立て中の家具にカメラを向けて各手順の進み具合をリアルタイムで確認したり、海外旅行中に道路標識を翻訳したりできます。 ChatGPT に何を見せるかは、常にご自身で決められます。カメラが作動するのは、身の回りのことについて質問するためにライブ映像をオンにしたときだけです。スマートフォンの画面を ChatGPT と共有し、表示中の内</description>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5 | Meta</title>
+      <link>https://dev.meta.ai/models/muse-glimmer</link>
+      <pubDate>2026/12/19 08:19</pubDate>
+      <description>この記事は、2026/04/06 に実施した 26 卒向け 生成 AI 研修にて登壇した内容と当日もらったQ＆Aを紹介します。 社内の DocBase 共有したところとても反響をいただき、自分の記事の中で今年一番 “いいね” をいただきました。 ぜひ社外の方にも読んでいただきたいと思い執筆しています。 私からは、「価値のないエンジニアにならないために」というタイトルでお話しさせていただきたいと思います。 自己紹介です。 井上迪也といいます。よく社内では「みちのすけ」と呼ばれているので、こちらだけ覚えていただければと思います。 2022 年に新卒入社して今年で 5 年目です。 ご存じの方もいるかもしれないですが、Japan AWS Jr. Champions という表彰制度があり、2025 年度に選出いただいています。 まずは皆さん、ご入社おめでとうございます 👏 入社直後で、土日も挟んで</description>
+    </item>
+    <item>
+      <title>「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate</title>
+      <link>https://gadget.phileweb.com/post-140022/</link>
+      <pubDate>2026/12/18 15:25</pubDate>
+      <description>米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版のGeminiアプリでも利用できる。</description>
+    </item>
+    <item>
+      <title>国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/18/2000004195/</link>
+      <pubDate>2026/12/18 22:26</pubDate>
+      <description>Strata（ストラータ）とは？ Strataとは、文章の作成や要約などを行う大規模言語モデル（LLM）を、自分のパソコン上で実行するための無料のオープンソースソフトウェアです。AIモデルの推論処理にGPU・CPU・メインメモリなどを活用します。 ローカルAI・ローカルLLMとは？ ローカルAIとは、インターネット上の外部サーバーではなく、自分のパソコンなどの手元の機器でAIの処理を行う仕組みです。そのうち、大規模言語モデル（LLM）を手元の機器で動かすものをローカルLLMと呼びます。 例えば、ChatGPTのようなクラウドAIサービスでは、入力した質問を外部サーバーで処理します。一方、Strataを利用すると、対応するAIモデルをパソコンに導入し、回答を生成する処理をパソコン内で行えます。StrataはローカルAIを利用するためのソフトウェアの一つです。</description>
+    </item>
+    <item>
+      <title>「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2166278.html</link>
+      <pubDate>2026/12/19 08:15</pubDate>
+      <description>Metaが音声会話AIモデル「Muse Realtime Voice」を発表しました。すでにAIエージェント「Muse」の音声機能の基盤として使われていて、今後はMeta Model APIを通じて開発者も利用できるようになります。 Introducing Muse Realtime Voice https://research.meta.ai/blog/muse-realtime-voice Muse Realtime Voiceは「エージェント型音声タスクにおいて最高水準の性能を低コストで実現する」と説明されたモデルです。例えば深い推論やエージェント型タスクが必要な場合、Muse Realtime VoiceはMuseのテキストモデルや他のエージェントなどにタスクを委任し、タスクを並行して処理します。これにより、バックグラウンドでタスクを処理している間もモデルはユーザーとの自然な会話を</description>
+    </item>
+    <item>
+      <title>1.2M GitHub stars, 6 skills: most made Claude Code, Codex and Antigravity worse · RELAI Blog</title>
+      <link>https://relai.ai/blog/1-2m-github-stars-6-skills-most-made-claude-code-codex-and-antigravity-worse</link>
+      <pubDate>2026/12/18 20:33</pubDate>
+      <description>AIモデル「Claude」を開発するAnthropicが、Claudeを活用した分子生物学の研究で得られた数万件の発見候補のうち、有望な270件をまとめた公開カタログ「Claude Conjectures」を日本時間の2026年12月18日に公開しました。Anthropicは世界中の科学者に発見候補の検証を呼びかけており、最大1億ドル(約161億円)の研究資金を提供することも発表しています。 Introducing Claude Conjectures \ Anthropic https://www.anthropic.com/conjectures Claude Conjectures: an open catalog of candidate discoveries in biology https://conjectures.claude.com/ Anthropic release</description>
+    </item>
+    <item>
+      <title>AWS WAF now detects Agentic Offensive Framework infrastructure - AWS</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/</link>
+      <pubDate>2026/12/18 09:34</pubDate>
+      <description>2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shiropen2</description>
+    </item>
+    <item>
+      <title>農業ECを成功に導く6つの施策と4つのEC機能とは？</title>
+      <link>https://ebisumart.com/blog/agricultural-ec/</link>
+      <pubDate>2026/12/18 11:00</pubDate>
+      <description>僕はAI時代でも、学んでいくこと、知識をつけていくことを非常に大事だと考えています。 最近、「AIがあるから、もう知識や暗記はいらない」という話を見かけることがあります。 僕は、これは間違いだと思っています。 むしろAIを使う時代だからこそ、自分の頭に知識を入れておく必要があるのではないでしょうか。 知識が土台にあって、その上に思考力がある僕は、知識があるからこそ、さまざまなことに思考を巡らせることができると思っています。 知らない単語がいくつも飛び交っている話を聞くと、そもそも内容がよくわからなくて、考えること自体が難しくなります。 逆に、知っている話の中に知らない単語が1つ混ざっているくらいなら、文脈から補完して「おそらくこういうことだな」と推測できることが結構多いです。 つまり、思考力と知識が別々のものとして動いているわけではないんだと思います。 知識が土台にあって、その上に思考力が</description>
+    </item>
+    <item>
+      <title>Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004107/</link>
+      <pubDate>2026/12/17 10:56</pubDate>
+      <description>SNSで大流行したブラウザの人生シミュレーション『80億分の1（1 in 8 Billion）』。 国連やWHOの統計をもとに、地球のどこかにランダムで生まれて一生を見届けるだけのシンプルなゲームだが、広告もPR案件も一切なしで、ピーク時は同時接続12万人に達したらしい。 どうやってあんなに広がったのか気になって、作者の制作記『八行』や日韓の報道をざっと追ってみた。 結論から言うと、緻密なマーケ戦略というより「AI時代の爆速リリース」と「あえてゲームっぽさを捨てた引き算」がきれいに噛み合った結果だった。 ■ 始まりは「前日のスベり」とAIへの8行の指示 作者は韓国の匿名個人開発者「ジン・フィウス（運営名義 Jin’s Earth）」。顔も本名も出しておらず、企業からの提携打診も開発に集中するため断っている。 面白いのが公開前日の話だ。 作者は2026年10月4日、AIと「エレベーターを手で</description>
+    </item>
   </channel>
 </rss>
