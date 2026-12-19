@@ -285138,5 +285138,23 @@ June 6, 2026</description>
       <pubDate>2026/12/17 22:18</pubDate>
       <description>OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。 GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · GitHub https://github.com/saadkam</description>
     </item>
+    <item>
+      <title>神託を検算する — LLM が信頼の root を作る時代の処理系づくり - Islands in the byte stream</title>
+      <link>https://gfx.hatenablog.com/entry/2026/12/19/224758</link>
+      <pubDate>2026/12/19 23:28</pubDate>
+      <description>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-droid.github.io/qiita-advent-media-2026/nobuild_vanilla_js_lab/ はじめに：5億トークンの実戦と、Google本国の「引き算トレンド」の交差点 私は今年、Google のエージェント統合開発環境 Antigravity（直近2週間のメインセッション1部屋の実測値だけでも5億1,500万トークン超・さらに別セッション群や Claude Cod</description>
+    </item>
+    <item>
+      <title>Strataとは？ローカルLLMの仕組み・必要スペック・使い方を解説｜ドスパラ</title>
+      <link>https://www.dospara.co.jp/ai-pc/tfc-ai-strata-how-to-use-guide.html</link>
+      <pubDate>2026/12/19 00:38</pubDate>
+      <description>GoogleとBingには、検索結果のトップに「AIによる概要(AI Overview)」が表示されることがあります。この概要だけをブロックするブラウザ拡張機能「Just the Links」が登場したので使って見ました。PC版とスマートフォン版があります。 Just the Links: Giving You Control Over AI Overviews | Electronic Frontier Foundation https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews Just the Links – EFF&amp;#39;s AI Overview Blocker | Electronic Frontier Foundation https://www.eff.org/pa</description>
+    </item>
+    <item>
+      <title>「Claude」、複数のGoogleアカウントを横断検索可能に　仕事と私用の予定から空き時間も</title>
+      <link>https://japan.cnet.com/article/35256561/</link>
+      <pubDate>2026/12/18 07:12</pubDate>
+      <description>ChatGPTの開発に大きく貢献したディオゴ・アルメイダ氏が率いるAI企業のTypeSafe AIが、意思決定モデル「Jev 1.16」をリリースしました。前バージョンのJev 1.14と比べてほぼすべてのユースケースで大幅な改善がなされているとのことです。 Jev 1.16: One small step for model number, one giant leap for prod - TypeSafe AI Blog https://typesafe.ai/blog/jev-1-16 Jevは複数の選択肢の中から適切なものを判断できる意思決定モデルです。意思決定モデルは大規模言語モデル(LLM)と比べて高速かつ低コストに判断タスクをこなすことが可能で、「文章の内容からカテゴリを判断する」「AIへの指示内容から適切なモデルを判断する」「AIエージェントのタスク実行時に適切なツールを</description>
+    </item>
   </channel>
 </rss>
