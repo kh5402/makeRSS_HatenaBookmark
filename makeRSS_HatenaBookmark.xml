@@ -285087,5 +285087,56 @@ June 6, 2026</description>
       <pubDate>2026/12/17 10:56</pubDate>
       <description>SNSで大流行したブラウザの人生シミュレーション『80億分の1（1 in 8 Billion）』。 国連やWHOの統計をもとに、地球のどこかにランダムで生まれて一生を見届けるだけのシンプルなゲームだが、広告もPR案件も一切なしで、ピーク時は同時接続12万人に達したらしい。 どうやってあんなに広がったのか気になって、作者の制作記『八行』や日韓の報道をざっと追ってみた。 結論から言うと、緻密なマーケ戦略というより「AI時代の爆速リリース」と「あえてゲームっぽさを捨てた引き算」がきれいに噛み合った結果だった。 ■ 始まりは「前日のスベり」とAIへの8行の指示 作者は韓国の匿名個人開発者「ジン・フィウス（運営名義 Jin’s Earth）」。顔も本名も出しておらず、企業からの提携打診も開発に集中するため断っている。 面白いのが公開前日の話だ。 作者は2026年10月4日、AIと「エレベーターを手で</description>
     </item>
+    <item>
+      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research | OpenAI</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research/</link>
+      <pubDate>2026/12/19 13:23</pubDate>
+      <description>米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。AIがプログラムの大半を書く時代を想定したものだ。 米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるものを作り直す時が来た」とXに投稿した。 AIは既に、人間が使ってきた言語でプログラムを書ける。なぜ今、プログラミング言語そのものを作り直す必要があるのだろうか。 人間の能力が技術革新の制約になっていた 同氏は11月に公開されたインタビューで、開発ツールの設計について「人間が使うのだから、あまり複雑にはできない。そう考えて、安全性や信頼性を犠牲にすることもあった。AIが使うのなら、もうそんな妥協は必要ない」と語った。 使い手がAIに代われば、人間には手間がかかりすぎるという理由で採用を見送ってき</description>
+    </item>
+    <item>
+      <title>AnthropicがAIで見つけた270件の科学的発見の候補を公開し検証に最大161億円を提供</title>
+      <link>https://gigazine.net/news/20261218-anthropic-claude-conjectures/</link>
+      <pubDate>2026/12/18 12:26</pubDate>
+      <description>AIが科学的な発見を行うには、学習した知識を活用するだけでなく、観測データから未知の法則を導き出す能力が求められます。そこで、フラットアイアン研究所やニューヨーク大学などの研究チームは、現実とは異なる物理法則を持つ22種類の仮想宇宙を用意し、ClaudeやGPTなど16種類のAIに実験を通じて未知の物理法則を解明させ、大規模言語モデル(LLM)の科学的な発見能力を検証しました。 [2605.26087] DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking https://arxiv.org/abs/2605.26087 DiscoverPhysics — Benchmarking LLMs for scientific discovery https://sampsonml.github.io/</description>
+    </item>
+    <item>
+      <title>AnthropicによるABC予想などの証明コードの難読化は「反科学的」だとして数学者が抗議の署名活動を開始</title>
+      <link>https://gigazine.net/news/20261218-anthropic-math-proof-petition/</link>
+      <pubDate>2026/12/18 11:19</pubDate>
+      <description>国内大手が出資するAI企業Noetraは12月18日、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。非商用・国内限定で無償提供する。 「Noetra-110B」と「Noetra-226B-A20B」という2種類のLLMを開発した。Noetra-110Bは、1100億パラメーターのモデル。日本の文化や知識に関する理解、日本語の指示に従う性能、安全性などに強みを持つという。 Noetra-226B-A20Bは、2260億パラメーターのモデル。入力内容に応じてモデルの一部だけを動かし、処理効率を高める仕組み「MoE」を採用した。ベンチマークの総合スコアでは、同サイズ帯の米OpenAIのAIモデル「gpt-oss-120b」や、中国Alibaba Cloudの「Qwen3-235B-A22B-Thinking</description>
+    </item>
+    <item>
+      <title>企業のAI活用を後押しする社内規程のひな形「AI利用規程（例）」を公開！</title>
+      <link>https://www.jdla.org/news/20261217001/</link>
+      <pubDate>2026/12/17 19:50</pubDate>
+      <description>年末年始こそ「振り返り」 目前の課題解決、緊急の障害対応など、IT部門の日常は非常に多忙。そうした中で、「中長期的な視点を持とう」「攻めと守りを両立せよ」「ビジネスに貢献せよ」「漏えいしていないのか」などと言われても、なかなか難しいものです。それならば、せめて年末年始の間だけでも今年の振り返りをしてみてはいかがでしょうか。ここでは、この冬にもう一度読みたい「ヒットニュース」をピックアップ。働いている人もそうでない人も、温かい飲み物片手に追えていなかった情報を見返してみてはいかがでしょうか。 初出：2026年07月23日　文中の記述は掲載当時のママ Google Cloudは2026年6月12日（米国時間）、大規模言語モデル（LLM）を活用するAIエージェントが必要とするナレッジを表現するためのオープンフォーマット「Open Knowledge Format」（OKF）のバージョン0.1を公</description>
+    </item>
+    <item>
+      <title>Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/technology/89315/</link>
+      <pubDate>2026/12/18 07:15</pubDate>
+      <description>今年のローカルLLMをふりかえります 生成AI Advent Calendar 2026の7日目の記事です(10日遅れ)。 https://adventar.org/calendars/12942 今年はローカルLLMが一番面白かった年になるんじゃないかなと思います。あとで並べますが、40モデルくらい紹介記事かいてますね。 使えるようになったと思っていたら、実務向けになって、そして実行環境の最適化もはじまり、小さいハードウェアでもサイズの小さいタスクであれば十分に可能、大きいハードウェアならハードウェアの大きさに応じて可能というふうになっています。 前半まではこんな感じ。 2023年からの3年でおうちで動くLLMはどう変わったか - きしだのHatena モデル技術 今年ローカルLLMで使われるようになった技術的には次のようなものが挙げられます。 エージェント対応 投機的デコード n-gr</description>
+    </item>
+    <item>
+      <title>AI Agent Platform Novaの紹介</title>
+      <link>https://speakerdeck.com/yanolab/ai-agent-platform-nova-no-shoukai-remote-agent-battle-2026-12-15</link>
+      <pubDate>2026/12/18 10:03</pubDate>
+      <description>この記事は株式会社ヘンリー Advent Calendar 2026のシリーズ2 12/18 分の記事です。 前日の記事は 【2026年振り返り】AIにコードを書かせていたら、開発の業務フローを設計するようになっていた話 です。 弊社でも悪用される前に脆弱性を見つける・対処するといった動きが行われています。 その中で実際に進めた手順について紹介します。 対象としているのは、OSS等ではなく、自社で運用しているサービスでの脆弱性です。 準備 脆弱性やセキュリティの穴は言い出したらキリがないほど出てきます。 即時悪用可能なものから、もし〇〇ができたら××ができる、のような前提の強いものまで無数に出てきます。 そこで、優先度軸を決めましょう（影響範囲・影響度合い・実行のしやすさ・...）。 これさえ決まっていればだいぶ進めやすいです。 あとは裏で、自身の知っている脆弱性の穴がないか怪しい箇所をA</description>
+    </item>
+    <item>
+      <title>Museの限界（主にセキュリティ） 12/17更新</title>
+      <link>https://zenn.dev/altiveil/articles/bb2c8ab5a2922b</link>
+      <pubDate>2026/12/18 02:08</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/255526550e82f94cc2b649db1006dae896b88901/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2164%2F943%2F00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった</title>
+      <link>https://anond.hatelabo.jp/20261205023035</link>
+      <pubDate>2026/12/17 22:18</pubDate>
+      <description>OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。 GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · GitHub https://github.com/saadkam</description>
+    </item>
   </channel>
 </rss>
