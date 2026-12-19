@@ -284806,5 +284806,47 @@ June 6, 2026</description>
       <pubDate>2026/12/16 16:11</pubDate>
       <description>Googleが日本時間の2026年12月17日に、サイバーセキュリティに特化したAIモデル「Gemini Titanium」を発表しました。Gemini Titaniumはソフトウェアの脆弱(ぜいじゃく)性の発見や修正などに優れており、競合AIモデルを上回る性能を複数のベンチマークで記録したほか、Google Chromeの基盤から140件の未知の脆弱性を発見しています。 Introducing Gemini Titanium for frontier cyber defense https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Gemini Titanium is our new frontier cybersecu</description>
     </item>
+    <item>
+      <title>GitHub - anthropics/rattle</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <pubDate>2026/12/19 01:42</pubDate>
+      <description>Back Innovation &amp;amp; AI See all in Innovation &amp;amp; AI Models &amp;amp; Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure &amp;amp; cloud Global network Google Cloud See all Technology Safety &amp;amp; Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Clo</description>
+    </item>
+    <item>
+      <title>窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html</link>
+      <pubDate>2026/12/18 19:44</pubDate>
+      <description>自律的に判断してロボットを動かすフィジカルAIの開発に向けて、国内企業40社あまりが設立したノエトラは18日、初めての成果として日本語の性能などに優れた2種類の言語モデルを公開しました。 ノエトラ…</description>
+    </item>
+    <item>
+      <title>AI駆動開発の認知負荷を下げるために自分がやっている工夫</title>
+      <link>https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips</link>
+      <pubDate>2026/12/18 17:05</pubDate>
+      <description>この記事は、生成AIアドベントカレンダー2026の18日目の記事である。また、本記事はタイポ修正を除きすべて人間の手で書かれている。 本記事ではAIをガンガン使って研究している私のAI環境を紹介する（「ガンガン研究する」ではない）。昨年の12月も同様の記事を書いた。（昨年と大幅に状況が変わった様子がよくわかると思う。） practical-ethics.hatenablog.jp なお、私は主に哲学研究をしつつ、AI for Philosophyとでも言えるような研究をしている。また、AI研究（NLP）も第二の主要な研究として、また心理学研究をサブ的に行っている。博士課程ではNLPモデルの社会的バイアス研究を行っていた。 mtakeshita.com どのLLM？ 論文を探す・読む・書く 論文を探す 論文を読む 論文を書く パーソナルエージェントの誕生 AI情報の追っかけ・更新 ドメイン知</description>
+    </item>
+    <item>
+      <title>ローカルLLMのコーディングエージェントを試してみた</title>
+      <link>https://zenn.dev/mediba/articles/bda41840a0f52f</link>
+      <pubDate>2026/12/18 09:23</pubDate>
+      <description>SWITCHBOTが11月に発売した「SwitchBot ハブ4」は、同社の卓上型スマートリモコンシリーズの新モデルだ。価格は1万9980円で、直販サイトや各種ECサイト、家電量販店などで購入できる。 2025年5月に登場した「SwitchBot ハブ3」は、大きなジョグダイヤルと温湿度表示用の液晶を備え、アプリからカスタマイズすることで、さまざまな機能を割り当てられた。筆者はそのハブ3をずっと使ってきたが、約1年半ぶりの新モデルとなるハブ4は、どこが変わったのか。実際に使ってみた感想を交えて紹介しよう。 ハブ4とハブ3の主な違い まずは、ハブ4とハブ3の主な違いを整理しておこう。 最も大きな違いは音声操作への対応だ。ハブ3を設置した環境で声による操作を行うには、別途スマートスピーカーを利用する必要があった。ハブ4は本体にAI音声アシスタント「Kata（カタ）」を内蔵しており、スマートスピ</description>
+    </item>
+    <item>
+      <title>「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/</link>
+      <pubDate>2026/12/18 13:47</pubDate>
+      <description>パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力する機能。1Passwordのロックを解除した状態で悪意のあるWebサイトを開くと、保存している氏名やメールアドレス、クレジットカード番号の最初と最後の4桁を読み取られる恐れがあった。ユーザーが自動入力機能を使わなくても、Webサイトを開くだけで情報を取得される可能性がある。 Terra Securityは10月に1Password側に問題を報告。クレジットカード番号に関する問題は12月1日に公開されたバージョン8.12.48.25で、氏名に関する問題は12月15日</description>
+    </item>
+    <item>
+      <title>デザインハーネスの設計パターン｜こぎそ</title>
+      <link>https://note.com/kgsi/n/n39ef074ef515</link>
+      <pubDate>2026/12/18 17:25</pubDate>
+      <description>年末年始こそ「振り返り」 目前の課題解決、緊急の障害対応など、IT部門の日常は非常に多忙。そうした中で、「中長期的な視点を持とう」「攻めと守りを両立せよ」「ビジネスに貢献せよ」「漏えいしていないのか」などと言われても、なかなか難しいものです。それならば、せめて年末年始の間だけでも今年の振り返りをしてみてはいかがでしょうか。ここでは、この冬にもう一度読みたい「ヒットニュース」をピックアップ。働いている人もそうでない人も、温かい飲み物片手に追えていなかった情報を見返してみてはいかがでしょうか。 初出：2026年07月23日　文中の記述は掲載当時のママ Google Cloudは2026年6月12日（米国時間）、大規模言語モデル（LLM）を活用するAIエージェントが必要とするナレッジを表現するためのオープンフォーマット「Open Knowledge Format」（OKF）のバージョン0.1を公</description>
+    </item>
+    <item>
+      <title>意思決定モデル「Jev 1.16」が登場、24カ月のサポートが約束されたLTSafeモデル</title>
+      <link>https://gigazine.net/news/20261217-jev-decision-model/</link>
+      <pubDate>2026/12/17 17:44</pubDate>
+      <description>デジタル庁は12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック」（DS-930）を公表しました。作業の多くをAIコーディングエージェントに担わせ、人間が成果を確認・判断する開発を「AI駆動開発」と定義し、行政機関の職員と受託事業者向けに考え方と具体的な手順をまとめています。 ガイドブックは基本方針として、セキュリティ・プライバシーと法令遵守を最優先とする「安全第一」、AIが作業を担っても検証結果と重要な事項は人間が確認し、最終判断と責任は人間が負う「人間中心」、AIを使っても政府システムとして求められる品質を保つ「品質志向」、知見を組織で蓄積・共有する「継続改善」の4つを掲げています。 ツールについては、Claude Code、Gemini CLI、Codex CLIを例に、Amazon Bedrock、Google CloudのVertex A</description>
+    </item>
   </channel>
 </rss>
