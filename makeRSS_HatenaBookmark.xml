@@ -284848,5 +284848,80 @@ June 6, 2026</description>
       <pubDate>2026/12/17 17:44</pubDate>
       <description>デジタル庁は12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック」（DS-930）を公表しました。作業の多くをAIコーディングエージェントに担わせ、人間が成果を確認・判断する開発を「AI駆動開発」と定義し、行政機関の職員と受託事業者向けに考え方と具体的な手順をまとめています。 ガイドブックは基本方針として、セキュリティ・プライバシーと法令遵守を最優先とする「安全第一」、AIが作業を担っても検証結果と重要な事項は人間が確認し、最終判断と責任は人間が負う「人間中心」、AIを使っても政府システムとして求められる品質を保つ「品質志向」、知見を組織で蓄積・共有する「継続改善」の4つを掲げています。 ツールについては、Claude Code、Gemini CLI、Codex CLIを例に、Amazon Bedrock、Google CloudのVertex A</description>
     </item>
+    <item>
+      <title>価値のないエンジニアにならないために【26新卒AI研修 登壇資料】 | iret.media</title>
+      <link>https://iret.media/214814</link>
+      <pubDate>2026/12/18 13:03</pubDate>
+      <description>テクノロジー いや、机上に並べるの大変ですやん 「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 Image:Thijs Simonian(X) OpenAIのAIモデル「GPT-6.3 Astra」を使い、シュレッダーで細断された4枚の書類を復元したとする実演動画がX（旧Twitter）で公開され、話題となっている。 この動画を投稿したのは、元OpenAIインターンのThijs Simonian氏だ。同氏によると、細断された紙片をスマートフォンで撮影した画像をAIに入力したところ、約20分の処理時間で元の4枚の書類を再構築できたという。シュレッダーは機密情報の廃棄に広く利用されているだけに、今回の実演は情報セキュリティの観点からも注目を集めている。 Simonian氏は2026年12月15日、約1分の動画をXに投稿した。添えられたテキス</description>
+    </item>
+    <item>
+      <title>Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/19/2000004199/</link>
+      <pubDate>2026/12/19 08:06</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/270908ad1b7b4993b9424b6f575d53fc61bb48b4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F278%2Fimage1.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Introducing Gemini Helium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <pubDate>2026/12/19 01:42</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/e22c7402cb867d00c4bfede023595ff227805aa5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F137%2F08.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告</title>
+      <link>https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/</link>
+      <pubDate>2026/12/18 19:01</pubDate>
+      <description>自律的に判断してロボットを動かすフィジカルAIの開発に向けて、国内企業40社あまりが設立したノエトラは18日、初めての成果として日本語の性能などに優れた2種類の言語モデルを公開しました。 ノエトラ…</description>
+    </item>
+    <item>
+      <title>AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功</title>
+      <link>https://gigazine.net/news/20261218-ai-finding-shakespeare/</link>
+      <pubDate>2026/12/18 20:03</pubDate>
+      <description>2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう Redditにて、2年間かけて開発してきたゲームを「AI slop」だと決めつけられた開発者の投稿が話題となっている。共感が寄せられる一方で、開発者の「見せ方」にも問題があると指摘する声もみられる。 海外掲示板Redditにて、2年間かけて開発してきたゲームを「AI slop（AI製の粗悪品）」だと決めつけられた開発者の投稿が話題となっている。「気にするな」と励ます声もある中、AI製だと思われてしまう“見せ方”の問題を指摘する意見も寄せられている。 今回話題となっているのは、Redditユーザーferes_othman氏による「2 years of my life, dismissed in 2 words: “AI slop”（私の人生の2年間が、“AI slop”の2単語で片付けら</description>
+    </item>
+    <item>
+      <title>Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
+      <link>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0</link>
+      <pubDate>2026/12/18 22:07</pubDate>
+      <description>はじめに こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるために自分がやっていることをまとめました。 情報は直接読まず、AIをプロキシにする まずベースにあるのは、生成された情報を自分の目で直接読まないという方針です。 最初は自分も、AIが出力したドキュメントやコード、調査結果を直接読んでいました。ただ、そのまま読んでも99.9%くらい頭に入ってきません。前提情報が抜け</description>
+    </item>
+    <item>
+      <title>Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html</link>
+      <pubDate>2026/12/18 11:11</pubDate>
+      <description>■ 目次 はじめに グローバル開発の課題 Runbookの設計 実践から得られた気づき ラクスベトナムへの展開 おわりに はじめに 着手から3営業日目、最初の機能単位が見積もりどおりローカルで動きました。この機能単位の受け入れ条件作成から実装、AIによるレビューまでのAI作業時間は約7時間。一方、分割後のバックエンドの機能PR15件は、作成からマージまで中央値21日を要しました。変更行数500行以上の通常の作業PRでは約2日です。仕様の難しい案件でも、バックエンドの工数は過去の同規模案件を大きく下回り、一人で案件を担って並行開発を増やすという狙いには手応えを得ました。一方で、一人で抱える課題が多く認知負荷が高まったことで詰まり、案件全体 の期間は過去並みにとどまりました。何が詰まったのでしょうか。 こんにちは。楽楽電子保存の開発チームで、日本とラクスベトナム（以下、RV）をつなぐBrSEを</description>
+    </item>
+    <item>
+      <title>【速報】米アンソロピック、AIで数万の生物学仮説</title>
+      <link>https://www.47news.jp/15396329.html</link>
+      <pubDate>2026/12/18 13:44</pubDate>
+      <description>2026-12-18 xkcd ♯3338「ネットの友だち」日本語版（注釈付き） Randall Munroeのxkcd #3338「Internet Friends」をChatGPTに日本語に訳してもらった。ライセンスはCC BY-NC 2.5。 「もうすぐ電話使うからね」。当時は家の電話回線でネットにつないでいたので、ネットを使っているあいだは電話が使えなかった。 画面のロゴはAOL（America Online）。「ピーガガガガ」はモデムの接続音。 A/S/LはAge（年齢）、Sex（性別）、Location（住んでいるところ）の略。当時の英語圏のチャットでおなじみの質問。 「ケムトレイル」は、飛行機雲の正体は誰かがこっそり空からまいている化学物質だ、という陰謀論。「はじめまして」の返事がいきなりこれなので、話しかけたほうも「やっぱいいや」。 写真の隅のAPODは、NASAが毎日1枚</description>
+    </item>
+    <item>
+      <title>JR西日本、画像解析で課題解決の事業　倉坂社長「海外展開も視野」　AI活用製品を投入</title>
+      <link>https://www.sankei.com/article/20261218-5D3I63UYOBIIVM4N2ADTPZD36A/?outputType=asynd</link>
+      <pubDate>2026/12/18 07:06</pubDate>
+      <description>この記事は 食べログアドベントカレンダー2026 の18日目の記事です🎅🎄 はじめに こんにちは。食べログカンパニー 開発本部 飲食店プロダクト開発部の羽澤です。 1日目の記事にもありましたが、ここ2年間は世の中がものすごい勢いで変わっていますね。私の仕事もそれに伴って変化しているのを感じています。 2025年度まで、私はエンジニアリングマネージャー（以下、EM）として、主に以下のような業務を行っていました。 メンバーマネジメント、1on1 開発案件の進捗管理 事業部門との調整 上流工程におけるシステム構成の検討 企画担当者や他部署からの相談対応 その他、人事評価など 技術的な検討や意思決定には関わっていたため、開発から離れたわけではなかったものの、現場にいる感覚は薄れてきていました。 AI活用に関しても自分で試行錯誤するというよりは、AIを利用するための環境を整え、メンバーが利用する</description>
+    </item>
+    <item>
+      <title>SBI系提供の銀行アプリに不正アクセス　脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/18/2000004170/</link>
+      <pubDate>2026/12/18 09:22</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/4f23bd8837807f09a943e089542590b62dcae1c4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2165%2F716%2FC00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Meta、最大30秒の動画を生成できる「Muse Video 2」。画像生成モデルも</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165589.html</link>
+      <pubDate>2026/12/17 15:07</pubDate>
+      <description>Adobeは2026年12月16日に、LightroomやPhotoshopなどのCreative Cloudアプリに搭載された「AIによる生成機能」をすべてオフにする新しい設定を導入すると発表しました。 Expanding choice, control and transparency over Generative AI across Creative Cloud https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud You can now turn generative AI features off or on in Photoshop 2027 28.1 (desktop &amp;amp; web)</description>
+    </item>
   </channel>
 </rss>
