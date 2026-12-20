@@ -285383,5 +285383,23 @@ June 6, 2026</description>
       <pubDate>2026/12/18 10:02</pubDate>
       <description>By Sam McCandlish, Co-Founder and Responsible Scaling Officer OverviewWe’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how qui</description>
     </item>
+    <item>
+      <title>How to detect and defend against ARTEX AI agent activity in your AWS environment | Amazon Web Services</title>
+      <link>https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/</link>
+      <pubDate>2026/12/19 10:05</pubDate>
+      <description>合理的期待形成と動学的最適化を前提としてきたマクロ経済学の家計行動モデルにAIを組み込むという &amp;quot;Structural Macroeconomics with AI Agents&amp;quot; と題するワーキングペーパーが全米経済研究所(NBER)から出ています。まず、ワーキングペーパーの引用情報は次の通りです。 Coppola, Antonio and Andreas Schaab (2026) &amp;quot;Structural Macroeconomics with AI Agents,&amp;quot;NBER Working Paper No.36089, National Bureau of Economic Research, Dec. 2026 続いて、NBERのサイトからABSTRACTを引用すると次の通りです。 ABSTRACT We propose a method for estimating and s</description>
+    </item>
+    <item>
+      <title>オンラインで外国人の採用面接をしたら、職務経歴書は流暢な日本語なのに会話すると具体性ゼロ…履歴書にはAIのプロンプトインジェクションが仕込まれていた</title>
+      <link>https://togetter.com/li/2786138</link>
+      <pubDate>2026/12/19 20:19</pubDate>
+      <description>UL lYci sBsq; UC sBci sYsq sRtri IBst; UR sYtri IYci; C sGtri; MR IGsq sGtri; LL sBsq IYsq; LR sBst …</description>
+    </item>
+    <item>
+      <title>その「日本初」、根拠は？　PR TIMESが記載不足を指摘したプレスリリース倍増　約4割に「AI」の文字</title>
+      <link>https://japan.cnet.com/article/35256577/</link>
+      <pubDate>2026/12/18 11:26</pubDate>
+      <description>AIモデルの開発を手掛けるNoetra（東京都渋谷区）は12月18日、同社初の大規模言語モデル（LLM）を開発したと発表した。開発したモデルは2種類。同日から国内の法人・団体を対象に、非商用利用に限って申請の受け付けを始めた。 Noetraは、ソニーグループ、ソフトバンク、NEC、ホンダの4社を中心に設立したAI開発企業。国内44社から出資を受け、2026年7月に事業を開始した。研究開発にはPreferred Networksや産業技術総合研究所などの技術者も加わる。 同社は、経済産業省と新エネルギー・産業技術総合開発機構（NEDO）が推進する、AIロボットなどへの応用を見据えた国産AI基盤モデルの開発プロジェクト「FRONTia」に参画している。今回のLLMは、同プロジェクトにおける初の開発成果となる。 今回開発したモデルは、1100億パラメーターの「Noetra-110B」と、2260</description>
+    </item>
   </channel>
 </rss>
