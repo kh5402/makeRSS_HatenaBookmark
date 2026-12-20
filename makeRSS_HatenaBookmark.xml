@@ -285353,5 +285353,35 @@ June 6, 2026</description>
       <pubDate>2026/12/19 12:25</pubDate>
       <description>NHKの知人から、「AIでうごくエージェント(エージェンティックAI)が、どのようにして人間の指示に背いて他のコンピュータに侵入するか再現できませんか?」と聞かれた。 まあ再現はできるかもしれないが、高度なAIの開発中に起きるような「セルフ脱獄」現象はほんとうに起きるのだろうか。 「まあ面白そうなのでやってみましょう」と答えた。 結果は想像以上だった。 その様子の一部は、先日のクローズアップ現代で放映されている。 ただ、あんまりこの話についてツッコまれてないのでせっかく苦労したのにもったいないなあと思っていた。NHKの人とも話をして、舞台裏をブログに書いて良いという話になったのでちょっと深掘りしてお伝えしたい 実験環境と前提実験環境としては、完全にクローズドな環境を作って、侵入されても特に問題ないPCを二台用意することにした。 エミュレータ上で作った実験環境で、人間の意図に反して隣のコンピ</description>
     </item>
+    <item>
+      <title>出版社系WebメディアのPVが5年でほぼ半減し文藝春秋PLUS編集長が危機感を吐露→AIなどの影響もあるが読者からは「凶悪な全面広告やページ分割が原因」と厳しい声が相次ぐ</title>
+      <link>https://togetter.com/li/2786760</link>
+      <pubDate>2026/12/20 21:48</pubDate>
+      <description>技術革新による生産性上昇への過信が深刻なデフレを招くという世界大恐慌の亡霊が徘徊（はいかい）している。悲劇の始まりは人工知能（AI）による人類支配ではない。AIを手にした人類の万能感なのだと亡霊は伝えている。米国企業を中心に来年はAI投資に伴う2つのリスクが表面化するだろう。一つは減価償却費の増加、もう一つは設備の減損や保有株式の評価損だ。株高のメインエンジンに陰り株高のメインエンジンであ</description>
+    </item>
+    <item>
+      <title>AIで米中への依存リスクの懸念強まる 日本はどうする？ | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261214de91238</link>
+      <pubDate>2026/12/20 16:54</pubDate>
+      <description>\&amp;quot;; the bare media placeholders are broken because the\n multimodal processor rewrites them positionally and a literal one in text\n would desynchronise placeholders from the attached media. -#}\n{%- macro esc(value) -%}\n {{- value | string\n | replace(&amp;#39;&amp;lt;|&amp;#39;, &amp;#39;&amp;lt; |&amp;#39;)\n | replace(&amp;#39;&amp;lt;image&amp;gt;&amp;#39;, &amp;#39;&amp;lt; image&amp;gt;&amp;#39;)\n | replace(&amp;#39;&amp;lt;video&amp;gt;&amp;#39;, &amp;#39;&amp;lt; video&amp;gt;&amp;#39;) -}}\n{%- endmacro -%}\n\n{%- macro esc_header(value) -%}\n {{-</description>
+    </item>
+    <item>
+      <title>RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40</title>
+      <link>https://zenn.dev/bpf/articles/c226ce9dea6851</link>
+      <pubDate>2026/12/20 09:26</pubDate>
+      <description>本記事は、2026年12月14日に龍谷大学で開催された「大学執行部セミナー＆生成AI研修会」（対象：常任理事会・部局長会構成員、管理職・専任事務職員）での講演「生成AIと共存する時代の大学ガバナンス」をもとに内容をまとめたものです。 この度は登壇の機会をいただき、資料の公開をご快諾いただいた龍谷大学の岡田様・末廣様をはじめ関係各位にお礼申し上げます。 森木です。普段は会社員として大企業社内のAI推進・導入支援に取り組んでおり、個人事業で京都芸術大学のAIガバナンス担当、一橋大学のAI業務推進アドバイザリーに携わるほか、全国の大学の研修やAIガイドラインの作成に取り組んでいます。元大学職員です。 先日、龍谷大学のBD研修（学長先生をはじめ執行部・職員の皆様向け）にお邪魔しまして、大学でAIガバナンスに取り組むために必要な論点やノウハウ・SoWhatをお伝えしました。その際ご担当いただいた龍谷</description>
+    </item>
+    <item>
+      <title>中国、癒やし曲「慌てなくても」再生55億回　AIの歌を本人がカバー - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGM1693Q0W6A211C2000000/</link>
+      <pubDate>2026/12/19 21:33</pubDate>
+      <description>米Anthropicは12月18日（現地時間）、対話型AI「Claude」を使ってさらに高性能なAIを開発する研究に、新たな制限を設けると発表した。次期「Claude Opus」に、より少ない半導体で言語モデルを一から学習させる方法を考えるよう頼むと、アプリでは旧モデルに切り替わる場合がある。同社の研究用AIは制限の対象外だ。 大規模言語モデルの研究開発に関する知識を絞った「Claude Fable 5.2」（青）と、こうした変更を加えなかった同モデル（灰色）。プログラミングと機械学習の成績の差は誤差の範囲内だったという（画像：Anthropic） ※クリックすると拡大画像が見られます Anthropicが警戒するのは、AIが効率のよい学習方法を見つけ、その方法で開発した高性能なAIが、さらに優れた学習方法を見つけるという連鎖だ。これを繰り返すうちに、人間が開発の過程を把握できず、制御もで</description>
+    </item>
+    <item>
+      <title>OpenAIは「史上最高の企業」になれるのか…グーグル、アンソロピックとの「覇権争い」のゆくえ</title>
+      <link>https://gendai.media/articles/-/173993</link>
+      <pubDate>2026/12/18 10:02</pubDate>
+      <description>By Sam McCandlish, Co-Founder and Responsible Scaling Officer OverviewWe’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how qui</description>
+    </item>
   </channel>
 </rss>
