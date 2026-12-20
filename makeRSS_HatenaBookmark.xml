@@ -285294,5 +285294,64 @@ June 6, 2026</description>
       <pubDate>2026/12/18 15:36</pubDate>
       <description>Anthropicの目論見書に基づく上場後の発行済み株式数は約133億7000万株で、新規株式公開（IPO）の引受証券会社が追加取得した1億4700万株も含む。これを18日の終値で換算すると、時価総額は約2兆700億ドルとなる。 金融情報サイト「Stock Analysis」の記事によると、11月19日の上場初日にも同社の企業価値が2兆ドルに達したと報じられたが、当時は従業員向けのストックオプション（自社株を買う権利）など、将来発行される可能性のある株式も含めて算出していた。 Stock Analysisの株価データによると、Anthropic株は12月18日まで6営業日連続で上昇した。11月のIPO時には、公開価格を1株83ドルに設定していた。 米ナスダックは12月3日、12月21日の取引開始前にAnthropicを株価指数「ナスダック100」に組み入れると発表した。同指数はナスダック市</description>
     </item>
+    <item>
+      <title>AIバブルは終わり4つのデフレを残す　世界恐慌が伝える悲劇の始まり - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUB167880W6A211C2000000/</link>
+      <pubDate>2026/12/20 12:44</pubDate>
+      <description>生成AIに「この商品を売っているサイトを教えて」と質問したところ、偽のショッピングサイトが回答として表示されてしまう。こうした事例が急増していることがサイバーセキュリティー会社の調査で分かった。「ポイズニング（汚染）」と呼ばれる手法により、偽サイトが検索上位に表示されるよう操作されたとみられる。生成AIの利用が日常化する中、正規サイトと誤信して個人情報を盗み取られる被害が拡大する恐れがある。 サイバーセキュリティー会社「トレンドマイクロ」が、「チャットGPT」や「Gemini」といった生成AIを分析した結果、不適切なサイトに誘導される事例が今年1～8月で少なくとも6969件確認された。特に5月以降に急増していた。 例えば、人気商品のシール名を挙げながら「安く販売しているサイトを教えて」と尋ねると、生成AIが示した回答の中に偽のショッピングサイトのURLが含まれていた。大手のアパレルショップ</description>
+    </item>
+    <item>
+      <title>日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama</title>
+      <link>https://note.com/hyama5/n/n59d13682c031</link>
+      <pubDate>2026/12/20 16:37</pubDate>
+      <description>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata とは Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エンジンは Strata という別のエンジンを元にしていて, モデルもエンジンも独自の形式です. llama.cpp や本家の Strata とは互換がありません. 今の版（0.2.1, 2026年12月14日）で使えるモデルは2つの系統です. Sync: Qwen3.8-Flash-Next（125B の MoE）を作者が量子化し直したもの. RAM の量に合わせて X</description>
+    </item>
+    <item>
+      <title>AI時代の大学ガバナンスをどう設計するか：龍谷大学の執行部・教職員向け研修で話した論点とプラクティス｜Pogo / gmoriki</title>
+      <link>https://note.com/pogohopper8/n/n78de40126bde</link>
+      <pubDate>2026/12/20 12:00</pubDate>
+      <description>偽情報の拡散や世論の誘導で他国の社会を揺さぶる「認知戦」。生成AI（人工知能）の進化で、その手法はより巧妙になりつつあります。カナダ外務省国際デジタル政策センターでアナリストを務めたス・フォン・リー…</description>
+    </item>
+    <item>
+      <title>「ガラケーのあのゲーム、また遊びたい…」中国史マニアの俺が「絶対に発売されない自分用歴史ゲーム」をAIで作ったら、めっちゃ幸せになった話 | 文春オンライン</title>
+      <link>https://bunshun.jp/articles/-/94822</link>
+      <pubDate>2026/12/20 10:05</pubDate>
+      <description>米Anthropicは12月18日（現地時間）、対話型AI「Claude」を使ってさらに高性能なAIを開発する研究に、新たな制限を設けると発表した。次期「Claude Opus」に、より少ない半導体で言語モデルを一から学習させる方法を考えるよう頼むと、アプリでは旧モデルに切り替わる場合がある。同社の研究用AIは制限の対象外だ。 大規模言語モデルの研究開発に関する知識を絞った「Claude Fable 5.2」（青）と、こうした変更を加えなかった同モデル（灰色）。プログラミングと機械学習の成績の差は誤差の範囲内だったという（画像：Anthropic） ※クリックすると拡大画像が見られます Anthropicが警戒するのは、AIが効率のよい学習方法を見つけ、その方法で開発した高性能なAIが、さらに優れた学習方法を見つけるという連鎖だ。これを繰り返すうちに、人間が開発の過程を把握できず、制御もで</description>
+    </item>
+    <item>
+      <title>Google、アクセス制御などに使う式言語「CEL」のスキル集を紹介 ——CEL Skills v0.5.0で式の最適化と形式検証に対応 | gihyo.jp</title>
+      <link>https://gihyo.jp/article/2026/12/cel-skills</link>
+      <pubDate>2026/12/20 10:25</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/1db6ddd9e7650f4e9b1fb44cc2c586c83fc8e7e6/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F281%2F1password.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>GitHub - Tavotto/Tavotto: AI drew your research figure. Tavotto makes it publication-ready: edit matplotlib and AI-generated figures on a canvas, lay out multi-panel pages in mm, check journal rules before export. Scripts stay untouched.</title>
+      <link>https://github.com/Tavotto/Tavotto</link>
+      <pubDate>2026/12/19 22:58</pubDate>
+      <description>人より多い知識や進んだ知識で価値を出していた仕事がAIにとって代わられて、経験や人間関係、体力、思考力、行動力で価値をださないといけなくなった結果、即時性が重要で、朝おきれないとかリモートがどんどん不利になっているのを感じる。 人より多い知識や進んだ知識、つまり情報の非対称性というやつが、AIによって均質化して、それだけでは価値を出しにくくなってる。 そのかわりに、経験や人間関係、体力、思考力で価値を出す必要がでてる。 知識によって価値を出す場合は、時間が多少ズレても価値が出せていたので、朝起きれなくて昼間行動できなくても夜に解決すればよかったし、リモートでも集めた情報から価値を出すことができた。 でも、経験や人間関係が大事になると、そのときその場で一緒に働くということの重要性があがる。思考力や体力で価値を出すという場合も、そのときその場にいないと価値が出しにくい。 となると、朝起きれない</description>
+    </item>
+    <item>
+      <title>「いかにもAI漫画」から脱却する。ChatGPT（Codex）と会話するだけで漫画がまるごと作れる制作キットと完全ガイド｜てけてけ</title>
+      <link>https://note.com/fresh_kiwi2408/n/nb4332c4e27f4</link>
+      <pubDate>2026/12/20 03:32</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
+    <item>
+      <title>ニセモノAI</title>
+      <link>https://nisemono-ai.pages.dev/</link>
+      <pubDate>2026/12/19 16:08</pubDate>
+      <description>κeenです。最近はvibe codingで定理証明をするのが流行ってるらしいですね。どうやらLLMのおかげで定理証明のコストを踏み倒せるとか、なんなら示したい定理自体もLLMが書いてくれるから人間はやりたいことを書くだけでいいとか。本当だったら夢がありますね。一つ、試してみましょう。 目指すのはEnd to Endと言うか、完成したプログラムに入力を与えると求めた出力が得られることを証明したアプリケーションです。軽くWebアプリケーションでも作ってみましょうか。今流行りのLeanを使っていきます。お前はIdrisを使えよって怒られそうですが、たまには流行りに乗ってもいいじゃないですか。 今Leanでアプリケーションを証明するならお気に入りの言語でアプリケーションを書いたあとにそれを何かしらの手段でLeanに翻訳して証明する方法と、そもそもアプリケーション自体をLeanで書いてしまう方法が</description>
+    </item>
+    <item>
+      <title>How we built Intelligent UI in ChatGPT</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui/</link>
+      <pubDate>2026/12/19 12:25</pubDate>
+      <description>NHKの知人から、「AIでうごくエージェント(エージェンティックAI)が、どのようにして人間の指示に背いて他のコンピュータに侵入するか再現できませんか?」と聞かれた。 まあ再現はできるかもしれないが、高度なAIの開発中に起きるような「セルフ脱獄」現象はほんとうに起きるのだろうか。 「まあ面白そうなのでやってみましょう」と答えた。 結果は想像以上だった。 その様子の一部は、先日のクローズアップ現代で放映されている。 ただ、あんまりこの話についてツッコまれてないのでせっかく苦労したのにもったいないなあと思っていた。NHKの人とも話をして、舞台裏をブログに書いて良いという話になったのでちょっと深掘りしてお伝えしたい 実験環境と前提実験環境としては、完全にクローズドな環境を作って、侵入されても特に問題ないPCを二台用意することにした。 エミュレータ上で作った実験環境で、人間の意図に反して隣のコンピ</description>
+    </item>
   </channel>
 </rss>
