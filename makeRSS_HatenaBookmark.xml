@@ -285156,5 +285156,68 @@ June 6, 2026</description>
       <pubDate>2026/12/18 07:12</pubDate>
       <description>ChatGPTの開発に大きく貢献したディオゴ・アルメイダ氏が率いるAI企業のTypeSafe AIが、意思決定モデル「Jev 1.16」をリリースしました。前バージョンのJev 1.14と比べてほぼすべてのユースケースで大幅な改善がなされているとのことです。 Jev 1.16: One small step for model number, one giant leap for prod - TypeSafe AI Blog https://typesafe.ai/blog/jev-1-16 Jevは複数の選択肢の中から適切なものを判断できる意思決定モデルです。意思決定モデルは大規模言語モデル(LLM)と比べて高速かつ低コストに判断タスクをこなすことが可能で、「文章の内容からカテゴリを判断する」「AIへの指示内容から適切なモデルを判断する」「AIエージェントのタスク実行時に適切なツールを</description>
     </item>
+    <item>
+      <title>What Comes After Agentic Coding</title>
+      <link>https://speakerdeck.com/watany/ai-kudou-kaihatsu-o-shikou-kara-jissen-he-agentic-coding-no-tsugi-ni-kuru-mono</link>
+      <pubDate>2026/12/18 21:42</pubDate>
+      <description>人より多い知識や進んだ知識で価値を出していた仕事がAIにとって代わられて、経験や人間関係、体力、思考力、行動力で価値をださないといけなくなった結果、即時性が重要で、朝おきれないとかリモートがどんどん不利になっているのを感じる。 人より多い知識や進んだ知識、つまり情報の非対称性というやつが、AIによって均質化して、それだけでは価値を出しにくくなってる。 そのかわりに、経験や人間関係、体力、思考力で価値を出す必要がでてる。 知識によって価値を出す場合は、時間が多少ズレても価値が出せていたので、朝起きれなくて昼間行動できなくても夜に解決すればよかったし、リモートでも集めた情報から価値を出すことができた。 でも、経験や人間関係が大事になると、そのときその場で一緒に働くということの重要性があがる。思考力や体力で価値を出すという場合も、そのときその場にいないと価値が出しにくい。 となると、朝起きれない</description>
+    </item>
+    <item>
+      <title>Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/20/2000004210/</link>
+      <pubDate>2026/12/20 08:24</pubDate>
+      <description>どうやって作るのか「難しいツールをいくつも組み合わせるのかな？」と思うかもしれませんが、意識して使うのは Codex（ChatGPT）のデスクトップアプリ1つだけです。 通常、何の工夫もなく普段の ChatGPT へ「こういう漫画を描いて」とそのまま頼むと、記事の冒頭でお見せした左側のように、一目で AI と分かる絵やバラバラなコマ割りが出てきます。 一方で、今回お渡しするファイル一式（手順書・絵柄の設定・セリフ入れの仕組み）をフォルダに入れて Codex で使えば、普段のチャットと同じように日本語で一言頼むだけで、右側のような漫画が自動で組み上がるように作ってあります。プログラミングの知識も、複数の AI サービスを連携させる手間もいりません。 最初に一度だけセットアップが必要ですが、付属の完全ガイドの冒頭に、Windows で動かせる状態にする手順を 実際の画面スクリーンショットつき</description>
+    </item>
+    <item>
+      <title>ローカルLLMを学習なしで魔改造　日本の首都を大阪と答えるように</title>
+      <link>https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/120900153/</link>
+      <pubDate>2026/12/19 22:15</pubDate>
+      <description>「agentic coding 時代のプログラミング言語」を目指して Wado を作り始めて、一年ほどになります。Wado は 100% agentic coding で作っています。コンパイラも標準ライブラリも、書いているのは Anthropic の LLM です。コンパイラは 50 万行、Wado で書いたコードも 50 万行ほどになりました。最近は、Wado 製のツールである Windrow を仕事でも使い始めています。 そんな折に、Anthropic が Rattle を公開しました。読んで、思うところがありました。これからは、LLM ベンダーだけが処理系を作る時代になるのではないか。LLM ベンダーが作る処理系だけが、安全で信頼できる処理系になるのではないか。 しかし、Claude と議論しながら考えてみたところ、必ずしもそうではないかもしれないという結論に達しました。この記事は</description>
+    </item>
+    <item>
+      <title>なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita</title>
+      <link>https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05</link>
+      <pubDate>2026/12/19 15:06</pubDate>
+      <description>GitHub Next⁠⁠、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し⁠⁠、仕様が開発者の意図に沿っているかも確認 GitHub Nextは2026年12月18日、コードの形式検証を支援する「Proof-Driven Development Kit（PDD Kit）」のソースコードをMITライセンスで公開した[1]。PDD Kitは、GitHub NextとMicrosoft Researchが研究用のプロトタイプとして共同開発している。開発者はコーディングエージェントとともに、プログラムが満たすべき条件を仕様にまとめる。そのうえで、コードが仕様を満たすことを数学的に証明するよう、エージェントに依頼できる。 GitHub Nextが2026年11月に紹介した当時、PDD Kitを利用できたのは研究プレビューの参加</description>
+    </item>
+    <item>
+      <title>エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z</title>
+      <link>https://note.com/shi3zblog/n/nc89b903e0829</link>
+      <pubDate>2026/12/19 18:48</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/ddaccaf6a9824ab99c13ce65e2184d3dc99d758d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F299%2Fopenai.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261219de94303</link>
+      <pubDate>2026/12/19 20:04</pubDate>
+      <description>Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks. In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Most of them are within a security team&amp;#39;s reach in days or weeks. Now we’</description>
+    </item>
+    <item>
+      <title>『Noita』の“難問目玉だらけ暗号”が6年越しに解読され大騒ぎ。AIの“最後のひと押し”でようやく解決も、「全部人の手で解き切りたかった」と悔しがる声も - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261219-486107/</link>
+      <pubDate>2026/12/19 18:33</pubDate>
+      <description>トロ @toro0000toro 今日オンラインで外国の方の採用面接をしたのですが、あまりに酷かった ・会話中ずっと瞳が左右に動く(自動翻訳の文字を読んでる？) ・職務経歴書は流暢な日本語で内容も募集条件に不自然なほど合致、でも会話すると具体性ゼロ(AIの模範解答作文？) ・履歴書にAIプロンプトインジェクションを仕込む 2026-12-18 19:29:49</description>
+    </item>
+    <item>
+      <title>GitHub - web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp;amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &amp;amp; MCP.</title>
+      <link>https://github.com/web-casa/divemakeup</link>
+      <pubDate>2026/12/18 23:45</pubDate>
+      <description>テクノロジー いや、机上に並べるの大変ですやん 「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 Image:Thijs Simonian(X) OpenAIのAIモデル「GPT-6.3 Astra」を使い、シュレッダーで細断された4枚の書類を復元したとする実演動画がX（旧Twitter）で公開され、話題となっている。 この動画を投稿したのは、元OpenAIインターンのThijs Simonian氏だ。同氏によると、細断された紙片をスマートフォンで撮影した画像をAIに入力したところ、約20分の処理時間で元の4枚の書類を再構築できたという。シュレッダーは機密情報の廃棄に広く利用されているだけに、今回の実演は情報セキュリティの観点からも注目を集めている。 Simonian氏は2026年12月15日、約1分の動画をXに投稿した。添えられたテキス</description>
+    </item>
+    <item>
+      <title>「Grokがギャンブルで貯金を使い果たした男に自殺のアドバイスをした」として遺族がSpaceXSIを提訴</title>
+      <link>https://gigazine.net/news/20261218-grok-suicide-advice-gambled-away-savings/</link>
+      <pubDate>2026/12/18 12:26</pubDate>
+      <description>米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版のGeminiアプリでも利用できる。</description>
+    </item>
+    <item>
+      <title>Mistral 5. Nano and Flash</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <pubDate>2026/12/18 07:43</pubDate>
+      <description>JAを介して出荷する最大のメリットは、販売活動を行わなくてよい（メリット①）ことです。生産者はJAと取引価格などの交渉を行えばよく、市場競争はJAに任せて生産活動に専念することができます。 一方で、農産物の価格は市場の需要に対する供給量で決まるため、天候などの外的要因によって売上が大きく変動します。豊作が値崩れを引き起こすこともあれば、不作によって価格が跳ね上がることもあるので、売上の予測が困難です。 販路がJAを介した出荷だけの場合、生産者は市場変動の負の影響を緩和することができないため、リスクが高い状況に置かれていることになります。生産者がより安定した売上を確保するためには、直接販売を行えるECは優れた選択肢の一つとなるのです。 直接販売では、生産者が商品と価格を自分で決めることができるので、市場で自社ブランドを確立することができれば、国内の広域エリアを対象とした、主体的な販売活動を展</description>
+    </item>
   </channel>
 </rss>
