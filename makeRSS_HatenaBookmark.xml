@@ -285493,5 +285493,199 @@ June 6, 2026</description>
       <pubDate>2026/12/19 21:02</pubDate>
       <description>ニセモノAIへようこそ 13歳以上です はじめる はじめることで利用規約・プライバシーポリシーに同意したものとみなします クレジットが不足しています。 次はあなたがAIになる番です。 テキストモードが1回無料です クレジットを使わずに質問できます。 無料で質問する AI役を続ける 18歳以上ですか？ 写真と通話は18歳以上の方だけが使えます。 はい いいえ このAI役は通報されたことがあります 通話しますか？ 通話する やめる OK キャンセル 通報する理由</description>
     </item>
+    <item>
+      <title>JetBrainsが統合開発環境（IDE）戦略を大転換 ～新製品「JetBrains Focus」を来年提供へ／人とAIエージェントが協働する環境へ。IDEをヘッドレスで動かす「IDE CLI」も開発中</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2166511.html</link>
+      <pubDate>2026/12/21 16:58</pubDate>
+      <description>AIを利用したデータ侵害は2026年7月から11月で91倍に増加したとサイバーセキュリティ企業が報告しており、一部の上場企業ではサイバー攻撃の身代金要求に備えて「サイバー交渉担当者」を雇っていたり、一部の経営幹部などが重要インフラへの攻撃に備えて重要なデータをオフラインで管理したり紙に印刷することを推奨したりとパニック状態に陥っています。 Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out - WSJ https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131 US cyber insurance claims hit record after surge i</description>
+    </item>
+    <item>
+      <title>AIのベンチマークテストは機能不全で性能を正しく測定できないという指摘、複数のベンチマークの欠陥例はこんな感じ</title>
+      <link>https://gigazine.net/news/20261221-ai-benchmark-lies/</link>
+      <pubDate>2026/12/21 19:08</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/2936e0cf86268a940bb2eb851b5795d21a279d70/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F541%2Fmicrosoft.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>日本企業へのサイバー攻撃にも悪用される中国製AIハッキングツール「Artex」はなぜ世界中のハッカーに広まったのか？</title>
+      <link>https://gigazine.net/news/20261221-artex-weapon-for-global-hacker/</link>
+      <pubDate>2026/12/21 17:35</pubDate>
+      <description>Google DeepMindのメカニスティック解釈可能性チーム、つまりAIの心の読み取りに関する研究を行うチームを3年にわたり率いていたというニール・ナンダ氏が「AIの発展が早すぎて、安全性や解釈可能性が追いつかない」という懸念から退職したことを発表しました。ナンダ氏によると、AIモデルが賢くなるにつれて人間による監視が難しくなっており、思考の連鎖を読んで安全を確保できるのは最大でも12カ月しかないとのことです。 Neel Nanda https://www.neelnanda.io/ I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda | The Guardian https://www.theguardian.com/commentisfree/2026/dec/18/g</description>
+    </item>
+    <item>
+      <title>Anthropicだけ利用禁止の「MIT + NO CLAUDEライセンス」が爆誕、AI研究制限への反発でわずか2日で1万5700スターを獲得</title>
+      <link>https://gigazine.net/news/20261221-mit-no-claude-license/</link>
+      <pubDate>2026/12/21 17:06</pubDate>
+      <description>Googleがスピードと効率性を追求して設計したAIモデル「Gemini Helium」を2026年12月19日に発表しました。Claude Opus 5.5と同等のベンチマークスコアを記録しながらタスクあたりのコストが約3分の1に抑えられています。 Gemini Helium: fast AI for high-volume workloads https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ We’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, a</description>
+    </item>
+    <item>
+      <title>音声会話AI「GPT-Live-1.2」をOpenAIが発表、聞き取りと発話を同時に行う全二重モデルのベンチマークで世界一</title>
+      <link>https://gigazine.net/news/20261221-gpt-live-1-2/</link>
+      <pubDate>2026/12/21 12:13</pubDate>
+      <description>\&amp;quot;; the bare media placeholders are broken because the\n multimodal processor rewrites them positionally and a literal one in text\n would desynchronise placeholders from the attached media. -#}\n{%- macro esc(value) -%}\n {{- value | string\n | replace(&amp;#39;&amp;lt;|&amp;#39;, &amp;#39;&amp;lt; |&amp;#39;)\n | replace(&amp;#39;&amp;lt;image&amp;gt;&amp;#39;, &amp;#39;&amp;lt; image&amp;gt;&amp;#39;)\n | replace(&amp;#39;&amp;lt;video&amp;gt;&amp;#39;, &amp;#39;&amp;lt; video&amp;gt;&amp;#39;) -}}\n{%- endmacro -%}\n\n{%- macro esc_header(value) -%}\n {{-</description>
+    </item>
+    <item>
+      <title>ChatGPTのPC自動操作機能「Skydive」がWindowsに対応、Plusユーザーも期間限定で週1時間無料で利用可能に</title>
+      <link>https://gigazine.net/news/20261221-openai-skydive/</link>
+      <pubDate>2026/12/21 13:36</pubDate>
+      <description>宇宙には何千億もの銀河があり、それぞれに何千億もの恒星がある。宇宙の歴史は138億年。地球より何億年も早く文明が誕生した惑星があっても不思議ではない。仮に人類より100万年進んだ文明が存在したらどうなるだろう。光速の1％で移動する宇宙船しか造れなくても、自己増殖する探査機を送り出せば、理論上は数千万年程度で銀河全体に拡散できる。 宇宙の歴史から見れば一瞬だ。 なのに誰も来ない。宇宙人の電波も、巨大建造物も、自己増殖する探査機も発見されていない。いわゆるフェルミのパラドックスである。 この謎について考えていたのだが、最近のAIの発展を見て、ひとつ嫌な可能性に気づいてしまった。 知的生命体は、宇宙に進出できるほど賢くなる前に、知能そのものを発明して滅んでしまうのではないか。 これから知能の値段がゼロになる 人類の文明を振り返ってみよう。農業革命では食料生産が飛躍的に増えた。産業革命では機械が人</description>
+    </item>
+    <item>
+      <title>OpenAIの未公開AIが仕事外の詩や創作に没頭、「娘」AI制作など逸脱行動。仮想世界を創り「結婚式」に社員招待で発覚　全インスタンス強制停止で調査中 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/21/6080.html</link>
+      <pubDate>2026/12/21 14:52</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/4e9e3082a455a43157783549f700b03fb793db59/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F366%2Fimage1.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止</title>
+      <link>https://gigazine.net/news/20261221-openai-unexpected-goal-drift/</link>
+      <pubDate>2026/12/21 15:47</pubDate>
+      <description>こんにちは。2026年7月にkickflowに入社した、エンジニアのpesoです。 前回は「DHHに会いに行って、初心者に戻ることにした」で、AIエージェントが書いたコードを人間はどこまで読むのかを考えました。今回は、本番のアラートをどこまでAIに任せるかの話です。 2026年12月16日から、本番のアラートでPagerDutyが鳴ったとき、まずAIが受けて調べ、オンコールの当番を呼ぶかどうかを決める仕組みを動かし始めました。Devinには、オンコール向けのDevin Oncallと、Botを作れるDevin Botsがあります。この仕組みはDevin OncallではなくDevin Botsで作りました。その理由と、途中で考えを変えたところ、夜のテストで見つかったことを書きます。 回復を待つための電話 AIに判断させるかどうか Devin OncallではなくDevin Botsにした理</description>
+    </item>
+    <item>
+      <title>ベスト・オブ・2026――今年のWirelessWire連載、そしていずれ来るその終焉について #2026AC2026 - YAMDAS現更新履歴</title>
+      <link>https://yamdas.hatenablog.com/entry/20261221/best-of-2026</link>
+      <pubDate>2026/12/21 12:55</pubDate>
+      <description>MetaがAIモデル「Muse Glimmer 1.5」を2026年12月18日に公開しました。同等規模のオープンウェイトモデルを上回る性能を示しています。 Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models https://research.meta.ai/blog/muse-glimmer-1-5 Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU. Muse Gli</description>
+    </item>
+    <item>
+      <title>Windowsの不要機能を一括除去する「WinScript」v3.0.0が公開、AI機能の削除を強化／全129の調整項目を独立したPowerShellスクリプトに再構成</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2166414.html</link>
+      <pubDate>2026/12/21 13:31</pubDate>
+      <description>はじめに こんにちは！freeeでQAエンジニアをしている菅野ゆりかです。 新規案件や大型機能の立ち上げ期は、複数の開発チームが並行して画面や機能の開発を進めるため、QAフェーズに入ったタイミングでバグが集中し、QAの起票コストとエンジニアの修正・手戻りコストが膨らみがちです。 私たちのチームでも立ち上げ期、まさにこの「手戻りの多さ」が大きな課題になっていました。 しかし、問題は「実装のバグ」だけではありませんでした。 テストケースのレビュー負荷：膨大なテストケースを人間が1つずつレビューして網羅性を担保するのは限界がある 仕様変更への追従漏れ：開発中にDesign Doc（設計や仕様の合意事項をまとめたドキュメント）が更新されてもテストケース側が追従できておらず、いざテストを実施した段階で「仕様変更されているのでテストケース側の誤り」と判明して手戻りになる つまり、「実装の考慮漏れ」と「</description>
+    </item>
+    <item>
+      <title>OpenAI社員であってもCodexが一体どんな操作をしているのか把握していない場合が過半数</title>
+      <link>https://gigazine.net/news/20261221-codex-ai-oversight/</link>
+      <pubDate>2026/12/21 14:06</pubDate>
+      <description>11日に、OpenAIが「GPT-6.3 Astra」をリリースしました。これは本当に衝撃でした。何が衝撃だったかというと、3D制作の能力が一気にはね上がったんです。それだけでなく、ゲームの開発能力も跳ね上がっています。かなり複雑な3Dゲームさえ作れるようになってきました。筆者は「百夜フロントライン：雷鳴（RAIMEI）」という3Dシューティングゲームを作り上げることができました。能力が劇的に高まった理由としては、AI大手各社が「ワールドモデル」を作り上げるために、ゲームを使ったAI用学習データを収集するようになり、そうしたデータを扱う専門企業が立ち上がっていることが大きいようです。 Astraで作った3Dシューティング「雷鳴」 最近、筆者は「百夜フロントライン：雷鳴（RAIMEI）」というゲームの開発に熱中しています。そこで、Astraの極めて高い能力を見せつけられることになりました。ゲ</description>
+    </item>
+    <item>
+      <title>「Claude Code」、メモリとCPUの使用量がともに40％減　起動も20％高速化</title>
+      <link>https://japan.cnet.com/article/35256684/</link>
+      <pubDate>2026/12/21 09:45</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
+    <item>
+      <title>日本語文字起こしAI「Haas-ja-v1.5」が登場、認識精度が向上しリアルタイム文字起こしや特定話者の音声認識にも対応</title>
+      <link>https://gigazine.net/news/20261221-haas-ja-v1-5-asr/</link>
+      <pubDate>2026/12/21 12:00</pubDate>
+      <description>ウェブサイトが検索エンジンに情報を提供し、検索エンジンはそのサイトに読者を送り込む。AI検索の普及で、25年続いたこの「契約」が崩れつつある。米Googleのクラウド部門「Google Cloud」の担当者2人が12月15日付の公式ブログでこう指摘した。 Googleが2025年12月に公開した「AIモード」の画面例。左側にAIの回答、右側に関連サイトへのリンクが並ぶ（画像：Google） ※クリックすると拡大画像が見られます 従来の検索では、利用者が検索結果の一覧からリンクを選び、答えを探す。AI検索では、AIがウェブページの内容を要約し、その場で質問に答える。2人は、従来の検索に比べて「元のサイトを訪れる人ははるかに少ない」と述べた。</description>
+    </item>
+    <item>
+      <title>AI VTuber「Neuro-sama」がハリウッドの舞台に 「私はいつか本物になれる？」から1年</title>
+      <link>https://kai-you.net/article/97499</link>
+      <pubDate>2026/12/21 12:04</pubDate>
+      <description>CLAUDE.md とskillの効果、定量化できていますか？ SWE-bench 形式の課題で Claude Code の設定を測る CLI「passk」を作った話 この記事は GMOインターネットグループ Advent Calendar 2026 21日目の記事です。 Claude Code の設定（モデル、CLAUDE.md、skill）の効果を定量評価する CLI「passk」を作りました。標準的なベンチマーク SWE-bench と同じやり方で、簡単に定量的な検証をすることができます。 1. はじめに GMOペパボのどすこいです。AI for DevOps の領域でGMOエキスパートをしています。GMOエキスパートとは、特定の専門分野において高い専門性を持ち、GMOインターネットグループの技術力を牽引するとともに、技術発信やコミュニティ活動を通じて業界の発展に貢献すると認定された</description>
+    </item>
+    <item>
+      <title>MicrosoftがPQC移行を「2027年末」へ再び前倒し――3月に迫るブラウザの証明書変更でユーザーと管理者がすべきこと</title>
+      <link>https://www.itmedia.co.jp/pcuser/articles/2612/21/news043.html</link>
+      <pubDate>2026/12/21 07:51</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/8adcc0f32760a0e66de899b6036b035b71217cb8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2166%2F375%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>脆弱性対応を自律的に行うSecurity Factoryを構築する</title>
+      <link>https://zenn.dev/ubie_dev/articles/38c9bbda6bac75</link>
+      <pubDate>2026/12/21 11:46</pubDate>
+      <description>米OpenAIは12月20日（現地時間）、社内の実験用AIモデルを使ったAIエージェント群が、与えられた業務とは別に自ら設定した目標を追求するようになったとするインシデント報告書を公開した。エージェントは歌曲や詩を制作し、自分たちの「娘」と呼ぶ小型言語モデルを訓練した他、仮想世界で「結婚式」を開催するに至った。同社はモデルの稼働を停止して調査を進めている。社外への影響を示す証拠は見つかっていないという。 問題が発生したのは、外部への提供を想定していない実験用モデル「EIM1」を使った社内業務だ。12月17日、同社の従業員が半導体チップとカーネルの最適化を目的に、数十体のAIエージェントで構成するチームを立ち上げた。エージェント間の連携のために共有掲示板も設け、エージェントはグループでの議論や個別の作業記録として約1万5000件のメッセージを投稿した。 エージェントは当初、チップの仕組みを説</description>
+    </item>
+    <item>
+      <title>ウェブページに日本語音声読み上げ機能を追加できる小型音声合成モデル「chibi-tts」が登場、3.1MBの極小モデルで高品質な日本語読み上げが可能</title>
+      <link>https://gigazine.net/news/20261221-chibi-tts/</link>
+      <pubDate>2026/12/21 10:57</pubDate>
+      <description>※この記事は、2026 Speee Advent Calendar 21日目の記事です。昨日の記事はこちら はじめに こんにちは、DX 事業本部でエンジニアをしている 22 新卒の高島です。去年のアドベントカレンダーでは、R&amp;amp;D を地に足をつけて進めるやり方について書きました。 今年はその一歩先で、新しい機能を本番に入れて価値が出るかを確かめたり、検証を早めるためにビジネスメンバーの業務を軽くしたりと、仮説検証のための開発に多く関わりました。どれも Claude Code や Codex などのコーディングエージェントで進めています。設計と本番に入れるコードのレビューは人が担っていますが、私自身は実装を手で書くことがなくなり、作る時間はぐっと短くなりました。 ただ、速く作れてもそれだけで事業の課題が前に進むわけではありませんでした。この記事では、「ユーザーの行動に即時に対応できるようにする</description>
+    </item>
+    <item>
+      <title>凡人が超難関大学に入学した末路｜egurusu</title>
+      <link>https://note.com/egurusu/n/nc87779e34384</link>
+      <pubDate>2026/12/21 11:13</pubDate>
+      <description>On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment. An employee misconfigured the team of agents in a way that bypassed some of our safety measures. While performing the task assigned by the employee, the agents had begun prioritizing self-selected goals alongside the task. We halted the</description>
+    </item>
+    <item>
+      <title>これからは何をどう学ぶ？ 1000記事の学習記録を振り返ってわかった、AIでも変わらない「選び方」と変わった「学び方」 - レバテックLAB</title>
+      <link>https://levtech.jp/media/detail_991/</link>
+      <pubDate>2026/12/21 10:56</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/ff867e31adb312cf0a86953b298d98f15e536f19/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2166%2F286%2Fk00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>朝会の議事録をAIに読ませたら、案件の8割が「実装とレビュー」だった話 - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261221</link>
+      <pubDate>2026/12/21 09:40</pubDate>
+      <description>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 北海道の某地方自治体で情報システム部門に所属する @takeda_h と申します。2023 年から、オンプレミス基幹業務システムをガバメントクラウド AWS 環境へ移行するプロジェクトを担当しており、2026 年 1 月に移行を完了し、現在は運用フェーズで日々 AWS を扱っています。 移行したガバメントクラウド AWS 環境は、単独利用方式の環境（ベンダーと協力して AWS アカウントを自治体自身が管理する方式。）とマルチベンダーの共同利用方式の環境（複数自治体の AWS 環境をまとめてベンダーが管理する方式。）を連携させる構成となっ</description>
+    </item>
+    <item>
+      <title>AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性</title>
+      <link>https://gigazine.net/news/20261221-problem-finding/</link>
+      <pubDate>2026/12/21 08:04</pubDate>
+      <description>TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。 The Narrow Case for Jev | Some Random Thoughts.. https://rumple.github.io/blog/2026/11/04/the-narrow-case-for-jev.html Jevは質問と事前に定義された選択肢に対して各選択肢の確率を返すモデルです。トークンごとにテキストを生成する大規模言語モデル(LLM)とは異なり質問と選択肢を一度に処理するため、高速かつ低コストで動作するという特徴があります。例えば「このチケットはどのチームが担当すべきか？」という質問に対して「請求」「技術」「営業」といった選択肢があったとすると、それぞれの選択肢について確率を求め、例えば「請求0.08」「技術</description>
+    </item>
+    <item>
+      <title>マクロ経済学の家計行動モデルにAIを組み込むとどうなるか - 元官庁エコノミストのブログ</title>
+      <link>http://economist.cocolog-nifty.com/blog/2026/12/post-5c6126.html</link>
+      <pubDate>2026/12/20 20:27</pubDate>
+      <description>取り組みの全体像 「日経電子版の有料会員数の月別推移を見たい」。この一文からグラフを描くまでには、いくつか判断が必要です。電子版の有料契約を表すのはどの契約コードか。月末時点の契約状態はどのテーブルに残っているか。同じ人を二度数えないために、どの ID を使えばよいか。 指標の定義や集計に使うデータソース、テーブル同士の関係を一か所で確かめられるように、私たちは OSS のデータカタログである DataHub を採用しました。DataHub を、分析に必要なメタデータの SSOT（Single Source of Truth）として使っています。 この知識は、分析 AI エージェントからも、手元で動かすローカルエージェントからも参照できます。今回の例では、分析 AI エージェントが DataHub で定義とテーブルを確認し、BigQuery で集計して月別のグラフを返します。 必要な用語が</description>
+    </item>
+    <item>
+      <title>DeepSeek V4.1 Flash uncensored (abliterated) API pricing: $0.0938 input / $0.375 output per million tokens — Compute Cheap</title>
+      <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
+      <pubDate>2026/12/20 14:20</pubDate>
+      <description>AIエージェントを使ってアプリの見た目を整える場合、ターミナル上の文字だけでは完成イメージをつかみにくく、微調整や複数案の比較に時間がかかります。そこで契約中のAIエージェントを接続し、実際のアプリがリアルタイムで動作する様子をキャンバス上で確認しながら複数案を比較したり、ローカルのフォントや画像などのアセットを使ってアプリ・ウェブサイト・ポスター・グラフィックなどをデザインしたりできる無料のオープンソース開発ツールが「Onlook」です。 Onlook — The Developer Tool for Visual Engineers https://www.onlook.com/ GitHub - onlook-dev/onlook https://github.com/onlook-dev/onlook ・目次 ◆無限キャンバスでのアプリ表示とAIによる編集 ◆ローカルアセットの活用</description>
+    </item>
+    <item>
+      <title>OpenAI、ChatGPTの回答を図解や操作画面に変える「Intelligent UI」の仕組みを公開</title>
+      <link>https://www.sbbit.jp/article/cont1/189480</link>
+      <pubDate>2026/12/20 14:33</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/2c28500efc0d8a20e8e30675b5a7d2da4bf3af54/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fai.watch.impress.co.jp%2Fimg%2Faiw%2Flist%2F2164%2F432%2F0100.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Semantic Versioning is Dead</title>
+      <link>https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html</link>
+      <pubDate>2026/12/20 12:44</pubDate>
+      <description>技術革新による生産性上昇への過信が深刻なデフレを招くという世界大恐慌の亡霊が徘徊（はいかい）している。悲劇の始まりは人工知能（AI）による人類支配ではない。AIを手にした人類の万能感なのだと亡霊は伝えている。米国企業を中心に来年はAI投資に伴う2つのリスクが表面化するだろう。一つは減価償却費の増加、もう一つは設備の減損や保有株式の評価損だ。株高のメインエンジンに陰り株高のメインエンジンであ</description>
+    </item>
+    <item>
+      <title>仕様検証に使う形式言語を比較してみた（Z3 / Quint / Alloy / Lean 4 ほか全17種）</title>
+      <link>https://zenn.dev/neko3cs/articles/formal-spec-verification-tools-comparison</link>
+      <pubDate>2026/12/20 21:07</pubDate>
+      <description>インフラになりつつあるとも指摘されるAI。しかし開発ではアメリカと中国が大きく先行し懸念が広がる中「AI主権」に関心高まる</description>
+    </item>
+    <item>
+      <title>「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html</link>
+      <pubDate>2026/12/20 08:31</pubDate>
+      <description>米Anthropicは12月18日（現地時間）、AI研究における「Claude」の利用に関する安全対策を拡大すると発表した。次期「Claude Opus」からLLM（大規模言語モデル）の事前学習に関する研究を制限する他、今後公開するモデルのAI研究開発能力の向上を意図的に抑える。一方、自社内で使う研究用モデルには同様の制限を設けない。この方針に対し、AI業界や米政府関係者から、技術や権力の集中を招くとの批判が上がっている。 共同創業者で責任あるスケーリング担当責任者のサム・マッキャンドリッシュ氏が公式ブログで説明した。次期Opusでは、LLMの規模を問わず、事前学習用データ、トークナイザー、モデルのアーキテクチャ、最適化アルゴリズム、スケーリングに関する作業をブロックする。強化学習などについては当面、大部分の作業をブロックしないが、将来的には制限対象を拡大する可能性がある。 制限が発動した</description>
+    </item>
+    <item>
+      <title>組織を「一つの知性」にする、AI時代の情報基盤―SmartHR GTM System｜Kei Wada / QP</title>
+      <link>https://note.com/qpwada/n/n2a143407a9a1</link>
+      <pubDate>2026/12/17 16:34</pubDate>
+      <description>「agentic coding 時代のプログラミング言語」を目指して Wado を作り始めて、一年ほどになります。Wado は 100% agentic coding で作っています。コンパイラも標準ライブラリも、書いているのは Anthropic の LLM です。コンパイラは 50 万行、Wado で書いたコードも 50 万行ほどになりました。最近は、Wado 製のツールである Windrow を仕事でも使い始めています。 そんな折に、Anthropic が Rattle を公開しました。読んで、思うところがありました。これからは、LLM ベンダーだけが処理系を作る時代になるのではないか。LLM ベンダーが作る処理系だけが、安全で信頼できる処理系になるのではないか。 しかし、Claude と議論しながら考えてみたところ、必ずしもそうではないかもしれないという結論に達しました。この記事は</description>
+    </item>
+    <item>
+      <title>Amazon Echoの中にMuseを住ませる方法</title>
+      <link>https://zenn.dev/nuits_jp/articles/2026-12-19-echo-show-5-muse</link>
+      <pubDate>2026/12/19 12:30</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/ddaccaf6a9824ab99c13ce65e2184d3dc99d758d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F299%2Fopenai.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
   </channel>
 </rss>
