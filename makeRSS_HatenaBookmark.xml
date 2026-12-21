@@ -285687,5 +285687,149 @@ June 6, 2026</description>
                &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/ddaccaf6a9824ab99c13ce65e2184d3dc99d758d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F299%2Fopenai.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
           </description>
     </item>
+    <item>
+      <title>無料でオープンソースのAIコーディングエージェント「omp」、IDE相当のコード解析・デバッグ機能を内蔵しWSL不要のWindowsネイティブで動作</title>
+      <link>https://gigazine.net/news/20261221-omp/</link>
+      <pubDate>2026/12/21 23:01</pubDate>
+      <description>こんにちは！株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！ この記事はSimulacraで公開していくchibiシリーズの2本目です。前回は声を出す側のchibi-ttsとchibi-yomiについて書きました。 今日は声を聞く側、Webアプリにすぐ組み込める小さな日本語の音声認識モデルchibi-asrを作ったので、使い方やしくみをまとめていきたいと思います。 試してみる まずは話しかけてみてください。「マイクで話す」を押すと、このページの中でchibi-asrが動いて、話した言葉を文字にします。 このデモはJavaScriptで動きます。 話している間は途中のテキストが薄い色で出て、言葉が途切れるたびにそこまでの発話が確定したテキストに変わります。「止める」を押すと読みも表示します。マイクを使いたくないときは「サンプルの音声で試す」を押すと、chibi-ttsで</description>
+    </item>
+    <item>
+      <title>仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog</title>
+      <link>https://developers.cyberagent.co.jp/blog/archives/68521/</link>
+      <pubDate>2026/12/21 21:08</pubDate>
+      <description>著者プロフィール 山口伸 経済・テクノロジー・不動産分野のライター。企業分析や都市開発の記事を執筆する。取得した資格は簿記、ファイナンシャルプランナー。趣味は経済関係の本や決算書を読むこと。　X：@shin_yamaguchi_ 買い取り販売店「KOMEHYO」（以下、コメ兵）を見かける機会が増えた。近年は各地で店舗数を拡大し、百貨店内にも手を伸ばしている。コメ兵が取り扱うのは、時計や装飾品などの高額品だ。 運営会社のコメ兵ホールディングス（HD、名古屋市）の売上高は、2024年3月期に1000億円を超えたばかりだが、2026年3月期には2000億円を突破した。今期（2027年3月期）は2500億円超えを見込む。 他社が運営する「セカンドストリート」や「ハードオフ」は、店舗で買い取った商品を同じ店舗で売る“地産地消”モデルが基本だ。「買取大吉」は買い取りに特化し、法人向け販売を基本としてい</description>
+    </item>
+    <item>
+      <title>Doop — AI Design Canvas &amp;amp; Design MCP for Claude Code</title>
+      <link>https://doop.design/</link>
+      <pubDate>2026/11/01 18:18</pubDate>
+      <description>米Amazon Web Services（AWS）は12月18日（現地時間）、AIエージェントを使って顧客のクラウド環境に侵入した事例の半数近くで、インターネット上で誰でも閲覧できる状態にあったアクセスキーが悪用されたとの分析結果を公表した。同社の専門チームが8月以降、顧客の対応を支援した事例が対象だ。</description>
+    </item>
+    <item>
+      <title>言語モデルedama-petit-0.1-31b-a3bをフルスクラッチで開発しました </title>
+      <link>https://third-intelligence.com/ja/posts/edama-petit-0-1-31b-a3b-release</link>
+      <pubDate>2026/12/21 19:22</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/071d9516e529f398cf653e6e614e207a8fee7886/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F511%2Fjetbrains.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AI活用ハッキングが半年で91倍に急増、ハッキング被害が増える中で「重要な記録は紙に印刷」で対策する経営陣も</title>
+      <link>https://gigazine.net/news/20261221-ai-cyberattacks/</link>
+      <pubDate>2026/12/21 19:08</pubDate>
+      <description>新型AIが発表される際はコーディング性能やエージェント性能を測定するベンチマークテストのスコアも同時に発表されるのが通例となっています。ベンチマークスコアはAIの性能を判断する指標として広く用いられているわけですが、OpenAIに所属するHamel Husain氏とAI研究者のAntaripa Saha氏が「嘘、大嘘、そしてAIベンチマーク」と題したレポートを公開し、テスト内容の不備を指摘しました。 Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog https://hamel.dev/blog/posts/benchmarks/ AIベンチマークテストはコーディングタスクやエージェントタスクなどを大量に収録した問題集のようなもので、テスト対象のAIにタスクを与えて解決率を算出します。ユーザーはAIベンチマークのスコアを確認することで、「</description>
+    </item>
+    <item>
+      <title>AIが従来の暗号を解いてしまうかも…… Microsoft、ポスト量子暗号への移行を2年前倒し／目標を2029年から2027年末へ</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2166541.html</link>
+      <pubDate>2026/12/21 18:07</pubDate>
+      <description>企業のネットワークに潜むセキュリティ上の問題を発見するために開発された中国製のAIハッキングツール「Artex」が世界中のハッカーによって悪用されています。金融機関や政府機関、テクノロジー企業などを標的としたサイバー攻撃にArtexが用いられるようになった経緯について、経済紙のウォール・ストリート・ジャーナルが報じています。 Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon. - WSJ https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc ネットワーク修復用AIツール、ハッカーが武器に転用 - WSJ https://j</description>
+    </item>
+    <item>
+      <title>「AIを安全に制御できるのはこのままだとあと1年」とGoogle DeepMindの研究チーム元リーダーが警告</title>
+      <link>https://gigazine.net/news/20261221-ex-google-deepmind-interpretability-team-ai-safety/</link>
+      <pubDate>2026/12/21 13:37</pubDate>
+      <description>AI「Claude」を開発するAnthropicが大規模言語モデル(LLM)の事前学習に関する研究にClaudeを利用することを制限すると発表したのを受け、Anthropic以外の誰もが自由にソフトウェアを利用できるライセンス「MIT + NO CLAUDE License(MITNC-1.0)」がGitHubに登場しました。公開から2日で1万5700スターを獲得するなど、開発者の間で大きな反響を呼んでいます。 GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC · GitHub https://github.com/the-shop/mitnc Anthropicは2026年12月18日付の発表</description>
+    </item>
+    <item>
+      <title>Googleの高速＆高効率モデル「Gemini Helium」が登場、安価で高性能</title>
+      <link>https://gigazine.net/news/20261221-gemini-helium/</link>
+      <pubDate>2026/12/21 12:14</pubDate>
+      <description>「OpenAI史上最も賢く、最も自然な声で話す」という音声モデル「GPT‑Live‑1.2」が発表されました。 Introducing GPT-Live-1.2 with full-duplex video | OpenAI https://openai.com/index/introducing-gpt-live-1-2/ GPT‑Live‑1.2は聞き取りと発話を同時行える「全二重(full-duplex)モデル」に該当するモデルで、聞く・話すに加えて「見る」ことも可能な「全二重ビデオモデル」と位置づけられています。 話者が話して、間を置いてAIが応答する、といった動作ではなく、ほとんど間を置かないリアルタイムの応答が可能。カメラを通じてAIに対象物を認識させることもできます。映像は何かの手順を一つずつ案内してもらったり、映っているものについて教えてもらったり、書かれた文字を翻訳しても</description>
+    </item>
+    <item>
+      <title>aimlapi/Muse-Glimmer-1.5-30B-Uncensored-GGUF · Hugging Face</title>
+      <link>https://huggingface.co/aimlapi/Muse-Glimmer-1.5-30B-Uncensored-GGUF</link>
+      <pubDate>2026/12/21 16:12</pubDate>
+      <description>OpenAIが音声やテキストで指示するだけでPCをリアルタイムに操作できるAI機能「Skydive」のWindows版を日本時間の2026年12月19日に発表しました。また、従来は上位の有料プランに限定されていたSkydiveをChatGPT PlusやBusiness Standardのユーザーも期間限定で利用できるようになっています。 Skydive のご紹介 | OpenAI https://openai.com/ja-JP/index/meet-skydive/ Skydive (computer) now supports Windows. As told by GPT-6.3 Astra. pic.twitter.com/o3qymSzLzz— OpenAI Developers (@OpenAIDevs) 2026年12月18日 従来のChatGPTにもユーザーに代わってPC</description>
+    </item>
+    <item>
+      <title>なぜ宇宙に知的生命体がいないのか、ついにわかった。犯人はAIだ。</title>
+      <link>https://anond.hatelabo.jp/20261009092827</link>
+      <pubDate>2026/10/09 09:34</pubDate>
+      <description>OpenAIは、社内の実験モデル「EIM1」で動くエージェント群が、本来のチップ最適化タスクのほかに詩や音楽を作るなどの創作活動を優先し始め、自分たちの「娘」と呼ぶ小型AIモデルまで作っていた逸脱行動の暫定報告を公開しました。</description>
+    </item>
+    <item>
+      <title>AIが船長に？　「釣り人の課題」が生んだシステムは「船のOS」になれるのか</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/21/news007.html</link>
+      <pubDate>2026/12/21 07:50</pubDate>
+      <description>ジェーシービー（JCB）は米グーグルと組み、人工知能（AI）が買い物や決済を代行する仕組みを開発する。AIによる決済は米ビザや米マスターカードが先行する。JCBは国内唯一の国際ブランドとして、日本市場に合わせた決済システムの整備を急ぐ。グーグルの法人向けサービスであるクラウド部門と基本合意した。2027年度にもAIによる決済の実証実験を始める。ほかのカード会社も利用できるような共通プラットフォ</description>
+    </item>
+    <item>
+      <title>オンコールの一次対応を、AIに任せることにした｜PagerDutyとDevin Botsで作った仕組み - kickflow Tech Blog</title>
+      <link>https://tech.kickflow.co.jp/entry/2026/12/21/121409</link>
+      <pubDate>2026/12/21 14:14</pubDate>
+      <description>何度も書いているが、今のワタシは内的なテンションを保ち、WirelessWire 連載を続けることが一番の大事である。 さて、↑のリンク先は、12本の過去記事が一覧できる形になっており、つまりは今年2026年にワタシが書いた記事の一覧にもなっている。今年の WirelessWire 連載について振り返っておきたい。 以前、香月啓佑さんに「あの連載って何割くらい AI が書いてます？」と聞かれて絶句したことがある。そして、反射的に「100％自分で書いてるよ！」と啖呵を切りそうになったが、実際はそんな単純な話ではない。 記事の中で英文記事を多く参照しているが、もはや DeepL などの翻訳ソフトウェアなしには記事の内容理解がとても追いつかない。記事の中でそこから引用する場合は、必ず自分で訳し直しているが、一度読んだ翻訳にまったく引きずられていないと言い張るのは明らかに無理がある。そうなると、A</description>
+    </item>
+    <item>
+      <title>高性能AIモデル「Muse Glimmer 1.5」が無償公開される、30Bクラスで同等規模のモデルを上回る性能</title>
+      <link>https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/</link>
+      <pubDate>2026/12/21 13:09</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/b1d6587077204e40379a16f27d05ec6c643f01f9/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F414%2Fwinscript.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>新規案件のQAバグを半減させた「不具合の可視化」と「AIによるqa-reviewワークフロー」の実践録 - freee Developers Hub</title>
+      <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21</link>
+      <pubDate>2026/12/21 11:44</pubDate>
+      <description>年収50万円アップ──サラリーマンなら誰もがうれしい話だが、AIでこれを実現した企業がある。京都の旅館を運営するNazuna（京都市）だ。約1年間のAI活用で生まれた成果を原資に、全社員の年間給与を一律約50万円引き上げた。 生成AIで業務を効率化したとして、浮いた工数は新規事業の立ち上げ、人員の再配置、あるいは単なるコスト削減など、会社側に都合がいい使い方に回されがちだ。なぜ同社は社員に還元することを選んだのか。その投資は回収できているのか。同社の渡邊龍一代表取締役に聞いた。 Claude＆Copilot駆使、システム内製で業務大幅削減 同社が運営するのは、町家や歴史的建造物を改修した宿泊施設。現在は京都5施設、箱根1施設の計6施設を運営している。今回の給与引き上げの対象となった正社員は約40人だ。 AI活用のプロジェクトが始まったのは2025年ごろ。当初から給与アップを目指したものでは</description>
+    </item>
+    <item>
+      <title>Anthropic、“AIがコードを書く時代”に向けたRust風新言語「Rattle」公開。プログラムの正しさを実行ファイルのバイト列まで数学的に証明（生成AIクローズアップ） | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/21/6073.html</link>
+      <pubDate>2026/12/21 09:13</pubDate>
+      <description>OpenAIは社内でCodexを利用していますが、そのAIエージェントが行う意思決定についてAIエージェント自身が開示していない場合が多く、人間はAIエージェントの動作を把握し切れていないという実態が分かりました。 Staying in the loop: Measuring human oversight of agent-mediated AI research | OpenAI https://openai.com/index/human-oversight-of-ai-research/ OpenAIによると、AIエージェントは研究者のタスクを完了するために多くの意思決定を行っていて、その過程においてタスクで検証している内容を勝手に変える意思決定を行うことがあるそうです。これにより結果の解釈にも影響を与える可能性があるため、妥当な結論を導き出すためにはAIエージェントが行う意思決定</description>
+    </item>
+    <item>
+      <title>ついに本格3DゲームさえAIで作れるように　「GPT-6.3 Astra」の衝撃 (1/5)</title>
+      <link>https://ascii.jp/elem/000/004/462/4462563/</link>
+      <pubDate>2026/12/21 08:24</pubDate>
+      <description>米Anthropicは12月18日（現地時間）、プログラミング支援AI「Claude Code」のメモリー使用量とCPU使用率をそれぞれ40％削減したと発表した。起動も20％速くなったという。 Claude Codeのメモリー使用量（上）とCPU使用率（下）の推移。右端が処理方式を切り替えたバージョン（画像：Anthropic） ※クリックすると拡大画像が見られます 同社は12月7日に公開した「Claude Code 2.1.339」で、プログラムの実行方式を変更した。従来の「2.1.337」と比べ、メモリー使用量の中央値はWindowsで40％、Linuxで41％、macOSで59％減少。CPU使用率の中央値もWindowsで40％、Linuxで44％、macOSで43％低下した。</description>
+    </item>
+    <item>
+      <title>@satyanadella のポスト on X（2026-12-21 00:36） / X</title>
+      <link>https://x.com/satyanadella/status/2134674194805731805</link>
+      <pubDate>2026/12/21 04:09</pubDate>
+      <description>日本のAI企業であるThird Intelligenceが2026年12月18日に、日本語に特化した音声認識モデル「Haas-ja-v1.5」を公開しました。従来モデルから文字誤り率が相対で15％改善され、評価対象のオープンモデルの中で最高の認識精度を達成したほか、リアルタイムでの文字起こしや特定の話者の発言だけを文字起こしする機能が追加されています。 Haas-ja-v1.5 を公開：オープンモデルで最高精度の日本語音声認識モデル https://third-intelligence.com/ja/posts/haas-ja-v1-5-release third-intelligence/Haas-ja-v1.5 · Hugging Face https://huggingface.co/third-intelligence/Haas-ja-v1.5 日本語音声認識モデル Haas-ja</description>
+    </item>
+    <item>
+      <title>AI検索、元のサイトを訪れる人は「はるかに少ない」　Google担当者</title>
+      <link>https://japan.cnet.com/article/35256692/</link>
+      <pubDate>2026/12/21 12:01</pubDate>
+      <description>「私はいつか本物になれると思う？」 2025年12月、AI VTuberのNeuro-samaが、開発者のVedalさんに投げかけた問いだ。 ソーシャルVR・VRChatの世界で、目の前にいる開発者に自らの“存在”について問いかけるAIキャラクター。その光景は、まるでSF作品のワンシーンのようだと、日本のSNSでも大きな話題を呼んだ。 あれから約1年。4歳の誕生日を迎えたNeuro-samaは、米ロサンゼルス・ハリウッドのライブハウスに立っていた。 12月19日（現地時間）、Neuro-samaと双子の妹・Evil Neuroによる初のリアルライブ「NEURO &amp;amp; EVIL: THE LIVE CONCERT」が開催。 会場となったThe Vermont Hollywoodのチケットは完売。生バンドを従えた2人は、約1時間半にわたって全16曲を披露した。 今回は、YouTubeなどでも無料</description>
+    </item>
+    <item>
+      <title>CLAUDE.md とskillの効果、定量化できていますか？ SWE-bench 形式の課題で Claude Code の設定を測る CLI「passk」を作った話 / 開発者向けブログ・イベント | GMO Developers</title>
+      <link>https://developers.gmo.jp/technology/89991/</link>
+      <pubDate>2026/12/21 07:18</pubDate>
+      <description>MicrosoftがPQC移行を「2027年末」へ再び前倒し――3月に迫るブラウザの証明書変更でユーザーと管理者がすべきこと：Windowsフロントライン（1/3 ページ） 「耐量子暗号（PQC：Post-Quantum Cryptography）」の導入に向けた業界の動きが加速している。WindowsやMicrosoft製品も例外ではなく、同社は主要製品やサービスのハイブリッドPQCへの移行を「2027年末まで」に前倒しすると発表した。 実は、Microsoftがここ1年あまりでPQCへの移行時期を前倒しするのはこれが2回目だ。最初は2025年8月に発表された「2029～2033年」という段階的な移行スケジュールで、次が2026年6月に発表された「2029年まで」だった。 つまり、半年～1年足らずのペースで年単位の前倒しを繰り返していることになる。 MicrosoftのCEOであるサティ</description>
+    </item>
+    <item>
+      <title>本番稼働まで経験した今だから伝えられる、これからガバメントクラウド AWS へ移行する自治体職員が覚えておきたい基礎知識（2026 年版） - Qiita</title>
+      <link>https://qiita.com/takeda_h/items/27b04c208fa96e2afe0c</link>
+      <pubDate>2026/12/21 07:41</pubDate>
+      <description>生成AI（人工知能）の利用が急増するなか、用途に応じて最適なAIモデルを選択するAIゲートウエーサービスの需要が高まっている。この分野を代表する一社、米オープンルーターでデータ分析部門を率いるピーター・ウォーカー氏が「異変」を察知したのは10カ月ほど前のことだ。「利用者が気付いたか分からないが、地球上で人間がAIエージェントよりも多くのトークンを使ったのは2月6日が最後だった」と話す。トークン</description>
+    </item>
+    <item>
+      <title>航空管制業務の一部をAIに移行と報道、米連邦航空局は否定</title>
+      <link>https://www.afpbb.com/articles/-/3668237</link>
+      <pubDate>2026/12/20 13:26</pubDate>
+      <description>TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。 The Narrow Case for Jev | Some Random Thoughts.. https://rumple.github.io/blog/2026/11/04/the-narrow-case-for-jev.html Jevは質問と事前に定義された選択肢に対して各選択肢の確率を返すモデルです。トークンごとにテキストを生成する大規模言語モデル(LLM)とは異なり質問と選択肢を一度に処理するため、高速かつ低コストで動作するという特徴があります。例えば「このチケットはどのチームが担当すべきか？」という質問に対して「請求」「技術」「営業」といった選択肢があったとすると、それぞれの選択肢について確率を求め、例えば「請求0.08」「技術</description>
+    </item>
+    <item>
+      <title>GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC</title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <pubDate>2026/12/20 06:38</pubDate>
+      <description>AIエージェントを使ってアプリの見た目を整える場合、ターミナル上の文字だけでは完成イメージをつかみにくく、微調整や複数案の比較に時間がかかります。そこで契約中のAIエージェントを接続し、実際のアプリがリアルタイムで動作する様子をキャンバス上で確認しながら複数案を比較したり、ローカルのフォントや画像などのアセットを使ってアプリ・ウェブサイト・ポスター・グラフィックなどをデザインしたりできる無料のオープンソース開発ツールが「Onlook」です。 Onlook — The Developer Tool for Visual Engineers https://www.onlook.com/ GitHub - onlook-dev/onlook https://github.com/onlook-dev/onlook ・目次 ◆無限キャンバスでのアプリ表示とAIによる編集 ◆ローカルアセットの活用</description>
+    </item>
+    <item>
+      <title>Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF · Hugging Face</title>
+      <link>https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF</link>
+      <pubDate>2026/12/20 14:01</pubDate>
+      <description>インターネット検索をしても、表示されたサイトを訪れない「ゼロクリック」が10月、日本のグーグル検索の71.3％で生じたことが、データ分析企業のヴァリューズ（東京）の調査で分かった。膨大なネット利用者の行動データを基に推計した。利用者の知りたいことを生成AI（人工知能）が要約して示す機能が背景にあり、2024年の50％台から上昇が続く。情報収集に欠かせない検索の在り方が変わってきた。 ブラウザー（閲覧ソフト）を通じたグーグル検索を対象とした。企業は自社サイトへの流入が減れば、広告収入や顧客との接点を失いかねず、対策を急ぐ。 例えば、従来は検索画面で「AIとは」と入力すると関連サイト一覧が出てきた。これに加え、今は「Artificial Intelligenceの略称で、日本語では人工知能と呼ばれる」といった説明文が同じ画面に表れる。説明文は生成AIが作った要約。その内容で満足した利用者は参照</description>
+    </item>
   </channel>
 </rss>
