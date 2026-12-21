@@ -285401,5 +285401,97 @@ June 6, 2026</description>
       <pubDate>2026/12/18 11:26</pubDate>
       <description>AIモデルの開発を手掛けるNoetra（東京都渋谷区）は12月18日、同社初の大規模言語モデル（LLM）を開発したと発表した。開発したモデルは2種類。同日から国内の法人・団体を対象に、非商用利用に限って申請の受け付けを始めた。 Noetraは、ソニーグループ、ソフトバンク、NEC、ホンダの4社を中心に設立したAI開発企業。国内44社から出資を受け、2026年7月に事業を開始した。研究開発にはPreferred Networksや産業技術総合研究所などの技術者も加わる。 同社は、経済産業省と新エネルギー・産業技術総合開発機構（NEDO）が推進する、AIロボットなどへの応用を見据えた国産AI基盤モデルの開発プロジェクト「FRONTia」に参画している。今回のLLMは、同プロジェクトにおける初の開発成果となる。 今回開発したモデルは、1100億パラメーターの「Noetra-110B」と、2260</description>
     </item>
+    <item>
+      <title>OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も　独自の目標を追求し、稼働停止に</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/21/2000004217/</link>
+      <pubDate>2026/12/21 11:29</pubDate>
+      <description>※この記事は、2026 Speee Advent Calendar 21日目の記事です。昨日の記事はこちら はじめに こんにちは、DX 事業本部でエンジニアをしている 22 新卒の高島です。去年のアドベントカレンダーでは、R&amp;amp;D を地に足をつけて進めるやり方について書きました。 今年はその一歩先で、新しい機能を本番に入れて価値が出るかを確かめたり、検証を早めるためにビジネスメンバーの業務を軽くしたりと、仮説検証のための開発に多く関わりました。どれも Claude Code や Codex などのコーディングエージェントで進めています。設計と本番に入れるコードのレビューは人が担っていますが、私自身は実装を手で書くことがなくなり、作る時間はぐっと短くなりました。 ただ、速く作れてもそれだけで事業の課題が前に進むわけではありませんでした。この記事では、「ユーザーの行動に即時に対応できるようにする</description>
+    </item>
+    <item>
+      <title>Unexpected goal drift during use of an internal model outside its approved safety case</title>
+      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
+      <pubDate>2026/12/21 09:07</pubDate>
+      <description>株式会社LayerX バクラク事業部 ヘルプデスク開発チーム ソフトウェアエンジニア 柴﨑優季 Webサービスやリアルタイム通信サーバーの開発、技術組織のマネジメントを経験した後、2026年10月に株式会社LayerXへ入社。バクラクでAIエージェント関連の機能開発を行う。知らないことを学ぶのが好きで、2010年から学んだことをブログに書き続けている。 @shibayu36　ブログ 最近「AIで何をどう学んだらいいのか、全然分からなくなってきた」という声を聞くことがあります。AIによって変化がとても激しくなり、新しい技術が次々に出てきて、開発のやり方もどんどん変わっています。このような時代において、学ぶものをどう選び、そしてどのように学べばいいでしょうか。 自分は学ぶことが好きで、2010年頃から学んだことを1000記事以上ブログに書いてきました。その記録を振り返ってみると、AIが実用的に</description>
+    </item>
+    <item>
+      <title>AI時代にWindowsは必要なのか?　新OS「KORA」が描くコンピュータの未来</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2166286.html</link>
+      <pubDate>2026/12/21 08:51</pubDate>
+      <description>はじめに この記事は 食べログアドベントカレンダー2026 の21日目の記事です。 こんにちは。 食べログカンパニー 開発本部 新規事業開発部 求人チームでチームリーダーをしている@itayaです。 今回は、AIと朝会の議事録を組み合わせて、案件の振り返りをより具体化した事例をご紹介します。 はじめに 振り返りの解像度が低い問題 うまくいかない案件、多いですよね ダメだった3つの方法 1. メンバーにヒアリングする 2. Asanaに全部入れてもらう 3. GitHubのコミットを分析する 朝会の議事録に答えがあった 毎朝の朝会が一次情報になる 今はAI時代 1日分の出力イメージ 分析結果から見えた改善 時間がかかっていたのはレビューだった 原因は小刻みなレビューだった レビューを1回に絞った 導入前後で工程の比率を比べる まとめ 振り返りの解像度が低い問題 うまくいかない案件、多いですよ</description>
+    </item>
+    <item>
+      <title>47歳にして初めて小説を書いた話</title>
+      <link>https://blog.tinect.jp/?p=91681</link>
+      <pubDate>2026/12/21 08:31</pubDate>
+      <description>AIは与えられた問題を素早く解決する能力に優れていますが、多くの問題において最も難しいのは「何を解決すべきか」を見極めることです。AIの教育や研究に取り組むfast.aiの共同創設者であるレイチェル・トーマス氏が、50年以上にわたる問題解決の研究成果とAIの開発方針が矛盾していると指摘しています。 AI Undermines Decades of Research on Effective Problem Solving – fast.ai https://www.fast.ai/posts/2026-12-09-problem-finding/ AIモデルは明確に定義された問題と条件を受け取り、解決策を提示するように設計されています。しかしこれまで美術や分子生物学、工業デザインなど幅広い分野で行われてきた研究では、解決すべき問題を見つけるまでの試行錯誤が重要であることが示されています。</description>
+    </item>
+    <item>
+      <title>Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/21/2000004214/</link>
+      <pubDate>2026/12/21 07:41</pubDate>
+      <description>「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？ State of JavaScriptは、JavaScriptに関する最大級の調査結果ですが、昨年の回答者が約1万2000人だったのに対して、今回は大幅に減少して約2600人となっています。 本調査の主催者であるSacha Greif氏はこの調査の冒頭で次のように書いています。 In a world where the developer profession itself is on the brink of major changes, arguing about React vs Vue just feels a bit anachronistic. 開発者という職業自体が大きな変革の瀬戸際にある今、ReactとVueをめぐって議論するのは少し時代錯誤</description>
+    </item>
+    <item>
+      <title>眠っていたEcho Show 5を再生！中身をLinux化してMetaのAI「Muse」専用端末にした｜noz.app</title>
+      <link>https://note.com/noz_app/n/nefff0f6cc9e8</link>
+      <pubDate>2026/12/20 22:28</pubDate>
+      <description>札幌のアプリ開発会社ラッコの代表、若林大悟さんは12月18日、iPhoneのサイドボタンから好きなAIに話しかけられるアプリ「HeyAny」をリリースしたとXで発表しました。若林さんは「Siri以外のAIをサイドボタンから呼び出したい人はぜひ！」と投稿しています。 iPhoneのサイドボタンから、好きなAIにすぐ話しかけられるアプリ「HeyAny」をリリースしました！ ・音声をその場で文字にして、好きなAIアプリへすぐ渡せる ・ショートカット経由で、Muse・ChatGPT・Claude・Gemini・Grok・Grok Botの音声会話や音声入力を直接起動できる Siri以外のAIをサイドボタンから呼び出したい人はぜひ！ apps.apple.com/app/apple-sto… — Daigo Wakabayashi (@frnk) December 18, 2026 日本ではiOS</description>
+    </item>
+    <item>
+      <title>AIは空気が読めない？　食事会の幹事を任せたら……元恋人もいるチャットに「今回は彼抜きで」　米社が実験</title>
+      <link>https://japan.cnet.com/article/35256673/</link>
+      <pubDate>2026/12/20 23:05</pubDate>
+      <description>ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにもわからん。だからなに。 ふわふわしたことしかわからなかった。 というわけで、自分でちょっと clone して眺めてみることにした。 候補にしてたネタがちょっと微妙だと思っていたから、タイミングがよかった。 概要と clone 概要 Rattle を超ざっくり言うと、書いたコードが意図したとおりに動くことを数学的に証明できる言語らしい。 文法は Rust に近い。 Rust に近いならとっつきやすい</description>
+    </item>
+    <item>
+      <title>タイムズ「PPCの行政指導、認識違う」　どう違うのか言い分を直接聞いてみた</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news007.html</link>
+      <pubDate>2026/12/19 08:06</pubDate>
+      <description>合理的期待形成と動学的最適化を前提としてきたマクロ経済学の家計行動モデルにAIを組み込むという &amp;quot;Structural Macroeconomics with AI Agents&amp;quot; と題するワーキングペーパーが全米経済研究所(NBER)から出ています。まず、ワーキングペーパーの引用情報は次の通りです。 Coppola, Antonio and Andreas Schaab (2026) &amp;quot;Structural Macroeconomics with AI Agents,&amp;quot;NBER Working Paper No.36089, National Bureau of Economic Research, Dec. 2026 続いて、NBERのサイトからABSTRACTを引用すると次の通りです。 ABSTRACT We propose a method for estimating and s</description>
+    </item>
+    <item>
+      <title>継続的に改善できるメタデータ基盤とAIでの活用について — HACK The Nikkei</title>
+      <link>https://hack.nikkei.com/blog/advent20261214/</link>
+      <pubDate>2026/12/20 13:30</pubDate>
+      <description>AIエージェントを使ってアプリの見た目を整える場合、ターミナル上の文字だけでは完成イメージをつかみにくく、微調整や複数案の比較に時間がかかります。そこで契約中のAIエージェントを接続し、実際のアプリがリアルタイムで動作する様子をキャンバス上で確認しながら複数案を比較したり、ローカルのフォントや画像などのアセットを使ってアプリ・ウェブサイト・ポスター・グラフィックなどをデザインしたりできる無料のオープンソース開発ツールが「Onlook」です。 Onlook — The Developer Tool for Visual Engineers https://www.onlook.com/ GitHub - onlook-dev/onlook https://github.com/onlook-dev/onlook ・目次 ◆無限キャンバスでのアプリ表示とAIによる編集 ◆ローカルアセットの活用</description>
+    </item>
+    <item>
+      <title>日沼諭史の「AI活用入門塾」 Claudeの「探索」がWebサイトやアプリのヒントに。トークンも節約できそう</title>
+      <link>https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html</link>
+      <pubDate>2026/12/18 11:55</pubDate>
+      <description>Semantic Versioning is Dead 2026-12-18 Semantic Versioning (&amp;quot;SemVer&amp;quot;) has been pretty good to us. As practiced over the past decade or so, SemVer is a set of practices to communicate to end users &amp;quot;what&amp;#39;s in the box&amp;quot; and enable them to manage the dependency upgrade process. As a Maintainer, the judicious bucketing of changes into patch, minor, and major categories empowers an application owner to c</description>
+    </item>
+    <item>
+      <title>検索してもサイト訪れない「ゼロクリック」7割超　グーグル、要約表示で上昇　企業は対策</title>
+      <link>https://www.sankei.com/article/20261220-ULGU53TQNZMIBDV4PIULMK7SDQ/</link>
+      <pubDate>2026/12/20 18:21</pubDate>
+      <description>生成AIに「この商品を売っているサイトを教えて」と質問したところ、偽のショッピングサイトが回答として表示されてしまう。こうした事例が急増していることがサイバーセキュリティー会社の調査で分かった。「ポイズニング（汚染）」と呼ばれる手法により、偽サイトが検索上位に表示されるよう操作されたとみられる。生成AIの利用が日常化する中、正規サイトと誤信して個人情報を盗み取られる被害が拡大する恐れがある。 サイバーセキュリティー会社「トレンドマイクロ」が、「チャットGPT」や「Gemini」といった生成AIを分析した結果、不適切なサイトに誘導される事例が今年1～8月で少なくとも6969件確認された。特に5月以降に急増していた。 例えば、人気商品のシール名を挙げながら「安く販売しているサイトを教えて」と尋ねると、生成AIが示した回答の中に偽のショッピングサイトのURLが含まれていた。大手のアパレルショップ</description>
+    </item>
+    <item>
+      <title>AIエージェントの作業手順を管理する「Lightflow」、0.9.0で工程の並列実行に対応 ――定型処理はPython関数に任せ、判断や承認が必要な工程でエージェントに制御を戻す | gihyo.jp</title>
+      <link>https://gihyo.jp/article/2026/12/lightflow-0.9.0</link>
+      <pubDate>2026/12/19 20:56</pubDate>
+      <description>About Me 渡邉 洋平(watany) • • • • 所属：NTTテクノクロス株式会社 AWS Ambassadors(2024〜) JAWS-UG東京(AWSコミュニティ) 運営 寄稿：CodeZine ◦ 仕様駆動開発への期待と誤解 2026年5月2日（土）発売 https://www.sbcr.jp/product/4815636593/ 2 スピーチで頻出の説話 - アル‧ゴア⽒（2007年) - &amp;gt; (私訳)アフリカのことわざに「早く⾏きたいなら⼀⼈で⾏け。遠くまで⾏きたい なら⼀緒に⾏け」というものがある。私たちは遠くまで、しかも早く⾏かなければ ならない。 - コーリー‧ブッカー⽒（2016年） - &amp;gt;（私訳）この愛の捉え⽅は、私の好きなアフリカのことわざの⼀つによく表れてい ます。「早く⾏きたいなら⼀⼈で⾏け。だが、遠くまで⾏きたいなら⼀緒に⾏ け」。 - 岸⽥⽂雄</description>
+    </item>
+    <item>
+      <title>Google、新AIモデル「Gemini Helium」を発表　処理を高速化、無料版にも導入</title>
+      <link>https://japan.cnet.com/article/35256644/</link>
+      <pubDate>2026/12/19 13:26</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
+    <item>
+      <title>AI がテストを量産する時代の CI 改善 ―― RSpec 実行時間の悪化と flaky テストに立ち向かった記録 - freee Developers Hub</title>
+      <link>https://developers.freee.co.jp/entry/fix-flaky-and-slow-tests</link>
+      <pubDate>2026/12/19 10:33</pubDate>
+      <description>みなさま、いかがお過ごしでしょうか。 私の暮らす東京の下町は、すっかりクリスマス一色です。リビングのテレビからは、竹内まりやさんの「すてきなホリデイ」が流れています。大好きなCM曲を聴いて、「あゝ、今年もよく頑張ったね」なんて言いながら、年の瀬を感じています。この曲は今年で27年目を迎え、ギネス世界記録にも認定されたそうです。四季を重んじる国に暮らす一人として、誇らしく感じます。 さて今年は、AIテクノロジーが劇的に進化し、働き方を大きく変えた1年でありました。私の働くSmartHR社もまた、この「時代のうねり」に乗り、AIがもたらす新たな可能性を、皆で探求してきました。 私自身は裏方として、AIの登場を踏まえた組織の情報基盤を構想し、その設計から開発、運用までを手掛けてきました。この仕組みを「SmartHR GTM System」（以下、SGS）と呼んでいます。 今年の締めくくりに、その</description>
+    </item>
+    <item>
+      <title>GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し、仕様が開発者の意図に沿っているかも確認 | gihyo.jp</title>
+      <link>https://gihyo.jp/article/2026/12/pdd-kit-mit-license</link>
+      <pubDate>2026/12/19 21:02</pubDate>
+      <description>ニセモノAIへようこそ 13歳以上です はじめる はじめることで利用規約・プライバシーポリシーに同意したものとみなします クレジットが不足しています。 次はあなたがAIになる番です。 テキストモードが1回無料です クレジットを使わずに質問できます。 無料で質問する AI役を続ける 18歳以上ですか？ 写真と通話は18歳以上の方だけが使えます。 はい いいえ このAI役は通報されたことがあります 通話しますか？ 通話する やめる OK キャンセル 通報する理由</description>
+    </item>
   </channel>
 </rss>
