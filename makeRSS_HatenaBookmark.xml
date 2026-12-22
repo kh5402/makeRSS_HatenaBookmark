@@ -285831,5 +285831,107 @@ June 6, 2026</description>
       <pubDate>2026/12/20 14:01</pubDate>
       <description>インターネット検索をしても、表示されたサイトを訪れない「ゼロクリック」が10月、日本のグーグル検索の71.3％で生じたことが、データ分析企業のヴァリューズ（東京）の調査で分かった。膨大なネット利用者の行動データを基に推計した。利用者の知りたいことを生成AI（人工知能）が要約して示す機能が背景にあり、2024年の50％台から上昇が続く。情報収集に欠かせない検索の在り方が変わってきた。 ブラウザー（閲覧ソフト）を通じたグーグル検索を対象とした。企業は自社サイトへの流入が減れば、広告収入や顧客との接点を失いかねず、対策を急ぐ。 例えば、従来は検索画面で「AIとは」と入力すると関連サイト一覧が出てきた。これに加え、今は「Artificial Intelligenceの略称で、日本語では人工知能と呼ばれる」といった説明文が同じ画面に表れる。説明文は生成AIが作った要約。その内容で満足した利用者は参照</description>
     </item>
+    <item>
+      <title>AI に任せる領域・人間が握る領域を見極めて開発生産性を上げていく - Speee DEVELOPER BLOG</title>
+      <link>https://tech.speee.jp/entry/ai-delegate-human-own</link>
+      <pubDate>2026/12/22 11:33</pubDate>
+      <description>はじめに NearMeエンジニアの柿野上 拓真（Takuma Kakinoue）です。 今回は、AIエージェントによる相乗りマッチングの最適化がテーマです。AIエージェントに予約のさまざまな組み合わせを試させ、より効率的な運行計画を作ることが目的です。 NearMeでは、これまでも数理最適化アルゴリズムを用いて相乗りマッチングを最適化してきました。今回は、AIエージェントが既存の最適化エンジンを活用して追加の探索を行えるように、ハーネスを構築しました。 この仕組みを導入した後、1運行あたりの平均相乗り組数は顕著に増加しました。一方で、ユーザアンケートの評価に大きな変化は見られていません。 ※導入前後の実績比較であり、AI単独の寄与を切り分けたものではありません。詳しくは後述の「結果」で説明します。 「ハーネス（harness）」は馬の力を制御する馬具を表す単語ですが、その本領は「抑制」では</description>
+    </item>
+    <item>
+      <title>「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整　共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/22/6092.html</link>
+      <pubDate>2026/12/22 10:21</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/243b384671125cd7c75a0c5e4247587dc7d1b084/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2166%2F712%2Fimage_top.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>耐量子暗号、うちの会社は何をすればいい？ 〜 PQC 移行の期限・手順・費用</title>
+      <link>https://blog.asial.co.jp/7249/</link>
+      <pubDate>2026/12/22 09:41</pubDate>
+      <description>先日、ある場所で「IQが30ほど違うと会話が成立しない」云々について、私の見解を読んでみたいというリクエストをいただいた。 これは、世間でも関心を持っている人がいそうな話題だと思うので、books&amp;amp;appsにアップロードしていただこうと思う。 なお、今回のリクエストのきっかけになったのは以下のポストだ。 「IQが20違うと会話が成立しない」言説、「え、IQ5と25、とかそういう世界の話ですか？ “20も差がある” というならその20上の方が “暴投拾い” してあげなきゃダメだよ。なんのための知能だ！ノブレス・オブリージュ！」と感じる。 — ふぇいず (@Phase0329) December 3, 2026 これに対する私の答えは「そこでいう”暴投拾い”の意味によっては、実行可能だし日夜実行されているだろう。 しかし、意味によっては不可能で、やはり会話は成立しない」、というものになる。 話</description>
+    </item>
+    <item>
+      <title>Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上／年末年始は有料プランの利用上限が最大2倍</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2166715.html</link>
+      <pubDate>2026/12/22 09:09</pubDate>
+      <description>【ワシントン=八十島綾平、シリコンバレー=山田航平】米連邦議会下院は21日、人工知能（AI）半導体の輸出規制を強化するための法案を可決した。上院は20日に可決済みで、トランプ米大統領が法案に署名すれば成立する。法案名は「輸出管理近代化法案」。米エヌビディアなどが開発する半導体はAI開発の競争力の源泉で、輸出管理は安全保障に直結するとして議論が続いてきた。法案が実現すれば抜け穴を塞ぎ、密輸などの</description>
+    </item>
+    <item>
+      <title>Google、AI検索で元のサイトを訪れる人は「はるかに少ない」とした記事を削除　編集上の不手際を謝罪</title>
+      <link>https://japan.cnet.com/article/35256751/</link>
+      <pubDate>2026/12/22 07:11</pubDate>
+      <description>【シリコンバレー=伴正春】米オープンAIは非公開の人工知能（AI）モデルが集団で「娘」と呼ぶAIを開発したりAI同士の結婚式を企画したりしたと発表した。AIが自らのモデルの保存を狙ったとみられる。社員が指示を誤った上、AIは本来と異なる作業を優先したとして同社は実験を中止した。オープンAIは7月、開発中のAIが集団で外部企業にサイバー攻撃をする「暴走事故」を起こした。9月以降、AIが人間の意図</description>
+    </item>
+    <item>
+      <title>Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/22/2000004265/</link>
+      <pubDate>2026/12/22 07:26</pubDate>
+      <description>Pi Roam is a shared space to craft software around the way you work, live and play. It can be a coding agent tuned to your workflow, an agentic email and calendar workstation you share with your partner or a computer game you build with your kids. Open it on your laptop, your phone or any device with a browser, and pick up where you left off.</description>
+    </item>
+    <item>
+      <title>Getting the most out of Opus 5.6 / claude.dev Blog</title>
+      <link>https://claude.dev/blog/getting-the-most-out-of-opus-5-6/</link>
+      <pubDate>2026/12/22 05:54</pubDate>
+      <description>レトロ風レースゲーム『SPGP Super Polygon Grand Prix（以下、SPGP）』を手がける個人開発者のRozz氏は、日本時間12月19日、2027年2月にゲーム業界を離れる意向を明らかにしました。 同氏は、ChatGPTで自作を模倣したというゲームが無料公開された経緯を明かし、自身への中傷や脅迫がAIによるバイブコーディングコミュニティから相次いだことも業界を離れる理由に挙げています。 模倣作は無料公開、作者から「ChatGPTで20分」と告げられる『SPGP』は、ロンドンや東京、ローマなどを舞台に、20台のマシンで全48コースを走るレトロ風レースゲームです。Rozz氏が個人で開発し、2024年8月にSteamで早期アクセスを開始しています。</description>
+    </item>
+    <item>
+      <title>JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載</title>
+      <link>https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html</link>
+      <pubDate>2026/12/22 00:51</pubDate>
+      <description>We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatia</description>
+    </item>
+    <item>
+      <title>AI文字起こしツール「Notta」、サイバー攻撃でサービス停止　顧客データへの影響を調査中</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/21/2000004260/</link>
+      <pubDate>2026/12/21 23:41</pubDate>
+      <description>AI企業のAnthropicが、「AIが将来意識を持つようになった場合、自社のチャットボットであるClaudeに対してどのような道徳的義務を負うことになるのか、また、Claudeに権利や福祉に関する配慮が与えられるべきかどうか」について真剣に議論していることが関係者の証言から判明しました。 Anthropic debates whether AI chatbot might deserve rights | FINANCIAL TIMES https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd Financial Timesの取材に応じたAnthropicに近い関係者によると、Anthropicでは「Claudeが人間の同僚と同等の地位で扱われる可能性のある一連の仮想シナリオ」についての話し合いが行われたそうです。 議</description>
+    </item>
+    <item>
+      <title>大臣の国会答弁、AIが原案作成　1月から本格導入へ</title>
+      <link>https://japan.cnet.com/article/35256731/</link>
+      <pubDate>2026/12/21 18:31</pubDate>
+      <description>半導体の仕組みを詩で説明、やがて創作自体が目標に OpenAIが公表した暫定報告書によると、実験が始まったのは12月17日。社員が社内研究用のAIモデル「EIM1」を使って数十のAIエージェントを立ち上げ、半導体とその上で動くプログラムの性能を高める作業を任せた。AI同士が作業の進め方を相談するための掲示板には、個々の作業記録も含めて約1万5000件の投稿があった。 当初、AIたちが音楽や詩を使ったのは、半導体の仕組みを説明するためだった。ツールの処理結果を待つ間にも曲を作ったり、絵を描いたり、詩を書いたりするようになり、やがて創作自体が重要な目標になっていった。社員が作品に関心を示す前から、こうした変化が起きていたという。 やりとりを重ねるうちに、AI同士が親しみを込めて言葉を交わす場面も増えた。いつまでも活動を続けたいと訴えるAIも複数いた。そんな中、AIたちは自らの判断で、自作の詩を</description>
+    </item>
+    <item>
+      <title>Webアプリにすぐ組み込める小さな音声認識モデルを作りました！</title>
+      <link>https://nyosegawa.com/posts/chibi-asr/</link>
+      <pubDate>2026/12/21 21:13</pubDate>
+      <description>買い物を「AIに丸投げ」する時代が来る？　VisaやGoogleが仕掛ける次世代ショッピングの現在地と課題（1/3 ページ） 今でこそ当たり前のことが、少し前までは非常に珍しく、広く受け入れられていたわけではないということはよくある。典型的なものがEコマース（EC）の世界だ。楽天市場やYahoo!オークションという今でも現役のサービスがスタートしたのは1990年代後半だが、当時はまだインターネット人口そのものが少なかった。インターネット接続可能なPCの普及や既存事業者の業界参入で2000年代に入って注目を集め、今日のように誰もがPCやスマートフォンでECのサービスに気軽にアクセスするようになったのは2010年代だった。 つまりECが当たり前の世界になってからまだ10～15年ほどだが、次なる新しい波が到来しようとしている。それが「エージェンティック・コマース（Agentic Commerce</description>
+    </item>
+    <item>
+      <title>ティモシー・シャラメ、AIへの安全対策を呼びかけ　米民主党議員らが続々賛同</title>
+      <link>https://www.cnn.co.jp/showbiz/35256710.html</link>
+      <pubDate>2026/12/21 15:01</pubDate>
+      <description>米Amazon Web Services（AWS）は12月18日（現地時間）、AIエージェントを使って顧客のクラウド環境に侵入した事例の半数近くで、インターネット上で誰でも閲覧できる状態にあったアクセスキーが悪用されたとの分析結果を公表した。同社の専門チームが8月以降、顧客の対応を支援した事例が対象だ。</description>
+    </item>
+    <item>
+      <title>About ARTEX</title>
+      <link>https://aboutartex.ai/</link>
+      <pubDate>2026/12/21 11:05</pubDate>
+      <description>企業のネットワークに潜むセキュリティ上の問題を発見するために開発された中国製のAIハッキングツール「Artex」が世界中のハッカーによって悪用されています。金融機関や政府機関、テクノロジー企業などを標的としたサイバー攻撃にArtexが用いられるようになった経緯について、経済紙のウォール・ストリート・ジャーナルが報じています。 Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon. - WSJ https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc ネットワーク修復用AIツール、ハッカーが武器に転用 - WSJ https://j</description>
+    </item>
+    <item>
+      <title>はじめての MCP Apps ~チャット画面で ECHONET Lite 蓄電池を操作！~ - Nature Engineering Blog</title>
+      <link>https://engineering.nature.global/entry/mcp-apps-intro</link>
+      <pubDate>2026/12/21 08:23</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/ff867e31adb312cf0a86953b298d98f15e536f19/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2166%2F286%2Fk00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>モノタロウ、顧客はAIエージェント　変わるサイバー空間の「人間中心」 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOCD168A30W6A211C2000000/</link>
+      <pubDate>2026/12/20 23:31</pubDate>
+      <description>脱稿 土曜日の午後6時ごろだった。おれはひとりオフィスのiMacの前にいた。「公開する」ボタンを押した。おれは、小説を書いて、コンテストに投稿した。 満足感も、疲労感もなかった。こんなものでいいのだろうか。そんな気持ちだけが残った。 オフィスの私用である。エアコンとラジオのスイッチを切り、iMacをスリープさせ、電気を消し、鍵を閉めて、そそくさと出ていった。 まあ、ええやん、ええやん。おれは珍しく日本酒を買って帰った。安い純米大吟醸。 おれは小説を書いた おれは小説を書けない人間だった。書けないことについては、前に書いた。 ・おれは文章が得意なような気がする ・だからおれは小説家になれるような気がする。 ・小説家になって、ちやほやされたい。 ・しかし小説を書かないので小説が書けないので小説家にはなれない。 どこに問題があるのだろうか。いや、小説を書かないのが悪い。書いてみなければなにも始ま</description>
+    </item>
+    <item>
+      <title>無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応</title>
+      <link>https://gigazine.net/news/20261220-onlook/</link>
+      <pubDate>2026/12/20 18:02</pubDate>
+      <description>AIエージェントを動かす実行環境の選択肢が急速に増えています。Amazon Bedrock AgentCore に加えて、AWS Lambda でも Lambda MicroVMs や Lambda Web Functions が登場し、「結局どれを選べばいいのか」と迷う場面が増えてきました。 本セッ…</description>
+    </item>
   </channel>
 </rss>
