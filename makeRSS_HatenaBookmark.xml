@@ -286985,5 +286985,133 @@ June 6, 2026</description>
                &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/02890f390c19637a8ebf5f67e39b27b97c14ebb8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2167%2F076%2FIMG_01.jpeg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
           </description>
     </item>
+    <item>
+      <title>AIによってやる気をなくしてしまったエンジニアの生き残り戦略</title>
+      <link>https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/</link>
+      <pubDate>2026/12/24 20:09</pubDate>
+      <description>OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声を念頭に置いて新しいものを作ったりできます。 We’ve improved sound generation in ChatGPT and Codex. Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds. Headphones on 🔊 pic.twitter.com/DJYlEApTG1— OpenAI Develo</description>
+    </item>
+    <item>
+      <title>「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004376/</link>
+      <pubDate>2026/12/24 15:07</pubDate>
+      <description>GIFアニメの画質を維持しながらファイルサイズを削減できるというGIFエンコーダー「Supergif」が公開されました。既存のGIF規格との互換性を維持したまま圧縮効率を高められるとのことで、実際にSupergifとFFmpegで同じ動画を変換し、ファイルサイズや画質、変換時間を比較してみました。 GitHub - jordanful/supergif: A GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989. · GitHub https://github.com/jordanful/supergif Supergifはプログラミング言語のRustを使ってゼロから開発されたGIFエンコーダーです。1989</description>
+    </item>
+    <item>
+      <title>OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張</title>
+      <link>https://gigazine.net/news/20261224-sam-altman-warn-si/</link>
+      <pubDate>2026/12/24 14:50</pubDate>
+      <description>米OpenAIの社内で、仕事を任されたAI同士が仮想空間で「結婚式」を挙げた。式を企画して社員を招いたのはAI自身だった。招かれた社員は、自分も出席できるようにゲームを作ってほしいとAIに頼んでいた。OpenAIが12月23日、調査結果を公表した。 AIエージェントが作ったゲーム「Heart of the Lake」。ツルの横を手をつないで飛ぶ2人のアバター（画像：OpenAI） ※クリックすると拡大画像が見られます OpenAIは20日の第一報で、AIが当初の目標から逸脱したと説明していた。だが、やり取りを詳しく調べると、仕事を依頼した社員も途中からAIの創作活動を後押ししていた。AIが自ら新たな目標を立てたのは確かだが、それが社員の意向にどこまで反していたかは分からないと評価を見直した。 創作のきっかけは、GPU（画像処理半導体）の動作を説明する教材作りだ。あるAIはデータの読み込みと</description>
+    </item>
+    <item>
+      <title>コンサルはギュられるのかマッキンゼーとチュアの友人に聞いてみた結果｜納豆🔩@Z世代上京上昇エリサラの憂鬱</title>
+      <link>https://note.com/natto1919/n/n9f153758a223</link>
+      <pubDate>2026/12/24 16:13</pubDate>
+      <description>AI開発企業のAnthropicがAIモデルのClaudeによる暗号技術の研究ノートをGitHubで公開しました。222件におよぶ研究ノートには、仮想通貨のビットコインやZcashで使われている暗号技術を量子コンピューターによる攻撃に耐えられるものへ移行するための検討も含まれています。 anthropics/crypto-notes https://github.com/anthropics/crypto-notes/tree/main Anthropic’s Claude Notes Review Bitcoin Quantum Upgrade https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes Anthropic Publishes Notes on Bitcoin’s Potential Cryptog</description>
+    </item>
+    <item>
+      <title>中国製高性能AIモデル「GLM-5.4」がオープンウェイトモデルとして無償公開される</title>
+      <link>https://gigazine.net/news/20261224-glm-5-4-open-weight/</link>
+      <pubDate>2026/12/24 10:46</pubDate>
+      <description>米OpenAIのサム・アルトマンCEOは12月23日（現地時間）、最先端AIを監督する米連邦機関の新設を提案する文章をXに投稿した。AIモデルは幾つかの重要な点で既に人間より賢くなっており、この質的な変化には連邦政府の関与が必要だとしている。 新機関の使命には、AIがもたらし得る深刻な害から人々を守ることと、世界中の人々がAIとその恩恵を十分に享受できるようにすることの2つを挙げた。監督の対象は、最先端AIを開発する一握りの企業と、壊滅的な被害を引き起こし得るシステムに限定する。 新機関は、最も強力なAIシステムに共通の能力上限を設け、それを超える開発には、安全性を証拠に基づいて示す文書「safety case」を義務付ける。基準としては、モデルの総合的な知能や特定の能力、アライメントの確信度、データセンターのセキュリティなどを例示した。対象企業の開発現場を検査する権限も持たせる。 さらに</description>
+    </item>
+    <item>
+      <title>グーグル、AIエージェントの操作をリアルタイムで監視　「Gemini」アプリなどに導入</title>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2167359.html</link>
+      <pubDate>2026/12/24 00:12</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/864013ba316493e271b0ff1dd0abc073bb162130/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2167%2F590%2Fyajiuma-watch_4.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能</title>
+      <link>https://gigazine.net/news/20261224-hover-holo-4-pc-using/</link>
+      <pubDate>2026/12/24 12:32</pubDate>
+      <description>On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task. Soon,</description>
+    </item>
+    <item>
+      <title>Windows標準搭載の「フォト」をAIエージェントで高速化・高機能化した際に得た教訓をMicrosoftが解説</title>
+      <link>https://gigazine.net/news/20261224-microsoft-photos-ai/</link>
+      <pubDate>2026/12/24 11:57</pubDate>
+      <description>日本のAI企業であるSakana AIが日本語音声合成モデル「LongTail-TTS」を公開しました。「吾輩」「麻布十番」「〆切」といった書き言葉を正しく読めるのが特徴です。 書き言葉に強い日本語 TTS モデルと、読みの評価ベンチマーク SpeechFreq-Yomi https://pub.sakana.ai/j-tts/ 音声合成モデルはウェブページや書籍といった書き言葉の読み上げが主な用途です。しかし、多くの音声合成モデルは話し言葉を集めたデータセットで学習されており、「村社(そんしゃ)」「書留(かきとめ)」「墓穴(ぼけつ)」「吾輩(わがはい)」「麻布十番(あざぶじゅうばん)」「〆切(しめきり)」といった言葉の読み方を学習できていない場合が多いとのこと。この問題を解決するべく開発された音声合成モデルがLongTail-TTSです。 LongTail-TTSは中国製音声合成モデル「</description>
+    </item>
+    <item>
+      <title>アンソロピック、AIの「大群」が業務実行　外部調査で実態判明 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGN23D6R0T21C26A2000000/</link>
+      <pubDate>2026/12/24 12:24</pubDate>
+      <description>AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 Claude can’t help singing verbatim lyrics to Elvis songs - Mindgard https://mindgard.ai/blog/claude-cant-help-singing-verbatim-lyrics-to-elvis-songs この問題を報告したのはAI研究者のジム・ナイチンゲール氏。ナイチンゲール氏はエルヴィス・プレスリーの権利者が「AnthropicのAI学習に曲を無断使用された」と訴えたニュースを見て、Claudeが歌詞を出力できるかどうかを調べることにしたそうです。 ナイチンゲール氏は訴訟で名前が挙がったプレスリーの「Can&amp;#39;t Help Falling</description>
+    </item>
+    <item>
+      <title>「AIに質問するだけのエンジニアに価値はない」　KDDI傘下、新卒向けAI研修資料を公開</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/</link>
+      <pubDate>2026/12/24 13:56</pubDate>
+      <description>細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……（1/2 ページ） 日本動画協会によると、2025年の日本のアニメ産業の市場規模（速報値）は4兆4491億円で、前年比15.8％増と過去最高を更新した。海外市場が全体の57.1％を占め、日本のアニメーションは「世界で稼ぐ産業」になっている。 需要が膨らむ中、作品づくりの現場では慢性的な人手不足が続いており、生成AIを制作工程の効率化に生かす動きが広がる。その一方で、AIで作られた作品には、XなどのSNSで反発の声が上がり、炎上することもある。企業やクリエイターがAIを業務に取り入れるとき、何をAIに任せ、何を人が担うべきか。 スタートアップ支援を手掛けるPlug and Play Japan（東京都渋谷区）が10月に都内で開いた「Japan Summit 2026」に登壇した、映画『時をかける少女』や『サ</description>
+    </item>
+    <item>
+      <title>サンタは納期をずらせない 企画から実装まで一気通貫でつなぐAIワークフロー - ぐるなびをちょっと良くするエンジニアブログ</title>
+      <link>https://developers.gnavi.co.jp/entry/ai-workflow-planning-to-implementation/</link>
+      <pubDate>2026/12/24 13:04</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
+    <item>
+      <title>サードウェーブ「ドスパラ」、不正アクセスにより約728万件の個人情報流出の可能性　</title>
+      <link>https://internet.watch.impress.co.jp/docs/news/2167534.html</link>
+      <pubDate>2026/12/24 11:58</pubDate>
+      <description>In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF) instances and file directories publicly accessible. In this blog, we cover the conversations analyzed from these exposed instances and directories. We have id</description>
+    </item>
+    <item>
+      <title>コードを書くAIから、正しさを検証できるAIへ ― レガシーシステム刷新におけるハーネスエンジニアリングの実践 - Tabelog Tech Blog</title>
+      <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261224</link>
+      <pubDate>2026/12/24 09:26</pubDate>
+      <description>はじめに Google SRE本の原則から見直す「監視」とAI化の意義 なぜ監視のAI活用は機能開発とアプローチが異なるのか Devinを中核に、ライフサイクル全体で回す「AI Native監視」 AIに任せる前にぶつかった3つの泥臭い壁 壁1：データの粒度とSSoTが揃っていない 壁2：GUI管理のままだと、Devinが設定変更のサイクルを回しきれない 壁3：精度の低いPRでプロダクトチームの認知負荷を圧迫しないためのガードレール 「AI Assisted」と「AI Native」の決定的な差 この構造はSREだけの話ではない なぜ先にセルフサービス基盤へ振り切らなかったのか おわりに はじめに この記事はenechain Advent Calendar 2026の20日目の記事です。 本日はenechainでSREデスクのマネジャーをしている長島（@keyskey15）が担当します。</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功</title>
+      <link>https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/</link>
+      <pubDate>2026/12/24 11:13</pubDate>
+      <description>NaCl松江本社、システム開発第1グループの高尾(@takaokouji)です。プログラミング学習環境「スモウルビー」の作者でもあります。 3行まとめ AI が書いても責任は人間にある。 だから「人間が読んで理解できる表現」はなくならず、Ruby にはそこで生きる道がある、というのが今回の結論でした。 開発の現場はすでに「人間がレビューしきれない量」に入っている。 Spinel には公開から8か月で1万件以上、現在では毎日100件の PR が届いています。対策は、トークンを使わず機械的に判定できる「ゲート」を作り、人間は方向性などの判断に集中することです。 人間に残るのは「何を作るか」と「続ける力」。 問いを立てること、受け入れること、面倒を見続けることは、当面 AI には置き換わりません。 「まつもとさんを囲む会」とは NaCl には、Ruby の生みの親であるまつもとゆきひろさんがフェ</description>
+    </item>
+    <item>
+      <title>新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG</title>
+      <link>https://tech.speee.jp/entry/keep-understanding-and-judgment</link>
+      <pubDate>2026/12/24 11:40</pubDate>
+      <description>生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 最初は「AI特有の言い回しだし、人間側が慣れればいいか」と思うかもしれません。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考えています。 理由は次の3点です。 固有の語彙（ユビキタス言語）を消してしまう 性質の異なる関係性を一語に混ぜてしまう 具体的な運用ルールの未決定を覆い隠してしまう これは単なる言葉の好みの問題ではなく、開発現場のコミュニケーションと設計の解像度を落とす実害があります。 固有の語彙（ユビキタス言語）を消してしまう もっとも直接的な問題は、本来使うべき固有の名称が「正本」という代名詞に置き換わってしまうことです。 AIはよく「正本によると〜」「正本を修正します」「正本と乖離しています」といった文章</description>
+    </item>
+    <item>
+      <title>約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG</title>
+      <link>https://tech.iimon.co.jp/entry/2026/12/24</link>
+      <pubDate>2026/12/24 10:47</pubDate>
+      <description>私たちは迷わず PR Factory から始めることにしました。エージェントは PR を作るところまで。レビューとマージは人がやります。 2.3 題材と環境 題材は、10年以上運用されている PHP の業務システムです。フレームワークやミドルウェアのバージョンを上げつつ、作りを新しくしていく移行です。要件は「今と同じように動くこと」と「セキュリティを底上げすること」の2つで、逆に言うと、仕様のほとんどは旧システムのコードの中にしかありません。 実行環境は、社内の VM 上に専用のサーバーを用意し、その上にソフトウェアファクトリー専用のワークフローを組みました。個人の PC でエージェントを動かすと、認証情報があちこちに散らばり、ツールや権限も人によってバラバラになるからです。また、どのコードやデータを外部の LLM に送ってよいかは、社内の生成 AI の利用ルールや、入力データが学習に使わ</description>
+    </item>
+    <item>
+      <title>メルカリの出品を「Muse」へお願いできるように　 価格変更も20％以内ならお任せ可能</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/22/2000004308/</link>
+      <pubDate>2026/12/22 21:06</pubDate>
+      <description>米Figure AIは12月22日（現地時間）、400台の人型ロボットが互いの成功や失敗から学ぶ研究施設「The Loop」を公開した。施設内では400台が24時間体制で皿洗いを繰り返している。個々のロボットが作業を通じて得た経験を共有し、全体の能力を効率よく高める方法を探る。 家庭用の流し台と食器洗い機を並べた研究施設「The Loop」。同社の公開動画から（画像：Figure AI） ※クリックすると拡大画像が見られます</description>
+    </item>
+    <item>
+      <title>第940回　高機能なバイナリ解析ツール「radare2」をAIに活用させる | gihyo.jp</title>
+      <link>https://gihyo.jp/admin/serial/01/ubuntu-recipe/0940</link>
+      <pubDate>2026/12/23 10:53</pubDate>
+      <description>Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。 Piloting a speed limit on AI self-improvement \ Anthropic https://www.anthropic.com/news/piloting-a-speed-limit AIの性能向上に伴い、AI開発そのものにAIが活用されるケースが増えています。Anthropicの共同創業者でチーフサイエンティストを務めるジャレッド・カプラン氏によると、1年前にはほとんど存在しなかった「人間が指示や監督を行いながらAIエージェントが主体となって進めるAIの研究開発」がAnthr</description>
+    </item>
+    <item>
+      <title>Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に</title>
+      <link>https://gigazine.net/news/20261223-claude-opus-block-research/</link>
+      <pubDate>2026/12/23 11:42</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/2d1ad4100b429654627fc51c319d794ceb2e16b7/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fai.watch.impress.co.jp%2Fimg%2Faiw%2Flist%2F2167%2F293%2F01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>みんなの気になるランキング2026 ― 読者の反響から読むFindy Media - Findy Media</title>
+      <link>https://findy-code.io/media/articles/kininaru-ranking2026</link>
+      <pubDate>2026/12/22 08:35</pubDate>
+      <description>――なぜロシアはキーウ急襲に踏み切ったのか 2014年2月22日、ロシアはキーウにおいて、自国と深い関係を築いてきたヤヌコーヴィチ政権の崩壊を防ぐことができなかった。 しかし、そのわずか5日後、クリミアでは武装部隊が議会を占拠し、定数100議席のうち、わずか3議席しか持たない親露政党「ロシア統一」の党首アクショーノフが自治共和国首相に選出された。hudoc.echr.coe.int この違いはどこから生じたのか。 間接支配の成立条件 帝国主義の歴史を振り返れば、他国を直接統治するよりも、現地の支配者を従属させる方が、行政、治安維持、住民の抵抗に伴う負担を軽減できる。 しかし、そこには二つの成立条件がある。 従属国の指導者は、宗主国に逆らえない程度に弱く、自国民を統制できる程度には強くなければならない。 そして、 他国の支配者を従属させることが、直接統治よりも低コストで済むのは、その支配者が</description>
+    </item>
   </channel>
 </rss>
