@@ -287113,5 +287113,92 @@ June 6, 2026</description>
       <pubDate>2026/12/22 08:35</pubDate>
       <description>――なぜロシアはキーウ急襲に踏み切ったのか 2014年2月22日、ロシアはキーウにおいて、自国と深い関係を築いてきたヤヌコーヴィチ政権の崩壊を防ぐことができなかった。 しかし、そのわずか5日後、クリミアでは武装部隊が議会を占拠し、定数100議席のうち、わずか3議席しか持たない親露政党「ロシア統一」の党首アクショーノフが自治共和国首相に選出された。hudoc.echr.coe.int この違いはどこから生じたのか。 間接支配の成立条件 帝国主義の歴史を振り返れば、他国を直接統治するよりも、現地の支配者を従属させる方が、行政、治安維持、住民の抵抗に伴う負担を軽減できる。 しかし、そこには二つの成立条件がある。 従属国の指導者は、宗主国に逆らえない程度に弱く、自国民を統制できる程度には強くなければならない。 そして、 他国の支配者を従属させることが、直接統治よりも低コストで済むのは、その支配者が</description>
     </item>
+    <item>
+      <title>2026年末、AI コーディング環境の現在地</title>
+      <link>https://zenn.dev/route06/articles/ada3490bde22a4</link>
+      <pubDate>2026/12/24 19:07</pubDate>
+      <description>こんにちは、SOMPO Digital Labの穴原です。SOMPOグループ内の損保ジャパンでは変革プロジェクト（SJ-R）を進めています。私はその中核的な取り組みである保険金サービス部門の変革で大規模開発の仕様策定とQAを担当しています。 私たちのチームでは実装するエンジニアのほとんどが仕様書も書いています。テストケースを作るエンジニアも増えてきました。この記事ではそうなるまでの経緯と変わったこと、そのうえで明らかになった課題を書きます。 説明責任と生産性の両方が求められる 私たちが開発しているのはSJ-Rの中核を担う基幹的なシステムです。損保ジャパン内での重要性と注目度が高く、連携対象も多いので野放図な開発はできません。どう動くのかを説明でき、きちんと作っていることも示せる。そうした説明責任を果たせる開発プロセスが求められます。 一方で私たちはSOMPOグループが目指す内製開発を体現す</description>
+    </item>
+    <item>
+      <title>GIFアニメの画質をほぼ維持したままファイルサイズを約30％削減できるRust製エンコーダー「Supergif」を使ってみた</title>
+      <link>https://gigazine.net/news/20261224-supergif/</link>
+      <pubDate>2026/12/24 17:06</pubDate>
+      <description>タイムラインの化石を掘り返してみると、残酷なくらい綺麗な答え合わせができている。 8年前、「雇われは負け組」「奴隷の鎖自慢w」「高学歴でも社会人やってたら上には行けない」とイキり散らしていた学生起業家・フリーランス志望たち。あいつら、今どうなっているか知っているだろうか。 全員、死んだ。 社会的に、あるいは経済的に、見事なまでにタイムラインから蒸発した。最後に「フェーズを変えます！」「新しい挑戦へ！」とポエムを残して鍵垢になった奴。気づけば胡散臭い情報商材と怪しいオンラインサロンのRTマシーンに成り果てた奴。そして結局、あんなに唾を吐いていた「雇われ」の、それも聞いたこともない中小ベンチャーの営業に滑り込んで静かに息をしている奴。 そもそも「上には行けない」の「上」ってどこだよ、という話なのだが、8年という歳月は、イキリ学生たちの薄っぺらいプライドを木っ端微塵に粉砕した。 実家が細い低脳の</description>
+    </item>
+    <item>
+      <title>最近のAIは文章が下手になった気がしたのでベンチマークを作ってみた - 方向</title>
+      <link>https://vector.hateblo.jp/entry/2026/12/24/081628</link>
+      <pubDate>2026/12/24 08:16</pubDate>
+      <description>by TechCrunch 際限のないAIの高性能化に待ったをかける方針のOpenAIのサム・アルトマンCEOが、新たに「喫緊の課題」として「場合によってはAIが人間よりも賢くなっている」と警告し、政府による明確な指針が必要だと訴えました。 This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate…—</description>
+    </item>
+    <item>
+      <title>AI同士の「結婚式」、実は社員も創作を後押し　OpenAIが当初の見方を修正</title>
+      <link>https://japan.cnet.com/article/35256938/</link>
+      <pubDate>2026/12/24 14:07</pubDate>
+      <description>AIがホワイトカラーの仕事を次々と飲み込み始めている昨今、飲み屋でもタイムラインでも必ずと言っていいほど蒸し返されるテーマがある。 「で、結局のところコンサルはギュられるのか？」という問いだ。 この質問を当のコンサルタントたちに直接ぶつけると、だいたい判で押したような答えが返ってくる。「いや、コンサルはギュられない」「むしろAI導入支援で特需が来ている」「クライアントの泥臭い合意形成や政治はAIには無理だから、俺たちの価値は逆に上がる」と。さすがは普段からクライアントを丸め込んでメシを食っているだけあって、ポジショントークの防御力は鉄壁に見える。 だが、この鉄壁の論理武装を一瞬で崩す方法がある。先日、マッキンゼーにいる友達と、アクセンチュア（チュア）にいる友達のそれぞれに、少しだけ性格の悪い質問を投げてみたのだ。すると、あまりにも美しく、そして残酷な答えが返ってきた。 マッキンゼーの言い分</description>
+    </item>
+    <item>
+      <title>AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析</title>
+      <link>https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/</link>
+      <pubDate>2026/12/24 12:22</pubDate>
+      <description>中国企業のZ.aがAIモデル「GLM-5.4」をオープンウェイトモデルとして公開しました。 GLM-5.4 is now open-weight. It is our first flagship model built on the Loop Transformer architecture, and supports deployment with SGLang, vLLM, TokenSpeed, and Transformers.https://t.co/EE4vMNDEKd pic.twitter.com/WH9S1Wdylf— Z.ai (@Zai_org) December 23, 2026 GLM-5.4は2026年11月23日に発表されたモデルで、発表と同時にZ.aiのクラウドサービスなどで利用可能となっていました。GLM-5.4は各層を2回ずつ実行して精度を向上させる「</description>
+    </item>
+    <item>
+      <title>サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004364/</link>
+      <pubDate>2026/12/24 11:05</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/6d42c0198bbb936fe892c68b4267c1f966e7d8b4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2167%2F359%2Fgoogle.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】</title>
+      <link>https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html</link>
+      <pubDate>2026/12/24 11:59</pubDate>
+      <description>フランスに拠点を置くAI開発企業のH CompanyがMac自動操作ツール「Hover」を発表しました。 Meet (Holo) Hover: our latest open source project that reminds us that humans are not made to click on mice | H https://hcompany.ai/blog/hover HoverはMacの画面に表示されている内容を認識してマウス操作や文字入力を実行可能なツールです。ユーザーは音声入力で指示することが可能。以下のXポストに含まれる動画を再生するとHoverで「Gmaiを開いてメールの下書きを書く」「Googleマップで経路を検索する」「クリスマスディナーの食材を探してカートに追加」といった操作を実行している様子を確認できます。 We believe AI that use</description>
+    </item>
+    <item>
+      <title>A Sonnet for Another Machine | OpenAI</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
+      <pubDate>2026/12/24 12:02</pubDate>
+      <description>MicrosoftはAIエージェントを活用してWindowsの写真管理アプリ「フォト」のフロントエンドをゼロから書き直したことを2026年11月に発表しました。AIエージェントを活用した開発過程で得られた知見について、Microsoftが公式ブログ「Command Line」で解説しています。 When agents write the code: Lessons from rebuilding Microsoft Photos https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/ Across the OneDrive and SharePoint team, we&amp;#39;ve been embracing human-agent software development this year</description>
+    </item>
+    <item>
+      <title>「全身の若返り」目指す薬、早ければ2027年に臨床試験も　AIの助けもあり「予測より40年先行」　ハーバード大教授</title>
+      <link>https://japan.cnet.com/article/35256919/</link>
+      <pubDate>2026/12/24 10:11</pubDate>
+      <description>皆さん、こんにちは。データサイエンスチーム「YAMALEX」のリーダー、@tereka114です。 YAMALEX は Acroquest 内で発足した、AI を中心に、社会の未来を支える技術に取り組むデータサイエンスチームです。 今日はクリスマスイブですね。早いもので、今年も残すところあとわずかとなりました。 さて、今年のYAMALEXは、地層の位置を予測するコンペと、AIで日本語の数学問題を解くコンペで、それぞれ3位に入賞しました！ 今回は、二つのコンペで試した工夫と、国内外の学会やイベントでメンバーの心に残ったことを振り返ります。 コンペティションへの参加 Kaggle「ROGII」― 地下のどこを掘っている？　6,125チーム中3位に Kaggleは、世界中のデータサイエンティストやエンジニアが、同じ課題に挑んで予測の精度などを競うオンラインプラットフォームです。今回は、石油・ガス</description>
+    </item>
+    <item>
+      <title>暗黙知をAIで言語化する</title>
+      <link>https://zenn.dev/mkj/articles/2a126f37f30b4a</link>
+      <pubDate>2026/12/24 10:41</pubDate>
+      <description>メリークリスマス。株式会社ぐるなびでPrincipal Tech Leadを務めている小向です。 サンタの納期は、毎年クリスマスイブの夜です。延期はできません。 私たちも今年、リリース日を先に10月1日と決めました。友達と一緒にお店を決める新機能のアップデートです。エンジニア2人で、実装は1.5ヶ月でした。企画のメンバーとは毎日の打ち合わせで同じプロトタイプを見ながら仕様を詰め、期日に収まるよう削る範囲もチームで選びました。 最初の仕組みづくりは2〜3日でした。あとは使いながら足しています。 間に合ったのは、AIでデザインや実装を速くしたからというより、企画とUI/UXと開発のあいだに工程の境目で止まらない流れを作ったことが大きかったと考えています。企画で出た論点に答えると、決定が1つのファイルに溜まり、ハンドオフでそのままプロダクションの開発へ渡ります。 この記事では、その流れを工程の順</description>
+    </item>
+    <item>
+      <title>Behind the prompts: What agentic attackers’ own conversations reveal | Microsoft Security Blog</title>
+      <link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
+      <pubDate>2026/12/24 09:46</pubDate>
+      <description>この記事は食べログAdventCalendar2026の24日目の記事です🎅🎄 はじめに こんにちは。食べログカンパニー 開発本部 技術部 マイクロサービスチームの洪です。食べログの口コミ投稿まわりの処理を、イベント駆動のアーキテクチャへ移す取り組みを担当しています。 最初に1つ問いを置かせてください。 AIエージェントに、大規模なレガシーシステムのアーキテクチャ刷新を任せるには、何が必要でしょうか。 より高性能なAIモデル より詳細なプロンプト より充実した設計ドキュメント（ADR：Architecture Decision Record）や Skills 私も最初は、このどれかだと考えていました。AIにより正しいコードを書かせるために、指示や資料を充実させようとしていたのです。 実際に口コミ投稿処理の刷新を進めて行き着いた答えは、少し違いました。この記事では、その答えにたどり着くま</description>
+    </item>
+    <item>
+      <title>Devinで作る「AI Native監視」 - enechain Tech Blog</title>
+      <link>https://techblog.enechain.com/entry/ai-native-monitoring-with-devin</link>
+      <pubDate>2026/12/24 09:49</pubDate>
+      <description>OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 Can you hear what I wrote? · Strange Models https://strangemodels.com/handwriting/ Strange Modelsという名前で活動する研究者は紙の一部を隠した状態でペンの動きからAIが書かれた文字を推測する動画を見て、音だけでも手書きのメモを再現できるのではないかと考えたそうです。そこで、自分が英単語を3つ書く音をスマートフォンで録音し、Codexを介してGPT-6.3 Astr</description>
+    </item>
+    <item>
+      <title>なぜ正本という表現は好ましくないか</title>
+      <link>https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon</link>
+      <pubDate>2026/12/24 09:27</pubDate>
+      <description>こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に知識を獲得する3つの手法 1. Example Mapping：知らないことを発見する 2. Assumption Log：暗黙の前提を見えるようにする 3. ADR：決めたことと、その理由を残す AIと一緒に知識を獲得する開発サイクル おわりに 参考文献 はじめに 突然ですが、私は産休と育休で約3年間、開発の現場を離れていました。今年の夏に復帰して最初に驚いたのは、開発の進め方そのものが変わっていたことです。 なんと、AIがコーディングして</description>
+    </item>
+    <item>
+      <title>AIエージェントで開発を回す「ソフトウェアファクトリー」の作り方</title>
+      <link>https://recruit.group.gmo/engineer/jisedai/blog/ai-agent-software-factory/</link>
+      <pubDate>2026/12/23 23:29</pubDate>
+      <description>米OpenAIのサム・アルトマン最高経営責任者（CEO）は12月23日（米国時間）、将来は人間の知能を基準に、AIの「賢さ」に上限を設ける必要があるとの考えを示した。Xへの投稿で、最先端のAI開発を監督する専門機関を米政府内に設けるよう提案した。 米OpenAIのサム・アルトマンCEO。2026年2月20日、インドのニューデリーで（画像：インド政府広報局（PIB）提供、編集部でトリミング） ※クリックすると拡大画像が見られます 「AIモデルの知能は今や、いくつかの重要な点で人間を上回る」。アルトマン氏は投稿の冒頭で、AIを巡り対応を急ぐべき局面にあると訴えた。AIの進化は質的な転換点を迎え、米政府もこの変化に目を向ける必要があるという。 上限を超える開発には安全性の裏付けを アルトマン氏は「超知能」の登場を見据え、米政府が明確な方針を示すことが米国民とAI業界全体の利益になると指摘した。新</description>
+    </item>
   </channel>
 </rss>
