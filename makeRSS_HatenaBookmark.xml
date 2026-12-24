@@ -286880,5 +286880,110 @@ June 6, 2026</description>
       <pubDate>2026/12/22 13:00</pubDate>
       <description>こんにちは。SmartHRの基本機能を開発しているプロダクトエンジニアのtomiiです。 私たちのチームでは普段、プロジェクトのリリース前に全体の結合テストを行っています。直近のプロジェクトでは、その進め方を変え、結合テストで確かめるテストケースを、実装と並行してPull Request（以下、PR）ごとに作るようにしました。 前のプロジェクトでは、実装が終わってからAIを活用して、実装に対応するテストケースをまとめて生成し、結合テストに入っていました。しかし、大量に出てきたテストケースを人が精査するのに時間がかかり、テストの実施に入るまでの準備が長くなっていました。そこで今回は、AIが作ったものを後から人が精査するのではなく、最初からAIと一緒に、人が読める単位でテストケースを作っていくことにしました。 この記事では、PRごとにテストケースを作る進め方と、それによって変わった、人のレビュ</description>
     </item>
+    <item>
+      <title>Kaggleコンペ世界3位、LLMコンペ3位。データサイエンスチームYAMALEXが挑んだ2026年 - Taste of Tech Topics</title>
+      <link>https://acro-engineer.hatenablog.com/entry/2026/12/24/120000</link>
+      <pubDate>2026/12/24 12:54</pubDate>
+      <description>メリークリスマス。株式会社ぐるなびでPrincipal Tech Leadを務めている小向です。 サンタの納期は、毎年クリスマスイブの夜です。延期はできません。 私たちも今年、リリース日を先に10月1日と決めました。友達と一緒にお店を決める新機能のアップデートです。エンジニア2人で、実装は1.5ヶ月でした。企画のメンバーとは毎日の打ち合わせで同じプロトタイプを見ながら仕様を詰め、期日に収まるよう削る範囲もチームで選びました。 最初の仕組みづくりは2〜3日でした。あとは使いながら足しています。 間に合ったのは、AIでデザインや実装を速くしたからというより、企画とUI/UXと開発のあいだに工程の境目で止まらない流れを作ったことが大きかったと考えています。企画で出た論点に答えると、決定が1つのファイルに溜まり、ハンドオフでそのままプロダクションの開発へ渡ります。 この記事では、その流れを工程の順</description>
+    </item>
+    <item>
+      <title>@bcherny のポスト on X（2026-12-24 04:36） / X</title>
+      <link>https://x.com/bcherny/status/2135821781680509089</link>
+      <pubDate>2026/12/24 11:33</pubDate>
+      <description>OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた英文も正確に再現できたとのことです。 Can you hear what I wrote? · Strange Models https://strangemodels.com/handwriting/ Strange Modelsという名前で活動する研究者は紙の一部を隠した状態でペンの動きからAIが書かれた文字を推測する動画を見て、音だけでも手書きのメモを再現できるのではないかと考えたそうです。そこで、自分が英単語を3つ書く音をスマートフォンで録音し、Codexを介してGPT-6.3 Astr</description>
+    </item>
+    <item>
+      <title>AI がコードを書く時代に Ruby は必要か? ― まつもとさんを囲む会 #46 で RWC2026 を振り返った - NaCl Blog</title>
+      <link>https://blog.netlab.jp/2026/12/18/matsumoto-kakomukai46.html</link>
+      <pubDate>2026/12/24 10:32</pubDate>
+      <description>生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 最初は「AI特有の言い回しだし、人間側が慣れればいいか」と思うかもしれません。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考えています。 理由は次の3点です。 固有の語彙（ユビキタス言語）を消してしまう 性質の異なる関係性を一語に混ぜてしまう 具体的な運用ルールの未決定を覆い隠してしまう これは単なる言葉の好みの問題ではなく、開発現場のコミュニケーションと設計の解像度を落とす実害があります。 固有の語彙（ユビキタス言語）を消してしまう もっとも直接的な問題は、本来使うべき固有の名称が「正本」という代名詞に置き換わってしまうことです。 AIはよく「正本によると〜」「正本を修正します」「正本と乖離しています」といった文章</description>
+    </item>
+    <item>
+      <title>エキスパート・ジェネラリスト - Martin Fowler&amp;#39;s Bliki (ja)</title>
+      <link>https://bliki-ja.github.io/ExpertGeneralist</link>
+      <pubDate>2026/12/24 09:56</pubDate>
+      <description>こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に知識を獲得する3つの手法 1. Example Mapping：知らないことを発見する 2. Assumption Log：暗黙の前提を見えるようにする 3. ADR：決めたことと、その理由を残す AIと一緒に知識を獲得する開発サイクル おわりに 参考文献 はじめに 突然ですが、私は産休と育休で約3年間、開発の現場を離れていました。今年の夏に復帰して最初に驚いたのは、開発の進め方そのものが変わっていたことです。 なんと、AIがコーディングして</description>
+    </item>
+    <item>
+      <title>アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」--「質的な変化」に危機感</title>
+      <link>https://japan.cnet.com/article/35256917/</link>
+      <pubDate>2026/12/24 09:57</pubDate>
+      <description>CDNやセキュリティサービスを手掛ける米Cloudflareは12月22日（現地時間）、AIを使ったサイバー攻撃の実態と対策を公式ブログで解説した。同社のインシデント対応チーム「REACT」への対応依頼は、12月1日以降で3000％増えたという。 攻撃に使われているのは、偵察や侵入などの作業をAIエージェントに自動で実行させる“攻撃用フレームワーク”だ。12月初旬までに複数の攻撃者が採用し、国家が関与する攻撃者も政府機関への侵入に利用しているとしている。 代表例の「ARTEX」は、もともと侵入テストを自動化するオープンソースのツールだ。開発者は悪用を受けて10月8日に公開を取りやめたが、派生版を含む関連リポジトリは1万2000件を超えた。米連邦捜査局（FBI）も11月13日付の文書でARTEXの手口や対策を公表している。 AIを使った攻撃ツールによる1日当たりのリクエスト数の推移（10月1</description>
+    </item>
+    <item>
+      <title>国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所</title>
+      <link>https://www.publickey1.jp/blog/26/ai3040.html</link>
+      <pubDate>2026/12/24 08:10</pubDate>
+      <description>This web app lets you view and compare performance data for locally run large language models. You can adjust settings like context size and storage type, then see the results shown as sortable tab...</description>
+    </item>
+    <item>
+      <title>AI駆動型セキュリティ人材拠点「WISH」、IPAが立ち上げ。“攻撃者視点での対策”を実施　</title>
+      <link>https://internet.watch.impress.co.jp/docs/news/2167434.html</link>
+      <pubDate>2026/12/24 06:49</pubDate>
+      <description>先月のブラックフライデーではGoogleのAIサービス「Google AI Plus」と「Google AI Pro」の年間プランの半額セールが実施されたことが話題になりましたが、Android Authorityによると、このブラックフライデーセールで「Google AI Pro」の年間プランを購入した一部のユーザーで契約が突然解約される問題が発生していることが分かりました。 RedditやGoogleのサポートフォーラムには、割引価格で購入した「AI Pro」の年間サブスクリプションが、本人の同意なしに勝手に解約され、一部返金されたという苦情が多数寄せられています。 この問題はGoogle PlayおよびApple App Storeを通じて購入されたケースにおいて、複数の国で発生しているようで、一度解約されると再加入する場合は通常価格で契約し直す必要があります。 また他にも、割引価格</description>
+    </item>
+    <item>
+      <title>AI エージェントを何体も同時に動かして、爆速の開発と返信でチームメンバーをびびらせよう！</title>
+      <link>https://zenn.dev/mixi/articles/0c2e03581ff7cb</link>
+      <pubDate>2026/12/23 20:49</pubDate>
+      <description>米Figure AIは12月22日（現地時間）、400台の人型ロボットが24時間体制で皿洗いを繰り返し、互いの成功や失敗から学ぶ研究施設「The Loop」を公開した。各ロボットは流し台で食器を洗って食器洗い機に並べ、作業の記録を5分ごとに送信する。</description>
+    </item>
+    <item>
+      <title>MacBook NeoやM6でLinuxが動く「Aurora」公開ベータ。1台きりのMacに入れる？ - となりずむ</title>
+      <link>https://www.apple-hacks.com/entry/aurora-silicon-linux-beta-macbook-neo-m6</link>
+      <pubDate>2026/12/23 12:03</pubDate>
+      <description>» 業務スーパーにインド直輸入の「サモサ」が登場！ 富豪気分でひとりインド料理パーティーやってみた 特集 国内商品だけでなく、海外商品も数多く取り扱っている「業務スーパー」。最近、販売がスタートした「サモサ」は、なんとインドから直輸入しているのだそう！ 普通はインド料理店などでしか味わう機会がないサモサが、家で手軽に楽しめるとか朗報すぎないか!?!? せっかくなので、業スーでインド料理の食品をいろいろと購入して、ひとりインド料理パーティーをやってみたぞー！ ・想像以上に本格的 サモサはじゃがいもや豆、ひき肉などの具材をスパイシーに味付けし、小麦粉の生地で包んで揚げたパイ。インドでは定番の軽食として親しまれているという。 業スーの「サモサ」は冷凍食品売場にて645円で発見。パッケージには「揚げるだけ」と書かれているが、そもそもこの「揚げる」自体がめんどくさかったりするのだ、私のようなズボラの</description>
+    </item>
+    <item>
+      <title>Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に</title>
+      <link>https://gigazine.net/news/20261223-software-singularity/</link>
+      <pubDate>2026/12/23 16:10</pubDate>
+      <description>AMD傘下のAI企業World Labsが、世界を3Dモデルで構築する世界モデル「Martel」を発表しました。1枚の画像から世界を構築できます。 Martel: A Persistent 3D World Generator | World Labs https://worldlabs.ai/blog/martel Martelは10メートル四方のブロック1つから広大なエリア全体までを一度に構築できるモデルです。ベースとなるのはWorld Labsの世界モデル「Atlas」ですが、Atlasが複数の視点から3Dシーンを予測して構築するのに対し、Martelは世界を直接3Dで構築するという違いがあります。 Atlasの構築イメージ。視点から世界を構築するため、広い視点には映らない内部の構造を生成するためにさらに狭い視点が必要になります。 Martelの構築イメージ。1枚の画像から、まず領域</description>
+    </item>
+    <item>
+      <title>アメリカの半導体輸出規制法案に対して中国が対抗措置実施を示唆</title>
+      <link>https://gigazine.net/news/20261223-china-warns-retaliation/</link>
+      <pubDate>2026/12/23 12:43</pubDate>
+      <description>Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて読みたい</description>
+    </item>
+    <item>
+      <title>A Language Model Built by Hand | Vals AI</title>
+      <link>https://www.vals.ai/research/hand-built-language-model</link>
+      <pubDate>2026/12/22 16:46</pubDate>
+      <description>――なぜロシアはキーウ急襲に踏み切ったのか 2014年2月22日、ロシアはキーウにおいて、自国と深い関係を築いてきたヤヌコーヴィチ政権の崩壊を防ぐことができなかった。 しかし、そのわずか5日後、クリミアでは武装部隊が議会を占拠し、定数100議席のうち、わずか3議席しか持たない親露政党「ロシア統一」の党首アクショーノフが自治共和国首相に選出された。hudoc.echr.coe.int この違いはどこから生じたのか。 間接支配の成立条件 帝国主義の歴史を振り返れば、他国を直接統治するよりも、現地の支配者を従属させる方が、行政、治安維持、住民の抵抗に伴う負担を軽減できる。 しかし、そこには二つの成立条件がある。 従属国の指導者は、宗主国に逆らえない程度に弱く、自国民を統制できる程度には強くなければならない。 そして、 他国の支配者を従属させることが、直接統治よりも低コストで済むのは、その支配者が</description>
+    </item>
+    <item>
+      <title>AI時代のキャリア戦略はスペシャリストかジェネラリストか｜u</title>
+      <link>https://note.com/usakurai/n/nd0c96e338cf8</link>
+      <pubDate>2026/12/23 13:03</pubDate>
+      <description>エンジニアリングそのものが死んだわけではありません。自然言語によるプログラミングは、かつてないほど活発です。 しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。 1. 採用現場の地獄：ハーバードとインド工科大からの「AI Slop」これは何も空想で語ってるわけではありません。 すでに採用市場には、残酷なほど明確に変化が表れています。 米ベンチャーキャピタル・SignalFireの2026年レポートによれば、テック大手のエントリーレベル（新卒・若手）採用は2019年比で約65%減、アーリーステージのスタートアップに至っては約75%減という壊滅的な水準まで下がっています。 スタンフォード大学の調査でも、30歳以上のシニア層の雇用が伸びる一方で、22〜25歳の若手エンジニアの雇用は約20%減少したことが報告されています。 実際、私自身もこの採</description>
+    </item>
+    <item>
+      <title>AIモデルが指示のない「結婚式」のための仮想世界を作成　米オープンAIが実験を停止 - BBCニュース</title>
+      <link>https://www.bbc.com/japanese/articles/cr899w9nvny7o</link>
+      <pubDate>2026/12/22 12:22</pubDate>
+      <description>こんにちは。GMOペパボでSUZURI・minne事業部のCTOをしている黒瀧悠太です。この記事は、GMOインターネットグループ Advent Calendar 2026 23日目の記事です。 12月20日に、UIST 2026勉強会に参加しました。国際会議のUISTで発表された論文を、参加者みんなで分担して読んでいく会です。今回、私が読んだ論文は7本。そのうちの1本を、勉強会では話しきれなかった実装や実験の話も含めて紹介します。 「この鉢、そろそろ水をあげたほうがいいかな？」 鉢植えの方を向いて、スマートグラスのAIアシスタントにこう尋ねたとします。AIが答えるには、「この鉢」がどれを指すのか、そして土が今どれくらい湿っているのかを知る必要があります。 この二つの情報を、カメラを使わずに手に入れる仕組みが「GazeTags」です。眼鏡から赤外線で呼びかけると、鉢に取り付けた小さなタグが、</description>
+    </item>
+    <item>
+      <title>AITuberの技術だけでは越えられない壁。AITuberKit開発者ニケさんが探すAIにしかできない面白さ - レバテックLAB</title>
+      <link>https://levtech.jp/media/detail_993/</link>
+      <pubDate>2026/12/23 10:32</pubDate>
+      <description>SNSを持つMeta、やっぱり強い。 Meta（メタ）が12月21日（現地時間）、パーソナルAI「Muse」の新機能「Muse Network（ミューズ ネットワーク）」を発表しました。 これは、自分のMuseと友だちのMuseを繋げて、AI同士でコミュニケーションをとってもらえるというもの。 「来週いつ空いてる？」はAI同士でImage: Meta たとえば、自分のMuseに「来週、〇〇ちゃんと夜ごはんに行きたい」と伝えたとします。 すると、自分のMuseが〇〇ちゃんのMuseに連絡。それぞれが持ち主のカレンダーを確認し、お互いに都合のいい日時を提案してくれます。 「来週いつ空いてる？」「水曜以外なら！」「じゃあ木曜は？」「何時からいける？」なんてやり取りを、AI同士で済ませてくれるわけです。 さらに、ファイルや、Museで作成したミニアプリ「スペース（Spaces）」なども共有できるよ</description>
+    </item>
+    <item>
+      <title>5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261223-486541/</link>
+      <pubDate>2026/12/23 08:47</pubDate>
+      <description>TL;DR 13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモリの割り当てはともに80%減り、Savings Plansの単価で月に約4,570円分の削減になる。 移行前後の各8時間で比べると、平均メモリ使用量は2,200 MiBから65 MiBに減り、平均CPU使用量は98.4%減った。 13年前のコミット 落し物ドットコムを、Ruby on RailsからGoに移行した。 いったいいつからRailsを使っていたのかと思って、古い順にコミットログを見てみた。 2013-07-04 16:41:37 fir</description>
+    </item>
+    <item>
+      <title>ディスカバリーから定着までやりきる、ニーリーのサクセスエンジニアの仕事の進め方 - Nealle Developer&amp;#39;s Blog</title>
+      <link>https://nealle-dev.hatenablog.com/entry/2026/12/23/070000</link>
+      <pubDate>2026/12/23 09:06</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/02890f390c19637a8ebf5f67e39b27b97c14ebb8/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2167%2F076%2FIMG_01.jpeg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
   </channel>
 </rss>
