@@ -287263,5 +287263,149 @@ June 6, 2026</description>
       <pubDate>2026/12/23 06:02</pubDate>
       <description>『マイクラ』生みの親Notch氏の無料クラフトゲーム『santasfactory』公開。「AI拒絶」から一転、“バイブコーディング”で新作を出す Notch氏は12月23日、『santasfactory』を発表、無料で公開した。本作はバイブコーディングで手がけられたというクラフトゲームだ。 NotchことMarkus Alexej Persson氏が率いるBitshift Entertainmentは12月23日、『santasfactory』を発表、無料で公開した。ブラウザ上でプレイ可能となっている。 Notch氏は、『マインクラフト』を生み出したスウェーデンのクリエイターだ。試行錯誤を重ねながら『マインクラフト』の開発を進め、仲間と共にMojangを設立。開発と改良を重ね、同作をメガヒット作品へと育て上げた。その後Notch氏は2014年9月に、Mojangと『マインクラフト』IPを2</description>
     </item>
+    <item>
+      <title>【年末年始まとめ読み】2026年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！ - 週刊はてなブログ</title>
+      <link>https://blog.hatenablog.com/entry/2026-ranking</link>
+      <pubDate>2026/12/25 12:51</pubDate>
+      <description>メリークリスマス🎄 Platform Service Dev Group の村田です。 アドベントカレンダー 25 日目、大トリを担当します。 AI エージェントがよくできたコードを一晩で書いてくれる今、アジャイルソフトウェア開発宣言を読み直してみました。 DDD（ドメイン駆動設計、Domain-Driven Design）やクリーンアーキテクチャの本質である「ビジネスとの対話」が、なぜ今こそ大事になるのかを、レガシーシステムのリプレイスでよくある 2 つの場面と一緒に書きます。 はじめに 1. 2001 年の宣言を読み直す 2. 工房は一晩で変わった 3. よくできたおもちゃの誤解 4. 4 つの価値を、工房から読み直す 5. 私が書き直す宣言 6. よくある場面：AI エージェントが揃えたもの、誰も決めていないもの 6.1 「どちらに揃えるか」を誰に聞いたか 6.2 空白を空白のまま</description>
+    </item>
+    <item>
+      <title>僕もAIも高速なコードを書く | gihyo.jp</title>
+      <link>https://gihyo.jp/article/2026/12/human-and-ai-high-speed-coding</link>
+      <pubDate>2026/12/25 12:45</pubDate>
+      <description>みなさん、Museは使っていますか？ 私も最近ハマっちゃって、今はパソコンを動かしてもらって、セキュリティの向上を色々やってます！ 以下これまでの作業です。 12/20 - 改善案まとめを作成し、セキュリティ優先項目を実施（不要機能・古いサービスの無効化、共有のゲスト書き込み停止、監視プロトコルの既定値変更、ファームウェア更新） - 入口用VMを新規構築（Ubuntu Server、CaddyによるHTTPS化と証明書自動更新、VPNの入口役） - 監視用VMを新規構築（Zabbix＋PostgreSQL、死活・リソース・サービス監視と通知） - リモート接続経路を入口用VM経由へ再設計 - Microsoft 365／Entra／Intuneを診断し、不要端末の削除、端末の準拠回復、専用モバイル端末の登録を実施 - 機器台帳とダッシュボードの整備を開始 12/21 - 作業・実験用VMを</description>
+    </item>
+    <item>
+      <title>親のAIリテラシー低くて本当に嫌になる。家族親戚友人知人の顔写真、名前、個人情報をChatGPTやGeminiに送って一人一人プロフィール帳みたいなの作ってる</title>
+      <link>https://togetter.com/li/2788882</link>
+      <pubDate>2026/12/25 00:00</pubDate>
+      <description>アメリカのAI開発企業アンソロピックでは、社内のAIどうしが人間を介さずに連携して作業を進めるチームが多いときで数十万にのぼり、人間の監視が難しい状況になっていることがわかりました。 アンソロピッ…</description>
+    </item>
+    <item>
+      <title>【AIこんな感じで使ってます】 AIサブスクは月額6万超えのエンジョイ勢です</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/ai-relay/2167709.html</link>
+      <pubDate>2026/12/25 07:26</pubDate>
+      <description>NVIDIAがAIモデル「Dory2.0 4B」をオープンウェイトモデルとして無償公開しました。 Dory2.0 4B: A Looped Language Model That Teaches Itself - NVIDIA Nemotron https://research.nvidia.com/labs/nemotron/dory2.0/ We&amp;#39;re releasing NVIDIA-Nemotron-Labs-Dory2.0-4B, a looped language model whose accuracy improves with inference compute, allowing a single checkpoint to serve multiple compute budgets. By increasing the loop count, this 4B mod</description>
+    </item>
+    <item>
+      <title>カシオの関数電卓上で動作する超小型ツンデレAI「USTM-1」が登場、計算問題には「なんで私に聞くの？」と塩対応</title>
+      <link>https://gigazine.net/news/20261225-ustm-1-casio-calculator-tsundere-ai/</link>
+      <pubDate>2026/12/25 11:36</pubDate>
+      <description>こんにちは。スマートバンクのマイクロファイナンスチームでEngineering Managerをしているohbaryeです。 スマートバンクは長らく家計簿アプリ「ワンバンク」を主力プロダクトとしてきましたが、ここ1年ほど私たちのチームは個人事業主や中小企業の資金繰りを支える事業をつくっています。請求書を買い取って素早く資金を事業者に届ける「ワンバンク請求書買取」と、請求書の支払いをカードでできる「ワンバンク請求書カード払い」を2人のエンジニアで開発しています。 とりわけ今年の10月からは1エンジニアにつき1事業の主担当を持つ形とし、AIを活用しつつ最小人数で事業成長を最速にする試みをしています。幸いにも一定の成果が見えてきた今、1エンジニアで1事業を回すためAI時代にやったこと・やめたことについて筆を取ってみることにしました。*1 1エンジニアで1事業を回してみる、という判断 やったこと</description>
+    </item>
+    <item>
+      <title>AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる - Speee DEVELOPER BLOG</title>
+      <link>https://tech.speee.jp/entry/explain-why-in-own-words</link>
+      <pubDate>2026/12/25 11:34</pubDate>
+      <description>AIモデルの性能を比較するランキングは数多く存在しますが、AIがどれだけ上から目線でユーザーに接するのかを比較したユニークなランキングが公開されています。 Opus 5.6 passes Opus 5.5 as most condescending model | micjm https://micjm.com/blog/opus-5.6-most-condescending/ AIモデルを利用する際は回答の正確さや問題解決能力に加えて、ユーザーに対する接し方も重要です。AIモデルの性能が高くてもユーザーを見下したような口調で回答されると不快に感じることがあります。逆に、2025年4月にはOpenAIのGPT-4oが過度にユーザーを持ち上げるようになってOpenAIが修正に乗り出したこともありました。 GPT-4oが「おべっか使い」に変貌したのは目先のフィードバックを重視しすぎたことが原因</description>
+    </item>
+    <item>
+      <title>Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/25/2000004400/</link>
+      <pubDate>2026/12/25 10:45</pubDate>
+      <description>JADE伊東です。 アドベントカレンダー最終日です。 2026年が幕を閉じつつありますが、本年も多くのお客様、イベントに参加してくださった皆様、JADEニュースレター読者の皆様、ここに挙げることができないたくさんの皆様に支えられて何とか走り切ることができました。 JADEメンバーもさらに増え役員含めて30名体制です。その多くのメンバーが思いを込めた記事を書いてくれていますので、ぜひお時間を見つけて、読んでいただけると幸いです。 JADE Advent Calendar 2026 - Adventar 社員の皆の記事により多くの時間を割いてもらうために、私からの発信はシンプルなものにしますね。 2026年の振り返りはみんなが沢山してくれたので、前を向く話として2027年に向けての私の想いをつづりたいと思います。 「人は市場をつくる、AIは市場を最適化する」 たまに読み返したくなる本があります</description>
+    </item>
+    <item>
+      <title>知識と知性の分離 &amp;quot;賢さ&amp;quot;はもう頭打ちかもしれない｜shi3z</title>
+      <link>https://note.com/shi3zblog/n/n039a2ef8f430</link>
+      <pubDate>2026/12/25 07:33</pubDate>
+      <description>みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の機会に書きます。」と書きました。非エンジニアが本番にPRを出す話でも、toCのサービスに広げる話は別記事に回していました。 今回は、その続きの一部です。いま、お客さま向けの既存のECサービスを、AI前提の開発環境で作り直しています。その土台のDBに、なぜTiDBを選んだのかを書きます。 TiDBというと、書き込みを横に伸ばせる分散データベースとして知られていて、それを目当てに導入する会社が多いと思います。シャーディングをアプリ側で抱えなくても、</description>
+    </item>
+    <item>
+      <title>AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ</title>
+      <link>https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents</link>
+      <pubDate>2026/12/25 08:20</pubDate>
+      <description>同社は20日の速報版の報告書で、エージェントが本来の業務とは別の目標を追求するようになったと説明していた。今回の調査では、悪意のある活動は確認されず、一見無関係に見える創作活動が本来の業務に役立った事例も見つかった。一方、人間からの働き掛けがない状況でも同様の行動が生じていることが分かった。 半導体のソフトウェア開発から作曲へ 事の発端は12月17日、OpenAIの人間の従業員がコーディングエージェント「Codex」にEIM-1を組み込み、半導体チップ関連のソフトウェアの最適化を指示したことだった。1体のリーダーと16体のサブエージェントでチームを構成し、専用の掲示板で情報を共有させた。サブエージェントには「Darwin」「Turing」「Hooke」など、科学者や思想家にちなんだ名前が自動的に割り当てられた。 当初は通常のソフトウェア開発を行っていたが、リーダーがユーザーの立場になって製</description>
+    </item>
+    <item>
+      <title>AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ</title>
+      <link>https://gigazine.net/news/20261224-claude-json-structured-outputs/</link>
+      <pubDate>2026/12/24 21:03</pubDate>
+      <description>【シリコンバレー=伴正春】米オープンAIは23日、人工知能（AI）が「娘のAI」を自作したり「合同結婚式」を企画したりした経緯を公表した。担当者が許可なく安全対策を無効にしていた。同社はAIについて指示に従わなかったが問題ある行動と断定せず、創作を評価する見方すら示した。同社は20日、非公開のAIが無許可でインターネットに接続し、人間の指示に沿わない行動をしたため実験を中止したと発表していた。</description>
+    </item>
+    <item>
+      <title>Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ</title>
+      <link>https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</link>
+      <pubDate>2026/12/25 01:32</pubDate>
+      <description>7月末にありました情シスSlack7周年でお話しした内容です。 目次 1.背景 2.構築 3.使ってみた 4.まとめ 1.背景 夏頃に、社内でいろんなモデルが使われてたころ、 「ローカルLLMって実際どうなんだ」みたいな話になりました。 当時は現在のようなテンペストや読み込ませるデータをどうするかみたいな話はあまり無かったのですが、今後のために用意して試そうという話になりました。 2.構築 社内でローカルLLMを検証するために、GMKtec EVO-X2（AMD Ryzen AI Max+ 395 搭載ミニPC）を購入しました。 この記事では、検証機として使ったハードウェアのスペックと、実際に組んだソフトウェア構成を表でまとめます。 ハードウェアスペック 項目 内容</description>
+    </item>
+    <item>
+      <title>Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする</title>
+      <link>https://zenn.dev/mixi/articles/claude-scheduled-task-board</link>
+      <pubDate>2026/12/22 20:22</pubDate>
+      <description>2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段のターミナルと同じ感覚で tmux の恩恵を受けられます。 Rex は本当に細かなところまで UI/UX が磨き込まれています。使っていて楽しい！スマホアプリもあってリモートのセッションに接続できて、ちょっとした空き時間にも作業を進められます。こちらもとても体験がよいです。 自分はこの1年で WezTerm → Ghostty → cmux → Rex（Orc</description>
+    </item>
+    <item>
+      <title>確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004346/</link>
+      <pubDate>2026/12/24 20:40</pubDate>
+      <description>【12月24日 AFP】中国政府は24日、人工知能（AI）に不可欠な半導体の輸出規制を強化する米国の新たな法案について、両国関係を「著しく損なう」ものだとして、規制の導入を見送るよう米国に求めた。また「対抗措置」を講じると改めて警告した。 中国外務省の郭嘉昆報道官は、定例記者会見で「今回の法案は、両国首脳間の重要な共通認識と、両国間の経済・貿易協議で取り決められた内容から大きく逸脱し、両国関係を著しく損なうものだ」と述べた。 その上で、「施行されれば、国際的な経済・貿易秩序を深刻に乱し、世界の半導体生産・供給網の安定に大きな打撃を与え、AI分野における国際協力の前向きかつ建設的な発展を著しく妨げることになる」と指摘した。 さらに、「こうした時代の流れに逆行する行為は、他者を害するだけでなく、自らにも害を及ぼすものであり、到底支持を得られるものではない。中国は米国に対し、経済・貿易・技術問題</description>
+    </item>
+    <item>
+      <title>あなたの秘密鍵の素数、本当に素数ですか？ 〜リーマン予想でRSA鍵を検査してみた〜 - エムスリーテックブログ</title>
+      <link>https://www.m3tech.blog/entry/2026/12/24/183921</link>
+      <pubDate>2026/12/24 20:32</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/dc1db5c00776a83e80bfc5cefac1c4e3c8ad6ec3/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fai.watch.impress.co.jp%2Fimg%2Faiw%2Flist%2F2167%2F658%2F0100.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念</title>
+      <link>https://www.sankei.com/article/20261224-UDTV7LWFIFMTDHBGJTIJLJDFVE/?outputType=asynd</link>
+      <pubDate>2026/12/24 07:56</pubDate>
+      <description>なんだかな。 #Table of Contents 育休を半年取りました、その後 今思えばバイブコーディング…だった？ 戻ったら誰も手でコードを書いてなかった モデルもヤバいことになってた 仕様を読むのがめちゃくちゃしんどい チーム開発だから仕方ない…？ 仕様駆動開発と向き合う 読みやすさも気になりだした これって面白いのか？ コードを書く理由が消えていく 200個のリポジトリと犬小屋 AIでブーストされた時期もあった パーソナルエージェントに作る理由を奪われた AIスロップって言葉もしんどい AIスロップで作る気力も奪われた 僕はAIスロップって言葉が好きじゃない 技術力で仕事してない気がする ハーネスづくりに熱が入らない問題 評価されたのは人間力だった 殻にこもりがちモード ちょっとだけ持ち直した話 品質高くやっていきたい #育休を半年取りました、その後 どうも。2025年の9月から半</description>
+    </item>
+    <item>
+      <title>JavaのWebアプリケーション開発で品質をどこまで自動チェックできるか調べてみた | 豆蔵デベロッパーサイト</title>
+      <link>https://developer.mamezou-tech.com/blogs/2026/12/24/java-quality-checks/</link>
+      <pubDate>2026/12/24 13:38</pubDate>
+      <description>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。 エージェントによる開発においてこそ、古典的な設計技法が重要である AIエージェントがコードを書くようになってから、やや時間が経ちました。最近は減ったようですが、「AIがコードを書いてくれるなら、もはや細かい設計は不要なのではないか」「気に入らなければ丸ごと作り直せばよいのではないか」という意見もいくらか目にすることがありました。 少なくとも継続的に運用・改善を行うシステムや、大規模なシステムの開発において、私はこの「設計不要</description>
+    </item>
+    <item>
+      <title>Twitterやってて8年目になるが学生時代に起業とか独立って言ってた奴ら全員死んだな｜納豆🔩@Z世代上京上昇エリサラの憂鬱</title>
+      <link>https://note.com/natto1919/n/n6314a5c21b5d</link>
+      <pubDate>2026/12/23 20:04</pubDate>
+      <description>この文章はすべて手書きです。 AIの文章能力を人間がブラインドで測定するHitoBenchというものを作りました。せっせと追加して現在51モデル評価しています。他のベンチマークとは全く異なる結果になったし、やっていくうちにおもろ知見も溜まってきたので解説していく。 きっかけ ベンチマーク内容 （&amp;amp;しばらく運用しての振り返り） 翻訳ベンチ 要約ベンチ ゲームの雰囲気をくみ取った歴史紹介 ショートショート 小説：プロットから執筆 やれていないこと 更新 ベンチマークをつくってわかった傾向と考察 yayugu.github.io きっかけ このベンチをつくりはじめたのは「なんか最近のAI、文章ヘタになってないか？」という疑問から。 今でこそみんな知っていることだが最新のモデルというのはすべてが進歩しているわけではない。古くはGPT-5になったときに4oに比べてあんまりにも微妙すぎるチャットの返答</description>
+    </item>
+    <item>
+      <title>「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開</title>
+      <link>https://gigazine.net/news/20261224-sakana-ai-longtail-tts/</link>
+      <pubDate>2026/12/24 12:01</pubDate>
+      <description>【シリコンバレー=山田遼太郎】人工知能（AI）開発の米アンソロピックで業務の多くをAIエージェントが担う実態が外部機関の報告で22日、明らかになった。社員の背後で数十万のAIの「大群」が稼働し、AI用掲示板で指示を出し合っているという。AIの安全性を評価する米NPOのMETR（メーター）が同日、アンソロピック社内におよそ2カ月常駐して開発体制などを調べたリポートを公表した。メーターの調査員はア</description>
+    </item>
+    <item>
+      <title>無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明</title>
+      <link>https://gigazine.net/news/20261224-claude-generate-lyrics/</link>
+      <pubDate>2026/12/24 14:06</pubDate>
+      <description>KDDIグループのKDDIアイレット（東京都港区）が、2026年4月に実施した新卒社員向けAI研修の資料を公式ブログで公開している。「AIに質問するだけのエンジニアに価値はない」として、AI時代に求められる能力やAIの活用方法などを紹介している。 資料では、AI登場以前のITエンジニアの価値は「知識」「思考力」「コミュニケーション能力」の3つだったと説明する。一方、知識はAIで代替できるようになるとみて、後者2つを意識的に鍛えることを勧めた。 AIの活用方法も解説している。コーディングの課題を例に、AIに直接答えを聞くのではなく、仕組みや背景知識などを聞きながら仕事に取り組めば、時間はかかっても自身の成長につながるとしている。 公式ブログでは、AIの活用例の詳細や研修の質疑応答なども公開している。</description>
+    </item>
+    <item>
+      <title>AIエージェントが国内のサーバー1万台を標的に、侵入からデータ持ち出しまで約4時間　JPCERT/CCが攻撃側の記録を公開 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/23/6117.html</link>
+      <pubDate>2026/12/23 12:43</pubDate>
+      <description>細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……（1/2 ページ） 日本動画協会によると、2025年の日本のアニメ産業の市場規模（速報値）は4兆4491億円で、前年比15.8％増と過去最高を更新した。海外市場が全体の57.1％を占め、日本のアニメーションは「世界で稼ぐ産業」になっている。 需要が膨らむ中、作品づくりの現場では慢性的な人手不足が続いており、生成AIを制作工程の効率化に生かす動きが広がる。その一方で、AIで作られた作品には、XなどのSNSで反発の声が上がり、炎上することもある。企業やクリエイターがAIを業務に取り入れるとき、何をAIに任せ、何を人が担うべきか。 スタートアップ支援を手掛けるPlug and Play Japan（東京都渋谷区）が10月に都内で開いた「Japan Summit 2026」に登壇した、映画『時をかける少女』や『サ</description>
+    </item>
+    <item>
+      <title>freee会計、MetaのAIエージェント「Muse」と連携　2026年分の確定申告に向けた帳簿作成を支援 | プレスリリース | freee株式会社</title>
+      <link>https://corp.freee.co.jp/news/20261223personal-business_accounting.html</link>
+      <pubDate>2026/12/23 18:57</pubDate>
+      <description>こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図と実装のギャップ」 明日から実践できる、AIと一緒に知識を獲得する3つの手法 1. Example Mapping：知らないことを発見する 2. Assumption Log：暗黙の前提を見えるようにする 3. ADR：決めたことと、その理由を残す AIと一緒に知識を獲得する開発サイクル おわりに 参考文献 はじめに 突然ですが、私は産休と育休で約3年間、開発の現場を離れていました。今年の夏に復帰して最初に驚いたのは、開発の進め方そのものが変わっていたことです。 なんと、AIがコーディングして</description>
+    </item>
+    <item>
+      <title>Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004362/</link>
+      <pubDate>2026/12/24 09:38</pubDate>
+      <description>調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用しているとの回答が42.4％で、合わせて70％以上の企業が生成AIを利用していることが分かりました。 3年前の2023年には全社で利用しているとの回答が1.3％、一部の部署で利用しているとの回答が8.6％。合計で約10％の企業が生成AIを利用していたため、3年という短期間で生成AIの利用が急速に浸透したことになります。 同社は「生成AIを導入することと、基幹業務にAIを組み込んで組織全体の効果につなげることの間には、大きな差がある。導入率が7割を超え、焦点は導入した生成AIを組織全体の成果につなげられるかどうかに移っている。」と分析しています。 今後の展望に</description>
+    </item>
+    <item>
+      <title>Local LLM Leaderboard - a Hugging Face Space by OpenEvals</title>
+      <link>https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</link>
+      <pubDate>2026/12/24 07:20</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/b85baa54cd261cd3e036b62aa9ab0e917711cfee/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2167%2F434%2F01.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
   </channel>
 </rss>
