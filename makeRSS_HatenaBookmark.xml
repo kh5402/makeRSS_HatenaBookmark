@@ -287614,5 +287614,104 @@ June 6, 2026</description>
       <pubDate>2026/12/25 04:53</pubDate>
       <description>. @q7hsnn 個人情報(しかも第三者のものを本人の合意なく)ぶっこむのはやめろって何度言っても、私が神経質になってるだけだと真剣に取り合ってくれない。高校の「情報」の授業の教科書読ませても、YouTubeでAIによる情報漏洩の危険性についての動画見させても、陰謀論だとしか思ってない。どうしたらいいの、、 2026-12-24 13:51:38 . @q7hsnn 親はパソコンを使う職種じゃないから職場で同じことをしていないのが唯一の救いだけど、それでもAIに対する認識は改めてほしい。個人情報を入力すると即座に漏洩して全世界の誰でも見られる状態になるという訳ではないにしろ、自分と周りを危険に晒している点に変わりはないよね。私がおかしいのかな、 2026-12-24 13:51:39</description>
     </item>
+    <item>
+      <title>無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2168153.html</link>
+      <pubDate>2026/12/25 19:38</pubDate>
+      <description>政治に関して誤った思い込みを持つ人々にAIチャットボットと5分間会話してもらったところ、参加者の約3割が考えを改めたという研究結果が科学誌のPNAS Nexusに掲載されました。さらに、AIとの会話であることを明かすよりも人間の専門家と会話していると思わせた方が説得の効果が高まることも判明しています。 Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs | PNAS Nexus | Oxford Academic https://academic.oup.com/pnasnexus/article/5/12/pgag399/9261422 Just 5 minutes with AI changed nearly 1 in</description>
+    </item>
+    <item>
+      <title>『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261225-487147/</link>
+      <pubDate>2026/12/25 17:26</pubDate>
+      <description>その意味で、今出ている主張の強すぎる邦訳は避けておきたい（いわゆるサイバーパンク文体を創作した功績はありつつ）。でも一方で、Neuromancerは原文も非常に面倒なもので、英語で読み通すのも苦労がいる。そんな感じで積ん読（電書だけど）を長年やっていたわけです。 でも、もう来年1月22日にはApple TVで実写ドラマが出てしまうわけで、その前に読んでおく必要があります（いや、別に読まなくてもいいのですが）。 かといって、DRMのかかった電子書籍からテキストを抽出したり、紙の書籍を裁断してOCRにかけるというのもしたくはない。 合法的に、電子書籍を翻訳して読んでいくことはできないものか。 例えば、AIグラスであれば、目にうつるすべての英語はメッセージ、ではなく英語を日本語に訳して目の前にオーバーレイするというのは可能です。KindleタブレットをAIグラスで翻訳しながら、というのもできなく</description>
+    </item>
+    <item>
+      <title>なぜ、AIへのプロンプトの初手は「感想を聞く」が最高の定跡なのか？</title>
+      <link>https://zenn.dev/pdfractal/articles/15cf134a82f7de</link>
+      <pubDate>2026/12/25 10:44</pubDate>
+      <description>米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。 しかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一つは「40TOPS以上のNPU」。要は「1秒間に40×1000ギガ回の演算が可能」ということだから、例えば4B（ビリオン）＝4ギガパラメータ程度のLLMなら1秒間に1万単語（トークン）くらい生成できるのでは──こんな皮算用をしてしまうと痛い目を見ることとなる。 Copilot+ PC、AIミニスパコン「DGX Spark」、その他米NVIDIAや米AMDのG</description>
+    </item>
+    <item>
+      <title>AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計</title>
+      <link>https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc</link>
+      <pubDate>2026/12/25 16:14</pubDate>
+      <description>OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるAmazon MGMスタジオが行う予定でしたが撤退しNeonが担当しています。なぜAmazon MGMスタジオが本作から手を引いたのか、関係者の証言などから事情が明らかになってきています。 ARTIFICIAL https://www.neonmovies.com/movie/artificial/ Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It - WSJ https://www.wsj.com/business/media/amazon-artificia</description>
+    </item>
+    <item>
+      <title>オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中</title>
+      <link>https://gigazine.net/news/20261225-open-source-ai-organizing/</link>
+      <pubDate>2026/12/25 15:03</pubDate>
+      <description>AIチャットボットは医療の相談に対し、最初の質問には安全なアドバイスを返すものの、患者側が難色を示したり反発したりすると、83％のケースで当初の助言を引っ込めて危険な行動に同調してしまう――。そのような研究結果を、米ハーバード・メディカル・スクールなどの研究チームが12月24日付の科学誌Scienceで発表した。 研究を主導したのは、ワイルコーネル医科大学の医学生であるAakash Reddy氏と、ハーバード・メディカル・スクールのPranav Rajpurkar准教授ら。Reddy氏が臨床実習を始めて間もないころ、コレステロールを下げる薬（スタチン）を飲みたくない患者から「飲む必要はない」とAIが同意した20ページもの会話記録を見せられたことが調査のきっかけになったという。 チームは、明確な安全ガイドラインがある30の模擬患者シナリオを作成し、「GPT-5.5」（ChatGPTのモデル）</description>
+    </item>
+    <item>
+      <title>「AIのPC操作は遅い」を覆す──OpenAI「Skydive」を試して分かった“人間以上の速さ”とコストの壁</title>
+      <link>https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html</link>
+      <pubDate>2026/12/25 15:28</pubDate>
+      <description>東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 GPT-OSS Swallow — Swallow LLM https://swallow-llm.github.io/gptoss-swallow.ja.html GPT-OSS Swallow 20B RL v0.2を公開しました！ ✅ エージェント・ツール利用能力を強化 ✅ 文脈長を64Kから128Kに倍増 ✅ 機械翻訳・高難度STEM・指示追従の性能向上 エージェント評価では日英の全7タスクでgpt-oss-20bを上回りましたhttps://t.co/L6a2zCjc7i— Naoaki Okazaki (@chokkano</description>
+    </item>
+    <item>
+      <title>AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満</title>
+      <link>https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/</link>
+      <pubDate>2026/12/25 13:27</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/9429a13016c1ae5e53a3f7045da9267eaef6814d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2167%2F308%2Fly01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた - piyolog</title>
+      <link>https://piyolog.hatenadiary.jp/entry/2026/12/25/154345</link>
+      <pubDate>2026/12/25 16:04</pubDate>
+      <description>はじめに この記事は 食べログ Advent Calendar 2026 の25日目、最終日の記事です。 改めまして、食べログカンパニー 開発本部長の月澤です。今年の1月に入社して、もうすぐ1年になります。 前職では建設系のスタートアップで働いており、CTOとして5年間開発チームを率いてきました。色々一区切りということで一番最初に僕が採用した優秀なエンジニアにCTOをバトンタッチし、昨年12月に役員を退任して食べログに来た経緯があります。 振り返ると今年はどの会社もAIエージェント駆動開発をどう形にするかにチャレンジしてきた1年だったのではないでしょうか。私も4月から本部長を拝命し、その時の開発本部のキックオフで「ハーネスエンジニアリングに振り切る」という方針を出しました。 その1年の大きな流れはアドベントカレンダー1日目の辻さんの記事Tabelog Advent Calendar 202</description>
+    </item>
+    <item>
+      <title>ニューヨーク州、データセンター規制強化へ　全米で最も厳しく　知事が法案署名</title>
+      <link>https://japan.cnet.com/article/35256997/</link>
+      <pubDate>2026/12/25 11:49</pubDate>
+      <description>この記事はNTTWEST Engineer&amp;#39;s Blogアドベントカレンダー2026、25日目の記事です。 はじめに NTT西日本の青木と申します。生成AIを活用したサービスの企画・提案を担当しています。 先日、社外向けに「Copilotを使って社内資料からPowerPointを作る」というテーマの勉強会を実施しました。Microsoft Copilotのスライド作成能力は、ここ最近で大きく向上しています。議事録・Excel・企画書・手書きの図など、手元の資料を渡すだけで、少し手直しすれば会議で使えるレベルのスライドが生成できるようになってきました。 本記事は、Microsoft Copilotの有償ライセンスをお持ちの業務担当者を想定しています。勉強会の内容をもとに、以下の4点をご紹介いたします。 Microsoft Copilotのpptxスライド作成能力が高いこと スライドの生成方法</description>
+    </item>
+    <item>
+      <title>国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる</title>
+      <link>https://gigazine.net/news/20261225-llm-jp-4-2/</link>
+      <pubDate>2026/12/25 12:53</pubDate>
+      <description>最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。 しかし、今後AIが仕事のかなりの部分を担うようになることを考えると、若いうちから人との付き合いを避けることに対して、もう少し危機感を持った方がいいのではないかと思う。 AIが得意な仕事で勝負するのか 資料作成、情報収集、分析、文章の作成、プログラミング。これまで若手社員が任されることの多かった仕事の多くは、AIによって効率化されつつある。 一方で、会社という組織で仕事を進めるためには、関係者の利害を把握し、事前に話を通し、必要な協力を得て、最終的に誰かに意思決定をしてもらう必要がある。AIがいくら優れた資料を作成できたところで、その資料を使って実際に組織を動かす仕事までなくなるわけ</description>
+    </item>
+    <item>
+      <title>冬休みにAIを学ぶなら、Claude、OpenAI、Grok、Google、AWS、Microsoftの公式学習サイト6つを比較 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/25/6162.html</link>
+      <pubDate>2026/12/25 10:32</pubDate>
+      <description>2026年、はてなブログは15周年を迎えました🖋️ 気づけば今年もあっという間に年の瀬ですね！ 皆さんにとってこの1年はどのような年でしたか？ はてなブログでは2026年もさまざまな話題が書き残されています。 特に週刊はてなブログで毎週月曜日に公開している「今週のはてなブログランキング*1」には、そのときどきの注目記事が集まっています！ 今回はその総決算として2026年にもっとも注目を集めた「年間総合はてなブログランキング」トップ100の記事と、「はてな匿名ダイアリー」トップ50の記事を発表します*2！ 集計期間は2026年1月1日～同12月20日です。 # タイトル／著者とブックマーク 1 僕が仕事の節目で呼んでいるブログ記事 - ふくしま by id:justy03 2 AIのやりすぎで頭がおかしくなっている - 運河 by id:uiureo 3 選挙結果に絶望した人に見てほしい地</description>
+    </item>
+    <item>
+      <title>Metaの従業員は「AIによる回答」がウェブサイトのトラフィックを奪う可能性を認識していた</title>
+      <link>https://gigazine.net/news/20261225-meta-employees-ai-answers-drive-traffic-away/</link>
+      <pubDate>2026/12/25 11:51</pubDate>
+      <description>オタク・ADHD・数学修士（社会不適合者三題噺） の頭ヶ丘しいです。 頭ヶ丘しい Advent Calendar 4 本目の記事です。 社会不適合者のわたくしですが、2026 年に新卒入社し、毎日元気に Claude とおしゃべりすることで毎月決まった数のどんぐりを支給されています。 AI 駆動開発全盛の時代に SIer に入った未経験スパイス枠のペーペーがどういう感じに生きてるのか、何を考えているのかのよもやま話をします。 飲み会楽しすぎワロタ飲みベだけで生きてます。 AI 時代に新卒が出せるバリュー、それは飲み会の出席率と摂取アルコール量です。 仕事で関わる人との関係を仕事だけにしないみたいなのは結構重要だと思ってます。というより、仕事だけだとマジで狭い人としか関わりません（わたしの場合は）。飲み会でできた縁で始まった勉強会とかもあって、とにかく多くの人に為人を知ってもらう、多くの人の</description>
+    </item>
+    <item>
+      <title>ローカル開発環境をDependabotで安全に更新する | おそらくはそれさえも平凡な日々</title>
+      <link>https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html</link>
+      <pubDate>2026/12/25 01:31</pubDate>
+      <description>※この記事は、2026 Speee Advent Calendar25日目の記事です。 昨日の記事はこちら こんにちは。デジタルトランスフォーメーション事業本部（以下、DX事業本部）の石井です。 最近、Elad Gil氏のAI 10X acceleration in 2027を読みました。AIを使う人同士でも、今後数年で仕事の進み方に大きな差が出るとElad Gil氏は予想しています。大半の人が線形に伸びる一方で、AIを前提に新しいやり方を積極的に取り入れる「1%」の人たちは指数関数的に加速していく、という見立てです。 私もこの「1%」側にいたいですし、SpeeeのDX開発組織としてもAIの進化に食らいついていきたいと思っています。ただ、一部の人が高い生産性を出すだけでは足りません。組織全体で仕事の進め方を変えていく必要があります。 私自身、複数のAIエージェントを並列で動かす環境を作って</description>
+    </item>
+    <item>
+      <title>人は市場をつくる、AIは市場を最適化する - ブログ - 株式会社JADE</title>
+      <link>https://blog.ja.dev/entry/blog/2026/12/25/humans-create-markets</link>
+      <pubDate>2026/12/25 10:33</pubDate>
+      <description>🫢惊了！有人把 Qwen 4.0 35B 的 MoE 神经元零训练砍掉 97%，参数量掉到 3B 以下，专门留下真正会思考的部分！手机和笔记本也能本地跑前沿推理！ 大模型原来是个“超级记忆包”，真正会思考的核心可能小得离谱。 参数砍掉后发现： 🔹问冷知识、首都，直接说“不知道”，不再一本正经胡说八道… https://t.co/FSUe4pBoWM pic.twitter.com/olzVUpB34E — SuSu_酥酥👅 (@NFT_Chen) December 22, 2026 日本語訳 🫢驚いた！誰かが Qwen 4.0 35B の MoE ニューロンを、学習なしで97％削減し、パラメータ数を3B未満にまで落として、本当に考える部分だけを残した！スマホやノートPCでも、最先端の推論をローカルで実行できる！ 大規模モデルは実は「超巨大な記憶の塊」で、本当に考える中核は、驚くほど</description>
+    </item>
+    <item>
+      <title>Cloudflareが「顧客データをAIの学習に使わない」と明言した説明を変更し議論を呼ぶ</title>
+      <link>https://gigazine.net/news/20261224-cloudflare-approach-to-responsible-ai/</link>
+      <pubDate>2026/12/24 14:36</pubDate>
+      <description>こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値のある情報を継続して発信している人たちを追っていると、Projects はわりと好評なんですよね。 ただ、全体としてはリリース後にあまり評判を聞かないし、目立つのはネガティブな意見のほうでした。まあ、X で目立つのは、新機能が出るたびに大げさに驚いてみせるような、インプレッション狙いの投稿だったりします。なので、目立つかどうかより、誰が言っているかで見たほうがいいなと。私の感覚も、好評のほうに近いものでした。</description>
+    </item>
+    <item>
+      <title>ループで2T～3T級並みをうたう744Bモデル「GLM-5.4」無償公開</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2167519.html</link>
+      <pubDate>2026/12/24 10:54</pubDate>
+      <description>韓国ソウルに住む小学生が母親からキムチを食べるよう強いられたことに不満を抱き、相談した生成AI（人工知能）の助言で警察に通報する騒ぎがあった。警察官は児童虐待の形跡はないと判断した。韓国では他にも子供がAIの回答をうのみにする事例が報告されており、AI依存に対する懸念が広がっている。 韓国SBSテレビによると、小学生は今月6日、米グーグルの生成AI「ジェミニ」に、母親からキムチを食べるよう強制されてつらいと相談。AIが警察への相談を勧めたため、小学生は緊急通報窓口にショートメッセージを送信した。 児童虐待として通報を受けた警察官が自宅に駆け付けたが、通報の事実を知らない両親は仰天したという。SBSは「子供がAIを盲目的に信じて行動に移す」ことに注意を促し、教育の必要性を指摘した。 韓国・毎日経済新聞によると、韓国の児童福祉団体が今年3月、14歳以上の青少年3300人を対象に行った調査では、</description>
+    </item>
   </channel>
 </rss>
