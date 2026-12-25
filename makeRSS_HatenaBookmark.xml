@@ -287407,5 +287407,116 @@ June 6, 2026</description>
                &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/b85baa54cd261cd3e036b62aa9ab0e917711cfee/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2167%2F434%2F01.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
           </description>
     </item>
+    <item>
+      <title>Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？</title>
+      <link>https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/</link>
+      <pubDate>2026/12/25 19:00</pubDate>
+      <description>AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万8000件以上も入り込んでいたとの推計を発表しました。 Large language model use distorts the scientific record with hallucinated citations | Nature https://www.nature.com/articles/s41586-026-11457-9 Fake citations are spreading through academic research, and peer review misses nearly half of them - Haas Ne</description>
+    </item>
+    <item>
+      <title>DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox） | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/25/6165.html</link>
+      <pubDate>2026/12/25 15:01</pubDate>
+      <description>この記事は Google Cloud Japan Advent Calendar 2026 の 24 日目の記事です。昨日は Issei Nakamura さんの「Google Cloud の FDE について紹介」でした。 こんにちは、Google Cloud で Forward Deployed AI Engineer をしている Faisal Hadiputra です。 ※ 本記事の内容は個人の見解であり、所属組織を代表するものではありません。 はじめに: なぜ「自分が直した落とし穴」を隣のメンバーのエージェントがまた踏むのか コードレビューの指摘やデータ基盤固有のハマりどころといった「チームの暗黙知」は、人間どうしでも共有が難しい領域です。コーディングエージェントをチームで使うとセッションごとに文脈が切れるため、「自分がチャットで直したはずの落とし穴を、隣のメンバーのエージェントが</description>
+    </item>
+    <item>
+      <title>OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？</title>
+      <link>https://gigazine.net/news/20261225-artificial-movie-amazon-studio/</link>
+      <pubDate>2026/12/25 15:30</pubDate>
+      <description>企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。 Open-source AI backers are organizing for a Washington fight | Semafor https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight ニュースメディアのSemaforによると、AI研究者、非営利団体、テクノロジー企業が、議会にオープンソースAIについて理解を深めてもらう方法や、法案に反対する方法、そして独自の代替案を提案する方法について協議しているとのこと。AnthropicやOpenAIのような潤沢な資金を持つ最先端AI研究所</description>
+    </item>
+    <item>
+      <title>ChatGPTなどに医療の相談、反論を続けると83％で危険な回答に</title>
+      <link>https://japan.cnet.com/article/35257016/</link>
+      <pubDate>2026/12/25 16:02</pubDate>
+      <description>OpenAIが「Skydive」という機能の提供を始めた。「音声認識によってAIにPCを操作させるもの」……と言ってしまうと簡単なのだが、従来の「Computer Use」と呼ばれる同様の機能とは一線を画したものになっており、リリース当初から話題になっていた。一体どこがすごいのか。実際に使いながら解説しよう。 複雑な作業も、声による命令で楽々実行 Skydiveは、OpenAIの「ChatGPT」の中で提供される一機能だ。使うにはPC上で動作するChatGPTアプリが必要で、WindowsとMacに対応している。両OSで機能自体に大きな違いはない。 ChatGPTアプリの中からSkydiveという機能を呼び出す形態なので、使うときにはChatGPTアプリさえ起動すればいい。Skydiveに「PCを操作する権限」や「マイクの入力を読み取る権限」を与える必要があるが、設定はそのくらいだろうか。</description>
+    </item>
+    <item>
+      <title>日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化</title>
+      <link>https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/</link>
+      <pubDate>2026/12/25 15:49</pubDate>
+      <description>AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。 Behind the prompts: What agentic attackers’ own conversations reveal | Microsoft Security Blog https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/ Microsoft examined conversations, c</description>
+    </item>
+    <item>
+      <title>1億人のLINEは武器になるか　Muse台頭とLINEヤフー「Agent i」の勝機</title>
+      <link>https://www.watch.impress.co.jp/docs/topic/2167308.html</link>
+      <pubDate>2026/12/25 12:03</pubDate>
+      <description>2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp 本家のリポジトリAutumn-27/ARTEXは12月24日時点で閲覧できず、10月8日の声明は開発者のプロフィールに掲載されている(出典: 1, 3)。FBIは11月13日の文書で、コミュニティのフォーク、現地語版、保存された複製などを通じてARTEXが広がり続けているとした(出典: 15)。 piyokangoが10月20日に数えた主な15系統は12月24日時点で4系統が閲覧できず、残る11系統のフォー</description>
+    </item>
+    <item>
+      <title> 2027年デジタルマーケティングの論点 〜デジマの凋落と、顧客理解への原点回帰〜 ｜WACUL TECHNOLOGY &amp;amp; MARKETING LAB | 株式会社WACUL</title>
+      <link>https://wacul.co.jp/lab/report-dialogue/digital-marketing-issues-2027</link>
+      <pubDate>2026/12/25 08:24</pubDate>
+      <description>米ニューヨーク州のKathy Hochul知事は米国時間12月24日、大規模データセンターの無秩序な建設を防ぐための新法「The Responsible Data Center Development Act」（責任あるデータセンター開発法）に署名した。全米で最も厳しいデータセンター規制となり、開発事業者に対する州の税制優遇を廃止するほか、地域社会への資金拠出や再生可能エネルギーの利用を義務付ける。 Hochul知事は発表の中で、「大規模データセンターがニューヨーク州全体に広がり始めたとき、州民にそのツケを払わせることはないと明言した」と強調。「ビッグテックがニューヨークで事業を行いたいなら、自らの電気代を支払い、地域社会に投資し、自分たちの地元に何が建てられるかについて州民に発言権を与えなければならない」と述べた。 新法では、電力容量20MW以上のデータセンターに対し、2040年までに電</description>
+    </item>
+    <item>
+      <title>Microsoft Copilotで質の高いPower Pointスライドを作成するには - NTT WEST Engineers&amp;#39; Blog</title>
+      <link>https://engineers.ntt-west.co.jp/entry/2026/12/25/093000</link>
+      <pubDate>2026/12/25 11:55</pubDate>
+      <description>国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 LLM-jp-4.2 モデルの公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/ 大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/ 🎉 大規模言語モデル「LLM-jp-4.2」シリーズの第1弾となる8Bモデルを公開しました！ 強化学習の導入や学習データの大幅な拡充により、STEM分野の推論能力やエージェン</description>
+    </item>
+    <item>
+      <title>Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆</title>
+      <link>https://note.com/mul73/n/n08ef10fec121</link>
+      <pubDate>2026/12/25 12:41</pubDate>
+      <description>（2026年12月24日時点、各サイトの記載による） Claude Academy（Anthropic）Claude Academy Claude Academyは、日本語の表示に対応しています。 コース一覧には32本が並び、「Claude 101」「Claude Code 101」などの製品入門、AIと協働する考え方を学ぶ「AI活用力：フレームワーク&amp;amp;基礎」（4時間）、開発者向けの「Claude APIで構築する」（67レッスン、9時間）などがあります。 Anthropicは、Claude Academyを無料で利用でき、無料のClaudeアカウントでサインインすれば有料プランは不要と説明しています。 コースのクイズに合格すると修了バッジを取得でき、バッジに有効期限はありません。PDFでの保存、LinkedInへの掲載、公開の検証リンクによる共有が可能です。 Anthropicは修了バッ</description>
+    </item>
+    <item>
+      <title>防衛費急増、過去最大13兆円超　海外製AI、27年度に導入（共同通信） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/b6be0a58fea8b48ee5cabd4c70f4fc12e064c2d7</link>
+      <pubDate>2026/12/25 11:45</pubDate>
+      <description>メリークリスマス🎄 Platform Service Dev Group の村田です。 アドベントカレンダー 25 日目、大トリを担当します。 AI エージェントがよくできたコードを一晩で書いてくれる今、アジャイルソフトウェア開発宣言を読み直してみました。 DDD（ドメイン駆動設計、Domain-Driven Design）やクリーンアーキテクチャの本質である「ビジネスとの対話」が、なぜ今こそ大事になるのかを、レガシーシステムのリプレイスでよくある 2 つの場面と一緒に書きます。 はじめに 1. 2001 年の宣言を読み直す 2. 工房は一晩で変わった 3. よくできたおもちゃの誤解 4. 4 つの価値を、工房から読み直す 5. 私が書き直す宣言 6. よくある場面：AI エージェントが揃えたもの、誰も決めていないもの 6.1 「どちらに揃えるか」を誰に聞いたか 6.2 空白を空白のまま</description>
+    </item>
+    <item>
+      <title>アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261225de97284</link>
+      <pubDate>2026/12/25 11:16</pubDate>
+      <description>オランダのアムステルダム地方裁判所は12月24日（現地時間）、米MetaのAIグラスの同国内での販売を禁止する仮処分判決を下した。製品の設計とプライバシー保護措置の不十分さが大規模かつ構造的なプライバシー侵害につながると判断した。また、AIグラスで撮影・録音したオランダ在住者の個人データを、AIモデルの学習を含め、正当な法的根拠なしに処理することも禁止した。 販売禁止の対象には、Metaの自社ブランド「Meta Glasses」（日本ではMetaグラス）の他、アイウェアブランドと共同開発した「Ray-Ban Meta」「Oakley Meta」の製品も含まれる。禁止措置は即日発効し、Metaは2027年1月17日までに対応状況を書面で報告する必要がある。翌18日以降も命令に従わない場合、1日当たり10万ユーロ（約1700万円）、上限1000万ユーロの履行強制金が科される。 今回の判決は、オ</description>
+    </item>
+    <item>
+      <title>中国、米のAI半導体規制強化法案に反発「両国関係を著しく損なう」</title>
+      <link>https://www.afpbb.com/articles/-/3669019</link>
+      <pubDate>2026/12/24 17:54</pubDate>
+      <description>こんにちは、CTOの大垣です。 これは エムスリー Advent Calendar 2026 の24日目の記事です。前日は山崎さんの、pmconf 2027は必要か？大ファンが語るpmconfへの愛：pmconf 2026 東京参加振り返りでした。 &amp;quot;気づきのセンサー&amp;quot;とか、PdMのみんなのスライドはキラーワードを作るのが面白いなと思います。 皆さん、RSAの秘密鍵って作ったことありますよね。 あの中には大きな素数が2つ入っていて、それを掛け算したものが公開鍵の一部になっている、素因数分解の難しさを使った暗号というのはご存知の方も多いと思います。 ところでその素数、本当に素数ですか？ 「いやいや、opensslが作ってくれたんだから素数でしょ」と思いますよね。 でも実は、opensslは「これは素数です」と証明してくれているわけではないんです。確率的な検査を何回か通った、&amp;quot;たぶん素数&amp;quot;を入</description>
+    </item>
+    <item>
+      <title>Codexでゲームを作れる携帯ゲーム機「ModRetro Chromatic: Codex Edition」を購入してみた！</title>
+      <link>https://ai.watch.impress.co.jp/docs/review/2167658.html</link>
+      <pubDate>2026/12/24 17:38</pubDate>
+      <description>AIに買い物を任せる時代がそこまで来ている AIが買い物をする未来に向けた技術の進展 AIエージェントがユーザーの希望に応じて商品を探索・比較し、購入までを支援する「エージェンティックコマース（Agentic Commerce）」という新しい購買の形が注目されています。 Meta社が2026年10月に日本でリリースをした「Muse」の登場によりさらにこの注目は高まっており、今後AIが購買プロセスに関わる場面が広がる可能性を見据え、ECサイトや決済システムにおいても、新たな技術への対応が検討されています。 今回は、エージェンティックコマースを実現する技術について、実装を通じてご紹介します。 注意 本記事の内容はfincode byGMOを用いた決済機能・エージェンティックコマースの実装の一例の紹介のみを目的としたものであり、実サービスにおける動作の保証、セキュリティの品質に関する保証や法的な</description>
+    </item>
+    <item>
+      <title>ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か</title>
+      <link>https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/</link>
+      <pubDate>2026/12/24 19:19</pubDate>
+      <description>こんにちは、SOMPO Digital Labの穴原です。SOMPOグループ内の損保ジャパンでは変革プロジェクト（SJ-R）を進めています。私はその中核的な取り組みである保険金サービス部門の変革で大規模開発の仕様策定とQAを担当しています。 私たちのチームでは実装するエンジニアのほとんどが仕様書も書いています。テストケースを作るエンジニアも増えてきました。この記事ではそうなるまでの経緯と変わったこと、そのうえで明らかになった課題を書きます。 説明責任と生産性の両方が求められる 私たちが開発しているのはSJ-Rの中核を担う基幹的なシステムです。損保ジャパン内での重要性と注目度が高く、連携対象も多いので野放図な開発はできません。どう動くのかを説明でき、きちんと作っていることも示せる。そうした説明責任を果たせる開発プロセスが求められます。 一方で私たちはSOMPOグループが目指す内製開発を体現す</description>
+    </item>
+    <item>
+      <title>開発以外でバリューを出す - Qiita</title>
+      <link>https://qiita.com/hikarunwwwwwwwwwwwwwwww/items/45b3ebffb97b6cfc0f46</link>
+      <pubDate>2026/12/24 00:47</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/21e476366e4f514fb773962d9fe1b8c6a77a6aaa/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2167%2F519%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>話し言葉で学んだ TTS は、書き言葉を読み間違える</title>
+      <link>https://pub.sakana.ai/j-tts/</link>
+      <pubDate>2026/12/24 11:34</pubDate>
+      <description>こんにちは、デジタルアーキテクチャ事業部の伊藤です。 先日、AI-DLC（AWSが公開している、AIエージェントに開発を進めさせる手順のルール集）というツールを使い、中身をまったく知らない既存のアプリケーションに機能を足してもらいました。Excelをアップロードして明細を登録する機能です。フロントエンドからバックエンドまで3時間ほどでできあがり、感動しました！ ただ、できたものの品質がよいかを私は判断できません。人がコードを全部読んでいては3時間で作れた速さが活きません。そこで何をチェックすればよいかとどこまでを機械でチェックできるかを調べてみました。 何をチェックすればよい？ 既存ツールでどこまでチェックできる？ 残りは自作でどこまでチェックできる？ それでも残るものは？ チェックリストはGitHubで開発するアプリケーションの品質に絞りました。 2026年11月22日時点の情報をもとに</description>
+    </item>
+    <item>
+      <title>Aitria、アポロ8号のコードをAI解析しPythonへ再構成</title>
+      <link>https://ai.watch.impress.co.jp/docs/news/2167692.html</link>
+      <pubDate>2026/12/24 14:31</pubDate>
+      <description>GIFアニメの画質を維持しながらファイルサイズを削減できるというGIFエンコーダー「Supergif」が公開されました。既存のGIF規格との互換性を維持したまま圧縮効率を高められるとのことで、実際にSupergifとFFmpegで同じ動画を変換し、ファイルサイズや画質、変換時間を比較してみました。 GitHub - jordanful/supergif: A GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989. · GitHub https://github.com/jordanful/supergif Supergifはプログラミング言語のRustを使ってゼロから開発されたGIFエンコーダーです。1989</description>
+    </item>
+    <item>
+      <title>細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……</title>
+      <link>https://www.itmedia.co.jp/business/articles/2612/24/news013.html</link>
+      <pubDate>2026/12/24 07:19</pubDate>
+      <description>研究を始めた当初、老化を逆転させる技術が実現するのは子どもたちの世代になると考えていたという。「少なくとも私が生きている間には実現しないと思っていた。今は人工知能（AI）の助けもあり、私の予測より40年も先を進んでいる」と振り返った。 細胞の「若返り」、どこまで確かめられたのか シンクレア氏らは2023年、複数の化合物を組み合わせ、培養したヒトの細胞で老化の兆候を逆転させる実験の結果を学術誌「Aging」に論文として発表した。老化した細胞に6通りの組み合わせを試したところ、いずれも遺伝子の働き方から推定した細胞の年齢が下がったという。 シンクレア氏は講演で、遺伝子治療ではすでにヒトでの試験が始まっているとも述べた。網膜の神経細胞の働きを取り戻すことを目指す遺伝子治療がその一例だ。 同氏が共同創業した米Life Biosciencesは10月、開放隅角緑内障の患者3人の目に遺伝子治療薬「ER</description>
+    </item>
   </channel>
 </rss>
