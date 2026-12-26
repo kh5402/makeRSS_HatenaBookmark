@@ -287713,5 +287713,53 @@ June 6, 2026</description>
       <pubDate>2026/12/24 10:54</pubDate>
       <description>韓国ソウルに住む小学生が母親からキムチを食べるよう強いられたことに不満を抱き、相談した生成AI（人工知能）の助言で警察に通報する騒ぎがあった。警察官は児童虐待の形跡はないと判断した。韓国では他にも子供がAIの回答をうのみにする事例が報告されており、AI依存に対する懸念が広がっている。 韓国SBSテレビによると、小学生は今月6日、米グーグルの生成AI「ジェミニ」に、母親からキムチを食べるよう強制されてつらいと相談。AIが警察への相談を勧めたため、小学生は緊急通報窓口にショートメッセージを送信した。 児童虐待として通報を受けた警察官が自宅に駆け付けたが、通報の事実を知らない両親は仰天したという。SBSは「子供がAIを盲目的に信じて行動に移す」ことに注意を促し、教育の必要性を指摘した。 韓国・毎日経済新聞によると、韓国の児童福祉団体が今年3月、14歳以上の青少年3300人を対象に行った調査では、</description>
     </item>
+    <item>
+      <title>AIの日本語は、単語より文の組み立てから直す。yomiyasu作者が語る推敲の設計 - Findy Media</title>
+      <link>https://findy-code.io/media/articles/chotto-wakaru-ainihongo</link>
+      <pubDate>2026/12/25 12:00</pubDate>
+      <description>どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世界では、AIが次のAIを改良する「再帰的自己改善(RSI)」が始まっています。2027年は、同じことが企業でも始まる年になると予測しています。仕事をするのも、仕事のやり方を改善するのもAIになる。そんな会社が現れ始めます。 そう考える根拠が、次の8つの予測です。 モデルの自己進化が加速: AIがAIを改良するサイクルがさらに加速する。 エージェントスウォーム</description>
+    </item>
+    <item>
+      <title>デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</title>
+      <link>https://zenn.dev/gixo/articles/ai-digital-design-system</link>
+      <pubDate>2026/12/26 02:30</pubDate>
+      <description>TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Flare-On Challenge ってなんぞ?? Flare-On Challenge 13 Writeup 1. FLAreCAPTCHA 2. The Ghost Stream 3. FlareOn13.doc 4. ToxicMiner 5. CatThief 6. ThreatInvaders 7. FlareCalc 8. crux 9. NeonOutRun Slop を Writeup って書いて転記して恥ずかしくないのか? そもそもマルウェア解析の仕事ってそんなに</description>
+    </item>
+    <item>
+      <title>神はChatGPT Plusユーザーだった</title>
+      <link>https://anond.hatelabo.jp/20261225184750</link>
+      <pubDate>2026/12/25 19:04</pubDate>
+      <description>中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。 GitHub - Tencent-Hunyuan/Hy4.1-flash · GitHub https://github.com/Tencent-Hunyuan/Hy4.1-flash ⚡⚡⚡️Hy4.1 flash is here, a major upgrade over Hy4 flash! 👉Everyday productivity: Stronger at editing slides, working with documents, and handling spreadsheets. 🎦Frontend generation:​ Builds better frontends from a single prompt, especially SV</description>
+    </item>
+    <item>
+      <title>Exner 日本語入力</title>
+      <link>https://exner.jp/</link>
+      <pubDate>2026/12/25 11:43</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/bbda4220f1ca4d7ba2d31780beac7a14167cb144/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2160%2F251%2Fsolidworks21.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>「AIは人間ではなく製品、結婚も禁止」とする法案、テキサス州で提出</title>
+      <link>https://japan.cnet.com/article/35257005/</link>
+      <pubDate>2026/12/25 13:13</pubDate>
+      <description>政治に関して誤った思い込みを持つ人々にAIチャットボットと5分間会話してもらったところ、参加者の約3割が考えを改めたという研究結果が科学誌のPNAS Nexusに掲載されました。さらに、AIとの会話であることを明かすよりも人間の専門家と会話していると思わせた方が説得の効果が高まることも判明しています。 Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs | PNAS Nexus | Oxford Academic https://academic.oup.com/pnasnexus/article/5/12/pgag399/9261422 Just 5 minutes with AI changed nearly 1 in</description>
+    </item>
+    <item>
+      <title>OpenAI、新プログラム「OpenAI Voyager」の第1弾としてAIモデル「GPT-Ada」の企業向け限定プレビューを発表 ——Rust製のJavaScriptエンジン「jillclimb」を2日間で試作 | gihyo.jp</title>
+      <link>https://gihyo.jp/article/2026/12/gpt-ada-with-openai-voyager</link>
+      <pubDate>2026/12/23 17:26</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/9429a13016c1ae5e53a3f7045da9267eaef6814d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2167%2F308%2Fly01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>美しい鰭はどこまで美しい鰭か</title>
+      <link>https://anond.hatelabo.jp/20261225154040</link>
+      <pubDate>2026/12/25 15:42</pubDate>
+      <description>2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp 本家のリポジトリAutumn-27/ARTEXは12月24日時点で閲覧できず、10月8日の声明は開発者のプロフィールに掲載されている(出典: 1, 3)。FBIは11月13日の文書で、コミュニティのフォーク、現地語版、保存された複製などを通じてARTEXが広がり続けているとした(出典: 15)。 piyokangoが10月20日に数えた主な15系統は12月24日時点で4系統が閲覧できず、残る11系統のフォー</description>
+    </item>
   </channel>
 </rss>
