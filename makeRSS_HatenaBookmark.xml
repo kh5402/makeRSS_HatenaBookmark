@@ -287911,5 +287911,56 @@ June 6, 2026</description>
       <pubDate>2026/12/25 10:29</pubDate>
       <description>OpenAIが2026年11月に公開したAI研究の加速に関するブログを12月23日に更新し、モデル性能の総合指標であるOpenAI ECIにおいて、年間のスコア上昇値が2025年には約9ポイントだったのに対し、2026年には22ポイントと大きく上昇していることを報告しました。 Research acceleration: The jagged frontier | OpenAI https://openai.com/index/research-acceleration-jagged-frontier/ We&amp;#39;re sharing an update to our November blog post on research acceleration at OpenAI. Most notably, we share an update to OpenAI ECI that include</description>
     </item>
+    <item>
+      <title>さよならローカルCLI、Claude Projectsへようこそ</title>
+      <link>https://zenn.dev/karamage/articles/0ef44d8437e7b7</link>
+      <pubDate>2026/12/26 19:29</pubDate>
+      <description>はじめに 社内文書をLLMに答えさせる仕組みとして、RAGはすっかり定番になりました。一方で、実際に作ってみると「文書には書いてあるのに答えられない」という場面に出会います。特に、複数の文書にまたがる質問や、帳票・申請書を対象にした質問でよく起こります。 この記事では、その原因を整理したうえで、対策の一つであるナレッジグラフと、その設計図にあたるオントロジーを解説します。前半が概念の解説、後半がハンズオンです。 おさらい：ベクトル検索型RAGの仕組み RAG（Retrieval-Augmented Generation、検索拡張生成）は、質問に関係する情報を先に検索し、その結果をLLMに渡して回答させる手法です。LLMが学習していない社内文書などについても、根拠に基づいた回答をさせやすくなります。 検索の部分にベクトル検索を使う構成が、広く使われています。 用語を順に見ていきます。 チャン</description>
+    </item>
+    <item>
+      <title>「ブラありとブラなし」生成AIに「おっぱいの物理演算したい」と質問したら「実測」を求められたので、本格的に解析した人の投稿が興味深い</title>
+      <link>https://togetter.com/li/2789920</link>
+      <pubDate>2026/12/26 16:19</pubDate>
+      <description>※2026年12月25日調査。p150aはメーカー直販価格1,399米ドルを1ドル約161.82円で換算（送料・輸入消費税等を除く）。RTX 5090およびR9700は国内販売店の新品販売価格例、V100は国内中古成約・販売例。V100はNVLinkに対応するSXM2版ではなくPCIe版。消費電力は公称値。 価格の出典：Tenstorrent公式直販、ドスパラ、Yahoo!フリマ、メルカリShops、日本銀行。 (tenstorrent.com) 仕様の出典：各社公式仕様。 (docs.tenstorrent.com) 例えば、RTX 5090を1枚購入するよりも安い金額で、p150aを4枚とそれらを接続する800G DACケーブル4本を購入し、合計128GBのVRAMと、カード間の高速な直接通信を備えた推論環境を構築することができます。 コストに比して大容量なVRAM容量と、800G D</description>
+    </item>
+    <item>
+      <title>ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title>
+      <link>https://forbesjapan.com/articles/detail/109990</link>
+      <pubDate>2026/12/26 16:39</pubDate>
+      <description>※この記事は、KNOWLEDGE WORK Advent Calendar の 12/25 分の記事になります。 mayah です。ナレッジワークでは CTO をしています。直近はプロダクト全体のセキュリティ対策ばかりしています。 さて、この 1、2 年で、ソフトウェアエンジニアの仕事の進め方は大きく変わり、コードの多くは AI が書くようになりました。1、2 年前はなかなか信頼できなかった AI 生成のコードもかなりの部分は信頼できるようになり、もうコードを読んでないという人も多いと思います。AI なしで仕事をしていた頃に戻りたいという人はもうあまりいないでしょう。 しかしこれは、これまでソフトウェアエンジニアの仕事の大きな割合を占めていたコードを書くという仕事の価値が大きく失われたということでもあります。この先のソフトウェアエンジニアの仕事がどうなるかについては私の周りでも不安の声が聞</description>
+    </item>
+    <item>
+      <title>GitHub - GoogleCloudPlatform/knowledge-compiler: Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.</title>
+      <link>https://github.com/GoogleCloudPlatform/knowledge-compiler</link>
+      <pubDate>2026/12/26 14:35</pubDate>
+      <description>AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」</description>
+    </item>
+    <item>
+      <title>16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える</title>
+      <link>https://gori.me/macbookair/174212</link>
+      <pubDate>2026/12/26 11:14</pubDate>
+      <description>写真を扱うための「机」がなくなってしまった Googleフォトというのは、実に有り難いサービスである。ところが、そこにある写真を使って何か仕事をしようとすると、これが意外なほど使いにくいことがある。 Googleフォトの写真一覧から、写真を直接ドラッグ＆ドロップしてXに投稿したい。noteの原稿に貼り込みたい。そんなことが、すんなりとはできない。拡大表示して画像をコピーしてXでペースすればできるが、ちょっと手間である。 仕事に関係する写真をひとまとめにしておこうと思っても、アルバムという大げさな機能を使うことになる。かといって、ローカルのパソコン上にわざわざダウンロードして写真を扱うことが、それほど便利かというとそうでもない。 大変にお世話になっているので文句を言う筋合いではない気もするが、なんとなく「なぜこうなっている？」と思えてしまうことがある。 随分前、雑誌の編集をしていた頃はどうや</description>
+    </item>
+    <item>
+      <title>OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに</title>
+      <link>https://gigazine.net/news/20261225-openai-eci/</link>
+      <pubDate>2026/12/25 19:00</pubDate>
+      <description>TL;DR マルウェアアナリストの仕事はフォレンジックをすることではなくAIが安心してフォレンジックできるような環境を作ることになった ハーネスとか頑張って組み立てなくてもお金積んでモデルの力で殴るだけでリバースエンジニアリングは十分できるし、サービス契約することや人件費考えると全然安い TL;DR はじめに Flare-On Challenge ってなんぞ?? Flare-On Challenge 13 Writeup 1. FLAreCAPTCHA 2. The Ghost Stream 3. FlareOn13.doc 4. ToxicMiner 5. CatThief 6. ThreatInvaders 7. FlareCalc 8. crux 9. NeonOutRun Slop を Writeup って書いて転記して恥ずかしくないのか? そもそもマルウェア解析の仕事ってそんなに</description>
+    </item>
+    <item>
+      <title>「全部やる」を体現する技術 - そーだいなるらくがき帳</title>
+      <link>https://soudai.hatenablog.com/entry/2026/12/25/012954</link>
+      <pubDate>2026/12/25 10:43</pubDate>
+      <description>最新の研究では神が天地創造に6日間を要したのはプランがChatGPT Plusであり頻繁に5時間上限に引っかかっていたからで、7日目には週の上限に達しており作業が出来なかっただけであるとする説が最も有力です。 この説に従えば、創世記の記述にある数々の謎が合理的に説明できる。 第一日「光あれ」：まず動作確認を兼ねて最小構成で実装。 第二日「天と水を分ける」：インフラストラクチャーの構築。 第三日「陸地と植物」：基本的な環境の実装。 第四日「太陽と月」：光源の実装漏れに気づき、遡及的に修正。 第五日「魚と鳥」：生命生成機能の実装。 第六日「動物と人間」：週間利用上限が迫る中、残タスクを一括処理。十分なテストを行わず本番環境にデプロイ。 第七日「安息日」：週間利用上限に到達。 また、人間が神に似せて造られたにもかかわらず数々の欠陥を抱えているのは、利用上限が迫ったため推論モデルからInstant</description>
+    </item>
+    <item>
+      <title>業務が固まる前から、エージェントを育てる - Nealle Developer&amp;#39;s Blog</title>
+      <link>https://nealle-dev.hatenablog.com/entry/2026/12/25/121011</link>
+      <pubDate>2026/12/25 12:13</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/13523bfbbaa4596c05156cbad79126b0f6a22ad2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2167%2F709%2F001.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
   </channel>
 </rss>
