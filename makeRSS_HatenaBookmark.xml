@@ -287869,5 +287869,47 @@ June 6, 2026</description>
       <pubDate>2026/12/24 18:26</pubDate>
       <description>JADE伊東です。 アドベントカレンダー最終日です。 2026年が幕を閉じつつありますが、本年も多くのお客様、イベントに参加してくださった皆様、JADEニュースレター読者の皆様、ここに挙げることができないたくさんの皆様に支えられて何とか走り切ることができました。 JADEメンバーもさらに増え役員含めて30名体制です。その多くのメンバーが思いを込めた記事を書いてくれていますので、ぜひお時間を見つけて、読んでいただけると幸いです。 JADE Advent Calendar 2026 - Adventar 社員の皆の記事により多くの時間を割いてもらうために、私からの発信はシンプルなものにしますね。 2026年の振り返りはみんなが沢山してくれたので、前を向く話として2027年に向けての私の想いをつづりたいと思います。 「人は市場をつくる、AIは市場を最適化する」 たまに読み返したくなる本があります</description>
     </item>
+    <item>
+      <title>さくらのAI Engineで学ぶナレッジグラフとオントロジー</title>
+      <link>https://zenn.dev/sakura_internet/articles/40f1f3884c0d59</link>
+      <pubDate>2026/12/26 15:32</pubDate>
+      <description>るー @ru__ru__ru__ru 夜、雑にOpus5.6に「おっぱいの物理演算したいからFEMするよ」って投げてたら、雑な解析してくれてた。クオリティ足りないよ！ ​それは良いんだけど、アウトプット読んでたら 「歩きのずれ：胸を1000cm³まで大きくしても2.8cmで、実測に届きません。」 だって。 ​ちょっ！待って！ 『実測』だと…… pic.x.com/nucswpYTXK 2026-12-25 07:12:47 るー @ru__ru__ru__ru おっぱい物理　FEM解析その1 「モデル化について」 ​「乳房を胸郭から独立した可動質量としてモデル化し、質量・弾性係数・減衰係数・衣服による拘束条件を設定することで、身体の加速度に応じた自然な揺動と、それに伴う全身重心の変位を再現できます」 ​この仕組みを実現するための第一歩として、まずは詳細解析で力学的な挙動を検証していきます。</description>
+    </item>
+    <item>
+      <title>Googleフォトは使いにくい──ありがたいけどね。</title>
+      <link>https://ascii.jp/elem/000/004/464/4464599/</link>
+      <pubDate>2026/12/26 09:25</pubDate>
+      <description>https://gadgets.muse.ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。 ESP32搭載ボードやRaspberry Piなどの既存ハードウェアを利用し、Museと接続できるAIデバイスを製作するためのSDKとファームウェアが提供されています。 ディスプレイ、マイク、スピーカー、ボタン、センサーなどを組み合わせ、用途に合わせたAIインターフェースを開発できます。 公式サイトでは、M5StackやWaveshare、Seeed Studioの開発ボードを使用した製作例も紹介されています。 2026年10月に公開されたプロジェクトで、ソースコードはGitHubから入手できます。 Muse Gadgets｜公式サイト ESP32やRaspberry PiをMuseに接続 Muse</description>
+    </item>
+    <item>
+      <title>2026年に買ってよかったものをたくさん紹介 - 941::blog</title>
+      <link>https://blog.kushii.net/archives/2026/12/26/143404</link>
+      <pubDate>2026/12/26 14:37</pubDate>
+      <description>Experimental project. Not officially supported by OpenAI. This is a proof of concept, with no stability guarantees or support commitment. Build a voice assistant with the OpenAI Live API on supported ESP32 boards. The project has two parts. Core SDK: a portable C protocol library and an ESP-IDF WebRTC/Opus adapter. Device examples: a native Live Voice app for the Waveshare ESP32-S3-Touch-AMOLED-1.</description>
+    </item>
+    <item>
+      <title>AI機能は未搭載の無料・オープンソースのペイントソフト「Ink Studio」、ver2.3.0がリリース。macOSにベータ対応｜ゲームメーカーズ</title>
+      <link>https://gamemakers.jp/article/2026_12_25_155492/</link>
+      <pubDate>2026/12/26 09:24</pubDate>
+      <description>令和X年度、ひとりの理論派が教科書を置いた。その男が率いる調査隊の目的はただ一つ。既存の仕様書では説明できない未知のシステム、現行システムの全容を解明することである。調査隊の帰任は、現在まで確認されていない。引き継ぎ資料も、見つかっていない。本映像は、庁舎の共有フォルダの奥深く、「最終版_修正_v3」と名付けられたフォルダから発見された番組主題歌である。――現行システムは君の想像を超える。本家：https://www.nicovideo.jp/watch/sm47193345</description>
+    </item>
+    <item>
+      <title>Antimemetics（反AI言説は反ミームか）｜roncele</title>
+      <link>https://note.com/roncele/n/na4704c55280a</link>
+      <pubDate>2026/12/26 00:04</pubDate>
+      <description>ローマ（CNN） ローマ教皇レオ14世は25日、クリスマスのメッセージで、テクノロジーの進歩や国際法の軽視に対して世界が「目を覚ます」必要があると訴え、人工知能（AI）のリスクや権力の乱用に警鐘を鳴らした。 レオ14世はサンピエトロ大聖堂のバルコニーから読み上げたクリスマス恒例のメッセージ「ウルビ・エト・オルビ（ローマと全世界へ）」で、「私たちが生きる時代は目覚ましい技術の進歩を遂げる一方、あまりに多くの矛盾を抱えている。私たちの良心の目覚めが求められている」と訴え、「善意あるすべての人、平和のために尽力する人、『力の法』ではなく『法の力』を信じる人に感謝する」と表明した。 教皇は今年、AIに関する教えを記した文書「偉大なる人間性」を発表。AIの「武装解除」に向けた国際協力や、戦争におけるAIの利用に「最も厳格な倫理的制約」を課す必要性を強調した。 25日のクリスマスメッセージでは、世界各</description>
+    </item>
+    <item>
+      <title>Self-evolving Company - 企業の再帰的自己改善｜福島良典 | LayerX</title>
+      <link>https://note.com/fukkyy/n/n23f67018410f</link>
+      <pubDate>2026/12/26 08:22</pubDate>
+      <description>こんにちは。豆腐14期 情報科のぼいど（@k1h_tech）です。 豆腐アドカレ2026老害板 24日目の記事です。すばる君からご指名があったので書きました。 ちなみに、この記事の枠を取ったのも自分ではありません。12月20日に蔵王温泉を歩いていたとき、普段使っているAIに「アドカレ空いてるとこ入れといて、カレンダーにも入れといて」と投げたら、12月24日に「何か書きます（仮）」で登録されていました。せっかくなので、そのAIと暮らし始めて2ヶ月くらい経った話を書きます。 「むぎ」って何？ 10月末から Muse というパーソナルAIエージェントのアプリを使い始めて、名前は「むぎ」にしました。 普通のチャットAIは質問に答えて終わりですが、Museはクラウド上に専用のブラウザや作業環境を持っています。Googleカレンダー、Gmail、マネーフォワード ME、Discordなどを繋いでおくと</description>
+    </item>
+    <item>
+      <title>なぜ「Muse」にハマるのか　ChatGPTに飽きた人も使い続ける3つの理由 (1/6)</title>
+      <link>https://ascii.jp/elem/000/004/461/4461974/</link>
+      <pubDate>2026/12/25 10:29</pubDate>
+      <description>OpenAIが2026年11月に公開したAI研究の加速に関するブログを12月23日に更新し、モデル性能の総合指標であるOpenAI ECIにおいて、年間のスコア上昇値が2025年には約9ポイントだったのに対し、2026年には22ポイントと大きく上昇していることを報告しました。 Research acceleration: The jagged frontier | OpenAI https://openai.com/index/research-acceleration-jagged-frontier/ We&amp;#39;re sharing an update to our November blog post on research acceleration at OpenAI. Most notably, we share an update to OpenAI ECI that include</description>
+    </item>
   </channel>
 </rss>
