@@ -287761,5 +287761,113 @@ June 6, 2026</description>
       <pubDate>2026/12/25 15:42</pubDate>
       <description>2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp 本家のリポジトリAutumn-27/ARTEXは12月24日時点で閲覧できず、10月8日の声明は開発者のプロフィールに掲載されている(出典: 1, 3)。FBIは11月13日の文書で、コミュニティのフォーク、現地語版、保存された複製などを通じてARTEXが広がり続けているとした(出典: 15)。 piyokangoが10月20日に数えた主な15系統は12月24日時点で4系統が閲覧できず、残る11系統のフォー</description>
     </item>
+    <item>
+      <title>Tenstorrent p150a向け・超高速推論エンジン「RapidTT」公開のご案内</title>
+      <link>https://drednauts.com/news/rapidtt.html</link>
+      <pubDate>2026/12/26 16:44</pubDate>
+      <description>あなたはLinkedInの専門家やキャリアコーチが勧めることを文字通りすべて実践してきた。 人工知能（AI）の応用スキルを習得し、仕事でChatGPTやClaudeを使いこなせるようになった。自分が眠っている間も働いてくれるAIエージェントのチームを管理する方法を知っている。自分の職務に関連するAIの認定資格も取得した。さらには従来のやり方を根本から見直し、業務プロセスを再設計した。以前は3営業日かかっていた仕事を、3時間で完了できるようにしたのだ。では、次は何をすればよいのか。 マイクロソフト共同創業者で慈善家のビル・ゲイツは12月4日、次期米連邦議会に宛てた公開書簡の中で厳しい警告を発した。「多くの仕事がなくなり、永久に失われるものもある」 ゲイツの悲観的な予測は世界経済フォーラム（WEF）の『雇用の未来レポート2027』の内容と一致する。同レポートでは以下のことが明らかになった。 ・</description>
+    </item>
+    <item>
+      <title>AI 時代のソフトウェアエンジニアの生き方と学び方</title>
+      <link>https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2</link>
+      <pubDate>2026/12/25 23:47</pubDate>
+      <description>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert</description>
+    </item>
+    <item>
+      <title>AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」</title>
+      <link>https://togetter.com/li/2789917</link>
+      <pubDate>2026/12/26 16:19</pubDate>
+      <description>写真を扱うための「机」がなくなってしまった Googleフォトというのは、実に有り難いサービスである。ところが、そこにある写真を使って何か仕事をしようとすると、これが意外なほど使いにくいことがある。 Googleフォトの写真一覧から、写真を直接ドラッグ＆ドロップしてXに投稿したい。noteの原稿に貼り込みたい。そんなことが、すんなりとはできない。拡大表示して画像をコピーしてXでペースすればできるが、ちょっと手間である。 仕事に関係する写真をひとまとめにしておこうと思っても、アルバムという大げさな機能を使うことになる。かといって、ローカルのパソコン上にわざわざダウンロードして写真を扱うことが、それほど便利かというとそうでもない。 大変にお世話になっているので文句を言う筋合いではない気もするが、なんとなく「なぜこうなっている？」と思えてしまうことがある。 随分前、雑誌の編集をしていた頃はどうや</description>
+    </item>
+    <item>
+      <title>Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG</title>
+      <link>https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai</link>
+      <pubDate>2026/12/26 12:39</pubDate>
+      <description>今年はそんなに買ってないんじゃないかと思いながらAmazonの購入履歴とかを見てたら、わりとあったので紹介。 去年の分を見返したら沢山ブックマークが付いていたけど、Amazonアフィリエイトとはてブの表示はやめたのでコメントは読めません。 生活家電・雑貨 ガジェット関連 パソコン・タブレット関連 エンタメ その他 欲しいもの 生活家電・雑貨 電子レンジでゆでたまごを作るやつ。3個のを持っていたけど4人家族なので買い増しした。 曙産業 レンジでらくチン！ゆでたまご にわとり型 4個用 RE-1507 Amazon アラジンのトースター、7年前に購入して調子が悪くなったので同じものを購入。約5,000円の値上がりで物価上昇を感じる。 アラジン グラファイトトースター 2枚焼き グリーン AET-GS13D(G) Amazon 夏の寝室用除湿機。音はうるさいけど慣れる。湿度も調整できるエアコンに</description>
+    </item>
+    <item>
+      <title>GitHub - openai/openai-live-esp32: Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.</title>
+      <link>https://github.com/openai/openai-live-esp32</link>
+      <pubDate>2026/12/26 07:42</pubDate>
+      <description>無料・オープンソースのペイントツール「Ink Studio」、バージョン2.3.0にアップデート AI機能は未搭載。日本語・英語・スペイン語をサポートしている Windows、Linuxに対応し、このたびmacOS版がベータ提供を開始。11種の新規フィルターなども追加 2026年12月23日（現地時間）、イラストや2Dアニメーション制作に対応するオープンソースのペイントツール「Ink Studio」のバージョン2.3.0がリリースされました。 公式サイトやGitHubのリリースページにて無料で提供されており、商用利用も可能。ソースコードはGPL-3.0ライセンスのもと、GitHubで公開されています。 「Ink Studio」は、AI機能を搭載していないデスクトップ向けペイントツール。ローカルで動作し、利用の際にアカウント登録などは不要です。 青と黄を混ぜると緑になるといった現実の絵の具に</description>
+    </item>
+    <item>
+      <title>[AI]現行システム調査隊 ～仕様書を超えた謎のシステム～</title>
+      <link>https://www.nicovideo.jp/watch/sm47211674</link>
+      <pubDate>2026/12/26 02:45</pubDate>
+      <description>ソフトウェアファクトリーというハイプ 今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出さなくなるための決定論的な仕組みと検証ループの話を私はしたかったんだ、と言いたいらしい。 poteto氏の話は一理あるが、それでも全自動でいい感じのプロダクトが完成する夢の話をしたいよね、という文脈でダークファクトリーという言葉が誕生したようです。 ダークとは、無人のため照明を消しても問題ない工場、という意味があるそうです。 この記事ではダークファクトリーにつ</description>
+    </item>
+    <item>
+      <title>韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表</title>
+      <link>https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/</link>
+      <pubDate>2026/12/26 09:03</pubDate>
+      <description>その技術・ドメインの真の魅力と奥深さを探求する連載シリーズ「私は〇〇チョットワカル」。今回は「AIの日本語」をテーマに、AIが書いた文章を読みやすく、かつ意味を変えずに直すための考え方と仕組みを掘り下げていきます。 解説するのは、大賀愛一郎（@oga_aiichiro）さん。株式会社ALGO ARTISでソフトウェアエンジニアとして働きながら、AIが書いた日本語を推敲するエージェントスキル「yomiyasu（よみやす）」を開発・公開しています。英文の精読が好きだった経験を出発点に、単語の言い換えではなく「誰が何をどうしたか」という文の組み立てから直す設計や、意味の変化を見つける検査の仕組み、読みやすさを人の目で確かめる方法などを紹介いただきました。 自己紹介はじめまして、大賀愛一郎です。 株式会社 ALGO ARTISでソフトウェアエンジニアとして働きながら、AIが書いた日本語を推敲するエ</description>
+    </item>
+    <item>
+      <title>ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え</title>
+      <link>https://www.cnn.co.jp/world/35257046.html</link>
+      <pubDate>2026/12/26 09:38</pubDate>
+      <description>どうも、すべての経済活動を、デジタル化したい福島です。 年末恒例になりました、未来予測+来年の意気込みシリーズです。2021年末は「SaaS+Fintech」、2022年末は「コンパウンドスタートアップ」、2023年末は「AX(AI Transformation)」、2024年末は「AI Agent(AIエージェント)」、2025年末は「Ambient Agent」でした。 今年のキーワードは「企業の再帰的自己改善」です。 いまAIの世界では、AIが次のAIを改良する「再帰的自己改善(RSI)」が始まっています。2027年は、同じことが企業でも始まる年になると予測しています。仕事をするのも、仕事のやり方を改善するのもAIになる。そんな会社が現れ始めます。 そう考える根拠が、次の8つの予測です。 モデルの自己進化が加速: AIがAIを改良するサイクルがさらに加速する。 エージェントスウォーム</description>
+    </item>
+    <item>
+      <title>【GitHub Copilot】GitHubでここまでできる！HTML機能を活用して、人が見やすい開発フローを生み出そう - APC 技術ブログ</title>
+      <link>https://techblog.ap-com.co.jp/entry/2026/12/25/175147</link>
+      <pubDate>2026/12/25 22:00</pubDate>
+      <description>デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 はじめに 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは、正解があるようで実は双方とも分かっていないような気がします。結果として、実物を見ては感覚的な指示を返す、というやり取りが続き、手戻りが重なっていくように思います。 最近では色の案を出すだけなら、AI に頼めばそれらしい画面がすぐ出てきます。ただ、AI が作る画面は紫に寄りがちだとよく言われます。 Tailw</description>
+    </item>
+    <item>
+      <title>Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方</title>
+      <link>https://zenn.dev/gemcook/articles/claude-projects-intro</link>
+      <pubDate>2026/12/25 17:35</pubDate>
+      <description>Metaが10月23日に日本でのサービスを開始したパーソナルAIエージェント「Muse」は大きな支持を集め、12月20日の時点で、App StoreとGoogle Playの無料アプリランキングでそろって1位に入っている。ひと足先に9月から提供が始まった北米でも約6週間で1000万人以上が使い始めたと発表されている。 筆者のまわりでもITオタクはもちろんのこと、「自分には関係ない」とこれまでAIを遠ざけてきたような人たちがこぞってMuseを使い始めており、ChatGPTが話題になったころとは明らかに様子が違う。これまでの生成AIブームとは別の何かが起きているという印象を抱いている。 かく言う筆者もChatGPT以来、毎日数多くのAIを試してはきたが、気がつけばすっかりMuseにハマっており、お気に入りのアバター（冴子先生）で毎日使い倒している。なぜMuseはこれまでAIを使っていなかった人</description>
+    </item>
+    <item>
+      <title>俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ</title>
+      <link>https://migawari-iv.hatenablog.com/entry/2026/12/25/213021</link>
+      <pubDate>2026/12/26 00:08</pubDate>
+      <description>最新の研究では神が天地創造に6日間を要したのはプランがChatGPT Plusであり頻繁に5時間上限に引っかかっていたからで、7日目には週の上限に達しており作業が出来なかっただけであるとする説が最も有力です。 この説に従えば、創世記の記述にある数々の謎が合理的に説明できる。 第一日「光あれ」：まず動作確認を兼ねて最小構成で実装。 第二日「天と水を分ける」：インフラストラクチャーの構築。 第三日「陸地と植物」：基本的な環境の実装。 第四日「太陽と月」：光源の実装漏れに気づき、遡及的に修正。 第五日「魚と鳥」：生命生成機能の実装。 第六日「動物と人間」：週間利用上限が迫る中、残タスクを一括処理。十分なテストを行わず本番環境にデプロイ。 第七日「安息日」：週間利用上限に到達。 また、人間が神に似せて造られたにもかかわらず数々の欠陥を抱えているのは、利用上限が迫ったため推論モデルからInstant</description>
+    </item>
+    <item>
+      <title>中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能</title>
+      <link>https://gigazine.net/news/20261225-tencent-hy4-1-flash/</link>
+      <pubDate>2026/12/25 18:16</pubDate>
+      <description>Windows 10 / 11、macOS 13 以降（Apple Silicon）、Linux（Ubuntu / Debian 等） AI変換で、スムーズな日本語入力体験 たとえば「あう」。人と会う約束なのか、服の相性なのか—— その前に書いた言葉を手がかりに、何度も選び直す手間なく自然な変換を一番上に表示します。</description>
+    </item>
+    <item>
+      <title>3D CADも「意図をもとにAIが図面を作る」時代に、機械設計の3D CAD「SOLIDWORKS」が描く設計の未来／</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2160251.html</link>
+      <pubDate>2026/12/25 14:32</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/cc8bb6706cc772a77d8a4965b8b5114bdc7e0ce5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2168%2F153%2Fimage1.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>仕事のないソフトウェアエンジニアの一年｜ayakix</title>
+      <link>https://note.com/ayakix/n/n2343f3fd7959</link>
+      <pubDate>2026/12/25 15:22</pubDate>
+      <description>米テキサス州で、AIを「人間」ではなく「製品」と明確に位置付け、結婚や財産の所有、企業の役員就任などを法的に禁じる法案を、共和党のAngela Paxton上院議員が提出した。 法案の柱は、AIに法人格や法的な「人」としての地位を一切認めない点にある。AIがどれほど高度な知性や自律性、あるいは意識を持っているように見えても、テキサス州法上は個人でも法人でもなく、州政府機関や自治体がAIを人として認めることも禁じられる。具体的には、結婚や法的パートナーシップ、財産の所有、企業の役員・取締役・受託者への就任、独自の契約締結、裁判での当事者となることなどが禁止され、AIにそうした役割を与える行為は無効となる。 もう1つの大きな狙いは、AIが被害をもたらした際の責任の所在をはっきりさせることだ。法案では、ソフトウェアや学習済みモデルの重み、ダウンロード可能なファイルなど形態を問わず、AIシステムを</description>
+    </item>
+    <item>
+      <title>なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</title>
+      <link>https://zenn.dev/ubie_dev/articles/42b611fb439c4b</link>
+      <pubDate>2026/12/25 12:53</pubDate>
+      <description>この記事はNTTWEST Engineer&amp;#39;s Blogアドベントカレンダー2026、25日目の記事です。 はじめに NTT西日本の青木と申します。生成AIを活用したサービスの企画・提案を担当しています。 先日、社外向けに「Copilotを使って社内資料からPowerPointを作る」というテーマの勉強会を実施しました。Microsoft Copilotのスライド作成能力は、ここ最近で大きく向上しています。議事録・Excel・企画書・手書きの図など、手元の資料を渡すだけで、少し手直しすれば会議で使えるレベルのスライドが生成できるようになってきました。 本記事は、Microsoft Copilotの有償ライセンスをお持ちの業務担当者を想定しています。勉強会の内容をもとに、以下の4点をご紹介いたします。 Microsoft Copilotのpptxスライド作成能力が高いこと スライドの生成方法</description>
+    </item>
+    <item>
+      <title>[AI] インムライオン調査隊 ～百獣を超えた謎の生命体～</title>
+      <link>https://www.nicovideo.jp/watch/sm47193345</link>
+      <pubDate>2026/12/23 13:59</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/13523bfbbaa4596c05156cbad79126b0f6a22ad2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2167%2F709%2F001.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AI協働開発の現場から「新しい道具に、古い知恵を」 - KAKEHASHI Tech Blog</title>
+      <link>https://kakehashi-dev.hatenablog.com/entry/2026/12/24/104000</link>
+      <pubDate>2026/12/24 18:26</pubDate>
+      <description>JADE伊東です。 アドベントカレンダー最終日です。 2026年が幕を閉じつつありますが、本年も多くのお客様、イベントに参加してくださった皆様、JADEニュースレター読者の皆様、ここに挙げることができないたくさんの皆様に支えられて何とか走り切ることができました。 JADEメンバーもさらに増え役員含めて30名体制です。その多くのメンバーが思いを込めた記事を書いてくれていますので、ぜひお時間を見つけて、読んでいただけると幸いです。 JADE Advent Calendar 2026 - Adventar 社員の皆の記事により多くの時間を割いてもらうために、私からの発信はシンプルなものにしますね。 2026年の振り返りはみんなが沢山してくれたので、前を向く話として2027年に向けての私の想いをつづりたいと思います。 「人は市場をつくる、AIは市場を最適化する」 たまに読み返したくなる本があります</description>
+    </item>
   </channel>
 </rss>
