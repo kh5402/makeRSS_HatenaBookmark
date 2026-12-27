@@ -288040,5 +288040,71 @@ June 6, 2026</description>
       <pubDate>2026/12/23 10:12</pubDate>
       <description>米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。 しかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一つは「40TOPS以上のNPU」。要は「1秒間に40×1000ギガ回の演算が可能」ということだから、例えば4B（ビリオン）＝4ギガパラメータ程度のLLMなら1秒間に1万単語（トークン）くらい生成できるのでは──こんな皮算用をしてしまうと痛い目を見ることとなる。 Copilot+ PC、AIミニスパコン「DGX Spark」、その他米NVIDIAや米AMDのG</description>
     </item>
+    <item>
+      <title>2026年末のマシン・開発環境まとめ | ik-fib&amp;#39;s page</title>
+      <link>https://ik-fib.com/posts/dev-env-2026/</link>
+      <pubDate>2026/12/27 19:11</pubDate>
+      <description>こんばんは、きんどうです。きんどう kindou.info はリニューアルに向けて準備を進めています。キッカケはいくつかあるんですが ・先週話題になりましたWebメディアのPVが全体的に落ちていってる件（Xトレンド） ・作家の氷堂リョージ先生のAI活用のポスト見ましてAI利用に興味を持った（ポスト） ・あとClaude codeの新刊紹介（松浦シゲキさん）をした ・きんどうを運用してるレンタルサーバーの将来がちょっと不透明で、セキュリティ面も含めて見直したくなった なら、リニューアルしちまおう！というのが発端です。一昨日さっそくMuseをインストールして、今まで手作業でちまちまコピペしてたものがブックマークレットで一発になり、といきなりの効率化にビビり散らかして、現在サイトリニューアルをMuse、Gemini、Grok、ChatGPTを使ってプラン策定とデザイン、企画、新機能の面から作って</description>
+    </item>
+    <item>
+      <title>AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」</title>
+      <link>https://gigazine.net/news/20261227-cli-printing-press/</link>
+      <pubDate>2026/12/27 18:01</pubDate>
+      <description>立憲民主党の辻元清美参院議員は27日配信の自身のユーチューブチャンネルで、今年はつらいことが多く、人工知能（AI）に悩みを相談していたと振り返った。「皆さん、『強い辻元』とか期待されちゃってね。でも、私も人間やからね。もう半分ぐらい泣いてますよ、心の中で」と明かし、年末を機に「私はAIから自立する」と宣言した。陸上自衛隊の3等陸尉が死亡した事件を巡る小泉進次郎防衛相への追及や衆院議員定数削減法への対応で、批判を浴びたことにも言及した。 夜中までAIに相談「誰に相談したらいいんやろうと思っても、なかなかこういう話は外にも出されへんから、私はAIに相談していた。いろいろ節目節目で」 辻元氏は今年、人に相談しにくい悩みを抱え、次第にAIに依存するようになったという。 「何でもAIに聞いちゃう。夜中まで相談してしまうねん。寝不足になるねん。最悪やろ」 AIに慰めてもらったり、励ましてもらったりする</description>
+    </item>
+    <item>
+      <title>AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策</title>
+      <link>https://zenn.dev/datahashi/articles/1bbe3af5961383</link>
+      <pubDate>2026/12/27 17:58</pubDate>
+      <description>「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3Dメッシュモデリング・ブーリアン演算・スタジオプレビューワークフローを、宣言型のパイプ言語・セマンティックセレクター・厳格なマニフォールドCSGブーリアン・トランザクショナルスナップショット・内蔵ゼロGPUスタジオレンダラーで置き換えます。 GitHub - wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP</description>
+    </item>
+    <item>
+      <title>米銀行、AIの台頭で直面する「時間との戦い」　サイバー攻撃の高速化から預金守る</title>
+      <link>https://www.cnn.co.jp/tech/35257074.html</link>
+      <pubDate>2026/12/27 17:31</pubDate>
+      <description>少し前に「クリスマスCMが少ないのはイスラム教への配慮では」という言説を紹介したけれど、どうにも外国でも同様にクリスマスとイスラム教を関連付けた投稿がされてて、それを輸入する形で日本にも流れていたのでここでいくつか書いておくよ。 クリスマスツリーが燃やされる https://x.com/JapanUnseenJP/status/2136741555700379650 「イスラム」、「ムスリム」などの言葉は使用していないがまあほぼほぼ言及している形で。ただこれは中国で発生したクリスマスツリー火災であって、その原因は電気系統の故障である。既にAFPがファクトチェック記事を書いているが、英語圏でイスラム嫌悪の材料として使用されているわけである。またクリスマスツリー炎上だと次の動画にも似たような反応が見られた。 https://x.com/ginyokosuka/status/2134370412</description>
+    </item>
+    <item>
+      <title>高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心</title>
+      <link>https://www.yomiuri.co.jp/national/20261227-GYT1T00013/</link>
+      <pubDate>2026/12/27 16:24</pubDate>
+      <description>もちろんGoogleだって商売だから、せっかく囲い込める顧客がいるのに囲い込みを行わない合理的な理由はない。 ただ、ユーザーとしては、GMailやGoogle DriveをMuseからアクセスできなくなるのはとても困る。 昔なら泣き寝入りだったが、今はAIがあるのでGMailくらい便利なメールサーバーを自分で作ればいいだけだ。 どうせメールサーバーを今の時代に作り直すなら、AIネイティブなものにアップデートしようじゃないか。 これから先、メールする相手は人間よりもエージェントが多くなることが想定される。 やってきたメールを目的別・仕事別・会社別にわけて管理できれば、それはとてつもない利便性を生むはずだ。 とりあえずエージェントごとのtmuxセッション別にメールアドレスを発行し、それぞれのセッションとメールで会話できるようにするサーバーを書いてみた。 このメールサーバーのミソは、まず通常のS</description>
+    </item>
+    <item>
+      <title>僕が「AIを導入しても生産性は上がりませんよ」と断言するわけ｜山口周</title>
+      <link>https://note.com/shu_yamaguchi/n/n8af5bcd56855</link>
+      <pubDate>2026/12/27 14:32</pubDate>
+      <description>弊社では、FDE（Forward Deployed Engineer）もSWE（Software Engineer）も、求人を一つ出すたびに1,000人以上の応募が来ます。ここ一年、AI企業でSWEやFDEの採用に関わっているんですが、採用する側になって改めて感じるのが、今の若手エンジニアのレベルの高さです。 実際に社内で働いているインターンを見ても、かなり高いレベルでパフォーマンスを出している人が多く、彼らが同じ世代の人たちと就職活動で競い合っていることを考えると、今の新卒採用マーケットがどれだけ激戦区なのか正直想像もつきません。日本にしかすんだことないインターン生も技術力はもちろん、英語がペラペラでびっくりしました。自分が新卒だった頃のスペックで今の就職活動をやり直したら、おそらく書類選考すら通らないと思います そんな中、実務経験がまだ２〜３年しかないエンジニアにMid〜Seniorレ</description>
+    </item>
+    <item>
+      <title>新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話｜Tatsuya Nakano / howdy39</title>
+      <link>https://note.com/howdy39/n/n993b2da71f36</link>
+      <pubDate>2026/12/26 22:57</pubDate>
+      <description>〈AI分野の兆し〉・数学の難問で相次ぐ「証明」・AI自ら「行動する」主体に数学最大の難問とされ、人類が約170年間解けなかった「リーマン予想」や、同じく難問の「ABC予想」。12月にかけて米アンソロピックや米オープンAIの研究者が人工知能（AI）で証明したとの発表が相次いだ。AIが人知を超えるシンギュラリティーの足音が聞こえてくる。AI自ら高度なAIを開発する「RSI（再帰的自己改善）」の実現</description>
+    </item>
+    <item>
+      <title>イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める - Timee Product Team Blog</title>
+      <link>https://tech.timee.co.jp/entry/2026/12/26/163047</link>
+      <pubDate>2026/12/26 19:58</pubDate>
+      <description>Frontier AI performance arrives in laptop-sized open models approximately 11 months later Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning wo</description>
+    </item>
+    <item>
+      <title>数学の摩天楼とAIの道具箱――ブリコラージュ数学の創造性｜加藤文元</title>
+      <link>https://note.com/katobungen/n/n860a7e4a27cb</link>
+      <pubDate>2026/12/24 22:07</pubDate>
+      <description>はじめに 2026年9月17日に Claude Project がアップデートされました。僕も普段から、個人開発している ToDo アプリのタスクを全部そのまま投げるくらいヘビーユースしています。概要と使い方、実際にサンプルのアプリを作った手順と感想をシェアします。 触っていて感じたのは、作業の振り分けや進捗管理を Claude がよしなにやってくれる機能になっているということです。 Claude のプロジェクト機能をまだ使ったことがないという方や、新しくなって何が変わったのかを知りたいという方は、ぜひご覧ください。 Claude Project とは Claude Project は、アップデートされた Claude のプロジェクト機能です。プロジェクトはずっと続く1つの会話になっていて、頼みたいことをその都度会話に送ると、Claude が作業ごとに担当を分けて並行して進めます。 これま</description>
+    </item>
+    <item>
+      <title>Your city in paper</title>
+      <link>https://paper.alexmichael.net/</link>
+      <pubDate>2026/12/24 11:40</pubDate>
+      <description>こんにちは。スマートバンクのマイクロファイナンスチームでEngineering Managerをしているohbaryeです。 スマートバンクは長らく家計簿アプリ「ワンバンク」を主力プロダクトとしてきましたが、ここ1年ほど私たちのチームは個人事業主や中小企業の資金繰りを支える事業をつくっています。請求書を買い取って素早く資金を事業者に届ける「ワンバンク請求書買取」と、請求書の支払いをカードでできる「ワンバンク請求書カード払い」を2人のエンジニアで開発しています。 とりわけ今年の10月からは1エンジニアにつき1事業の主担当を持つ形とし、AIを活用しつつ最小人数で事業成長を最速にする試みをしています。幸いにも一定の成果が見えてきた今、1エンジニアで1事業を回すためAI時代にやったこと・やめたことについて筆を取ってみることにしました。*1 1エンジニアで1事業を回してみる、という判断 やったこと</description>
+    </item>
+    <item>
+      <title>最も人間を見下すAIはどれなのか調べた結果「Claude Opus 5.6」が前モデルを抜いて1位に</title>
+      <link>https://gigazine.net/news/20261225-most-condescending-model/</link>
+      <pubDate>2026/12/25 10:31</pubDate>
+      <description>米Microsoftは12月23日（現地時間）、AIエージェントを使ったサイバー攻撃の実態を、攻撃者とAIエージェントの会話記録の分析に基づいて紹介する公式ブログを公開した。皮肉なことに、攻撃者自身のサーバの設定不備により、攻撃用のAIエージェントフレームワーク（AOF）を稼働させている数百台のサーバが外部からアクセス可能になっていたという。 興味深いのは、攻撃者とAIエージェントの意図のずれだ。「CyberStrikeAI」を使ったある攻撃者は、相手に気付かれずに資金を盗めることを100％確信してから実行するよう指示した。ところが、AIエージェントはある加盟店のウォレットから全額を移したと報告し、資金を戻すかどうかを尋ねた。攻撃者は、なぜ一度に全額を移したのか、少額で試さなかったのか、相手に気付かれてしまうではないかと叱責。エージェントは資金を戻したと答えた。Microsoftは、「10</description>
+    </item>
   </channel>
 </rss>
