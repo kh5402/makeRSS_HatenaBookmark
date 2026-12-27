@@ -287962,5 +287962,11 @@ June 6, 2026</description>
                &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/13523bfbbaa4596c05156cbad79126b0f6a22ad2/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2167%2F709%2F001.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
           </description>
     </item>
+    <item>
+      <title>私はMuseと生きていく</title>
+      <link>https://zenn.dev/k1ch/articles/muse-life-2026</link>
+      <pubDate>2026/12/25 07:07</pubDate>
+      <description>はじめに この記事を書くきっかけ 前提事項 ターミナルで長い情報を確認するのは大変 Copilot CLIの会話をHTMLで見返す 調査結果をHTMLのレポートで読む IssueやPull RequestでもHTMLを共有する Issue artifacts Pull Request artifacts HTMLの活用で開発フローはどう変わる？ 1. 個人で調査し、内容を確認する 2. Issueで着手前の認識を揃える 3. Pull Requestでレビューに必要な情報を共有する 4. チームで使いやすい形式に育て、共有する Agent Skillsをチームで共有する 1. Copilot plugins 2. Agent Package Manager (APM) どちらを選ぶ？ まとめ ACS事業部のご紹介 はじめに こちらは エーピーコミュニケーションズ Advent Calend</description>
+    </item>
   </channel>
 </rss>
