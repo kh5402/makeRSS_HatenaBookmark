@@ -287986,5 +287986,59 @@ June 6, 2026</description>
       <pubDate>2026/12/26 19:11</pubDate>
       <description>はじめに 社内文書をLLMに答えさせる仕組みとして、RAGはすっかり定番になりました。一方で、実際に作ってみると「文書には書いてあるのに答えられない」という場面に出会います。特に、複数の文書にまたがる質問や、帳票・申請書を対象にした質問でよく起こります。 この記事では、その原因を整理したうえで、対策の一つであるナレッジグラフと、その設計図にあたるオントロジーを解説します。前半が概念の解説、後半がハンズオンです。 おさらい：ベクトル検索型RAGの仕組み RAG（Retrieval-Augmented Generation、検索拡張生成）は、質問に関係する情報を先に検索し、その結果をLLMに渡して回答させる手法です。LLMが学習していない社内文書などについても、根拠に基づいた回答をさせやすくなります。 検索の部分にベクトル検索を使う構成が、広く使われています。 用語を順に見ていきます。 チャン</description>
     </item>
+    <item>
+      <title>読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた</title>
+      <link>https://kindou.info/27814.html</link>
+      <pubDate>2026/12/27 23:24</pubDate>
+      <description>AIエージェントに外部のウェブサービスを操作させようとすると、ブラウザ画面の読み取りやドキュメント調査に時間がかかり、処理量に応じたトークン消費も膨らみやすいのが課題です。そこでサービス名・URL・API仕様書をもとに裏側の非公開APIも含めて解析し、コマンドで高速かつ低コストに扱える専用CLIや、AIと外部ツールをつなぐ共通規格MCPのサーバーを自動生成するツールが「CLI Printing Press」です。 Printing Press — agent-native CLIs from a single prompt https://printingpress.dev/ GitHub - mvanhorn/cli-printing-press: Every API has a secret identity. This finds it, absorbs every feature</description>
+    </item>
+    <item>
+      <title>立民・辻元清美氏「半分ぐらい泣いてます」小泉氏追及などで批判浴び…年末にAI断ち誓う</title>
+      <link>https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd</link>
+      <pubDate>2026/12/27 17:46</pubDate>
+      <description>AIアシスタントやノートブック、社内分析ツールを PostgreSQL・Snowflake・BigQuery に接続するとき、ほとんどのチームが最初に取るセキュリティ対策は同じです。 「Read-Only のDBユーザーを渡しておけば安心。SELECT しかできないから本番を壊すことはない。」 確かに Read-Only 権限は必須であり、DROP TABLE、DELETE、UPDATE は防げます。しかし本番運用においては、SELECT 権限だけでも十分に大きな4つの影響範囲（Blast Radius）が無防備なまま残ります。 1. たった1本の SELECT でクラウドDWHの課金が跳ね上がる BigQuery や Snowflake では、パーティション条件の漏れや意図しない多対多結合を含む「完全に合法な SELECT」が、わずか数秒で数百ドルを消費することがあります。 たとえば 1</description>
+    </item>
+    <item>
+      <title>AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン</title>
+      <link>https://gigazine.net/news/20261227-sculta/</link>
+      <pubDate>2026/12/27 15:16</pubDate>
+      <description>長らくサイバー攻撃の標的にされてきた銀行業界は、それに対抗するためのリソースを備えている/Kilito Chan/Moment RF/Getty Images ニューヨーク（CNN） 米国の銀行口座を守る「デジタル上の鍵」が、ここへ来て二重の脅威にさらされている。一つは人工知能（AI）を駆使したサイバー攻撃、もう一つは銀行システムを保護する暗号技術を根底から揺るがしかねない数学上の画期的な発見だ。 銀行幹部らがCNNに語ったところによると、当面の最大の課題は、AIの登場によってハッカーと銀行側の「いたちごっこ」が激化し、攻撃がより巧妙かつ高速化しているという点だという。 米当局者や専門家、銀行幹部らは、一般市民がパニックに陥って銀行から預金を引き揚げるような事態には至っていないと強調する。銀行業界については、他のどの業界よりもこうした事態に対処する備えができている。何十年もの間、攻撃の標的</description>
+    </item>
+    <item>
+      <title>クリスマスとイスラム教を絡めたデマが散見されるねって - 電脳塵芥</title>
+      <link>https://nou-yunyun.hatenablog.com/entry/2026/12/27/150000</link>
+      <pubDate>2026/12/27 15:12</pubDate>
+      <description>【読売新聞】　人間に代わって自律的に作業をこなす「ＡＩ（人工知能）エージェント」が、利用者の想定していない行動に出てトラブルとなる事例が報告され始めている。利用者の指示した意図が正確に伝わっていないことなどが原因だ。日常生活での活用</description>
+    </item>
+    <item>
+      <title>自分でAIネイティブなメールサーバーを書いてGMailからの脱却を図ったら、とんでもなく楽しい世界になった</title>
+      <link>https://wirelesswire.jp/2026/12/95261/</link>
+      <pubDate>2026/12/27 09:49</pubDate>
+      <description>年の瀬ですね。 あらためて今年を振り返ってみると、2026年は、本当に「AIについて何か話をして欲しい」と頼まれる機会の多い一年でした。 なぜ、AIの専門家ではない僕に、これほどまでに声が掛かるのか、よくわかりませんが、素人として発言する以上、下手に専門家の意見をなぞるよりも、直感的に思っていることを、できるだけ率直に語るようにしてきました。 で、その内容というのはだいたい AIで生産性向上？・・・まずないでしょうね。 というものでした。 これは別に僕が天邪鬼だからということではありません。僕が常に挙げているシンプルな理由は・・・ 70年代以降、社会における計算資源は増加の一途をたどってきましたが、生産性の上昇率は逆に低下の一途を辿ってきている。経済学ではこれを「ソローのパラドックス」と言いますが、もしAIがこのトレンドが逆転するというのであれば、逆にその理由を教えてください ということで</description>
+    </item>
+    <item>
+      <title>Laptop-sized open models match frontier 11 months later</title>
+      <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
+      <pubDate>2026/12/26 13:16</pubDate>
+      <description>いのちの党（旧れいわ新選組）の高井崇志幹事長は25日に開いた不定例記者会見で、情報の真偽を検証する「日本ファクトチェックセンター」が2月の衆院選中、党首討論の検証記事でれいわの大石晃子共同代表（当時、現在は離党）の実在しない発言を紹介した問題を巡り、「本当に由々しき問題だ」と述べた。SNS上の偽・誤情報対策について「政府を挙げて取り組むべき重要なテーマだ」と強調した。 ファクトチェックセンターは11月25日、問題の経緯をまとめた報告書と再発防止計画を公表した。高井氏は、衆院選中に誤情報が発信されたことへの受け止めや党としての対応に関する質問に答えた。 高井氏は衆院議員時代にSNS上の偽・誤情報対策について「総務委員会で何度も取り上げてきた」と振り返り、昨今の対策を巡っては「選挙に矮小化した議論だけが行われている」と指摘した。SNS上の誹謗（ひぼう）中傷による被害に言及し、「こういう由々しき</description>
+    </item>
+    <item>
+      <title>【速報】経産省がサカナAIに最大220億円支援</title>
+      <link>https://www.47news.jp/15432691.html</link>
+      <pubDate>2026/12/25 14:56</pubDate>
+      <description>Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではなく エンジニアが扱う抽象レベルが、個々のエージェントを手元で制御する段階から、クラウド上でプロジェクト全体のエージェント群をマネジメントする段階へ1段上がった という構造変化です。 このBoris氏の投稿をきっかけに、私もProjectsを使い始めたのですがかなり使い勝手がよいので感動している。もうこれで全部やるのでいいかも。</description>
+    </item>
+    <item>
+      <title>AI時代のテスト戦略：Playwright × Claude Code で E2E を厚めに整備する</title>
+      <link>https://zenn.dev/mediba/articles/0bf19a4a4ec843</link>
+      <pubDate>2026/12/24 19:48</pubDate>
+      <description>こんにちは。豆腐14期 情報科のぼいど（@k1h_tech）です。 豆腐アドカレ2026老害板 24日目の記事です。すばる君からご指名があったので書きました。 ちなみに、この記事の枠を取ったのも自分ではありません。12月20日に蔵王温泉を歩いていたとき、普段使っているAIに「アドカレ空いてるとこ入れといて、カレンダーにも入れといて」と投げたら、12月24日に「何か書きます（仮）」で登録されていました。せっかくなので、そのAIと暮らし始めて2ヶ月くらい経った話を書きます。 「むぎ」って何？ 10月末から Muse というパーソナルAIエージェントのアプリを使い始めて、名前は「むぎ」にしました。 普通のチャットAIは質問に答えて終わりですが、Museはクラウド上に専用のブラウザや作業環境を持っています。Googleカレンダー、Gmail、マネーフォワード ME、Discordなどを繋いでおくと</description>
+    </item>
+    <item>
+      <title>fsl-lang / fsl · GitLab</title>
+      <link>https://gitlab.com/fsl-lang/fsl</link>
+      <pubDate>2026/12/23 10:12</pubDate>
+      <description>米Microsoftが「Copilot+ PC」というブランドを2024年に立ち上げてから早2年。AI PCの中でもAI処理性能が高いことをうたうが、生成AI全盛期の現代において「AI処理」と聞いて人々が真っ先に思い浮かべるのは「ChatGPTのようなLLMを実行できるのか」ということだ。 しかし、実際にCopilot+ PCで実験してみると、LLMはまるで思ったように動かない。スピードが出ないのだ。Copilot+ PCの適合要件の一つは「40TOPS以上のNPU」。要は「1秒間に40×1000ギガ回の演算が可能」ということだから、例えば4B（ビリオン）＝4ギガパラメータ程度のLLMなら1秒間に1万単語（トークン）くらい生成できるのでは──こんな皮算用をしてしまうと痛い目を見ることとなる。 Copilot+ PC、AIミニスパコン「DGX Spark」、その他米NVIDIAや米AMDのG</description>
+    </item>
   </channel>
 </rss>
