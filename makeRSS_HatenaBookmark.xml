@@ -287968,5 +287968,23 @@ June 6, 2026</description>
       <pubDate>2026/12/25 07:07</pubDate>
       <description>はじめに この記事を書くきっかけ 前提事項 ターミナルで長い情報を確認するのは大変 Copilot CLIの会話をHTMLで見返す 調査結果をHTMLのレポートで読む IssueやPull RequestでもHTMLを共有する Issue artifacts Pull Request artifacts HTMLの活用で開発フローはどう変わる？ 1. 個人で調査し、内容を確認する 2. Issueで着手前の認識を揃える 3. Pull Requestでレビューに必要な情報を共有する 4. チームで使いやすい形式に育て、共有する Agent Skillsをチームで共有する 1. Copilot plugins 2. Agent Package Manager (APM) どちらを選ぶ？ まとめ ACS事業部のご紹介 はじめに こちらは エーピーコミュニケーションズ Advent Calend</description>
     </item>
+    <item>
+      <title>人知超えるAI、迫る「知能爆発」　思考・判断を明け渡すな - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUC14AIT0U6A211C2000000/</link>
+      <pubDate>2026/12/27 08:37</pubDate>
+      <description>はじめに こんにちは、タイミーのプラットフォームエンジニアリングチームの徳富（@yannKazu1）です。 イメージスキャンの結果を見ていると、ベースイメージや言語パッケージに含まれる脆弱性が数多く検知されます。すべてを同じように扱うのは難しく、CVSS（Common Vulnerability Scoring System）のスコアが高い順に対応しようとしても、「自分たちの環境で、どれを先に直すべきか」は見えてきません。 そこで大切になるのが、ランタイムコンテキストです。脆弱なパッケージがイメージに含まれているという情報だけでなく、そのコンテナが本番で動いているか、パッケージが実際に読み込まれうるか、サービスが外部から到達できるかなど、実行環境側の情報も合わせてリスクを判断します。 この記事では、私たちがイメージスキャンの結果をトリアージする際に、ランタイムコンテキストをどう考えているか</description>
+    </item>
+    <item>
+      <title>大石氏の架空発言掲載　いのち幹部「由々しき問題」、本人は「日本ポンコツセンター」指摘</title>
+      <link>https://www.sankei.com/article/20261226-BU53V4TVLJD2RML66UWPF26CXY/?outputType=asynd</link>
+      <pubDate>2026/12/26 16:46</pubDate>
+      <description>Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではなく エンジニアが扱う抽象レベルが、個々のエージェントを手元で制御する段階から、クラウド上でプロジェクト全体のエージェント群をマネジメントする段階へ1段上がった という構造変化です。 このBoris氏の投稿をきっかけに、私もProjectsを使い始めたのですがかなり使い勝手がよいので感動している。もうこれで全部やるのでいいかも。</description>
+    </item>
+    <item>
+      <title>「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/26/6177.html</link>
+      <pubDate>2026/12/26 19:11</pubDate>
+      <description>はじめに 社内文書をLLMに答えさせる仕組みとして、RAGはすっかり定番になりました。一方で、実際に作ってみると「文書には書いてあるのに答えられない」という場面に出会います。特に、複数の文書にまたがる質問や、帳票・申請書を対象にした質問でよく起こります。 この記事では、その原因を整理したうえで、対策の一つであるナレッジグラフと、その設計図にあたるオントロジーを解説します。前半が概念の解説、後半がハンズオンです。 おさらい：ベクトル検索型RAGの仕組み RAG（Retrieval-Augmented Generation、検索拡張生成）は、質問に関係する情報を先に検索し、その結果をLLMに渡して回答させる手法です。LLMが学習していない社内文書などについても、根拠に基づいた回答をさせやすくなります。 検索の部分にベクトル検索を使う構成が、広く使われています。 用語を順に見ていきます。 チャン</description>
+    </item>
   </channel>
 </rss>
