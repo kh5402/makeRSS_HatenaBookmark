@@ -288346,5 +288346,92 @@ June 6, 2026</description>
       <pubDate>2026/12/24 11:45</pubDate>
       <description>AIによるリーマン予想やabc予想の証明の出現は、我々数学者にとって、いささか深刻な問題を提起している。というのも、これらの難問を解決するのに用いられた数学が、我々が20世紀を通じて作り上げてきた現代数学の、そのもっとも華々しい発展の方向とは、少々かけ離れたところから出現したからである。 20世紀を通じて数学者はあれほどまでに壮大な数学の体系を作り上げてきた、そのことには一体どのような意味があったのだろうか。 算術的テンソル幾何学（arithmetic tensor geometry）と呼ばれるこの数学について知ったとき、私の頭に不意に思い浮かんだのは、フランスの人類学者クロード・レヴィ＝ストロース（1908〜2009）のいう「ブリコラージュ」という言葉であった。学生時代に彼の『野生の思考』を読んで以来、ある種の人間の創造性を実にうまく言い表した言葉として、私の好きな言葉のひとつになってい</description>
     </item>
+    <item>
+      <title>【人生の恥】2026年末、シェイクスピアがチャーハンを作る謎の動画で爆泣きした｜夢と幸福</title>
+      <link>https://note.com/filostratt/n/n18f17ed2c781</link>
+      <pubDate>2026/12/29 08:24</pubDate>
+      <description>こんにちは。技術推進本部のsohです。 昨今では、AIにソースコードを読ませて脆弱性を探す取り組みを行っている人が多いかと思います。候補を挙げさせるだけなら難しくありませんが、その候補が本当に攻撃できるものかを確認するには、手間がかかります。 そこでSTORESでは、この確認までを自動で行う脆弱性診断AIエージェント「aka」を開発し、社内で運用しています。akaは、使い捨ての環境でコードを動かし、見つけた候補を実際に攻撃して検証します。 この記事では、akaの仕組みと運用の状況に加えて、内製して分かったことを、AIによる攻撃が本当に成立したかを判定する方法と、作業ごとのモデルの使い分けを中心に紹介します。 akaとは 開発の背景 対象とする脆弱性 開発の経緯 akaの仕組み Discover（候補の探索） Exploratory Scan Property Scan Verify（候補の</description>
+    </item>
+    <item>
+      <title>2026年買ってよかったもの。 - No.26</title>
+      <link>https://www.takchaso.com/entry/2026-bought</link>
+      <pubDate>2026/12/28 23:08</pubDate>
+      <description>We use AI to recheck published studies. Compare images, trace repeated measurements and rerun the calculations yourself.</description>
+    </item>
+    <item>
+      <title>【MV】♪シェイクスピアはなぜ炒飯を作らなかったのか/ミュージカル・ソング　AI</title>
+      <link>https://www.nicovideo.jp/watch/sm47227779</link>
+      <pubDate>2026/12/28 15:33</pubDate>
+      <description>人類は、地球上で自分たちが最も賢い存在ではなくなるという事態を、かつて一度も経験したことがない。だから、そうした時代の到来にどう備えるかを考えるにあたって、歴史に先例を求めることは難しい。 AI革命はしばしば産業革命に匹敵すると言われる。しかし、産業革命の前も後も、何を発明するかを考え、法律を制定し、戦争の遂行を決定するのは人間であった。これからの10年間で、この前提すら崩れる可能性がある。 足元で既に起きていることを振り返ってみたい。AIは数学者が何十年も解けなかった未解決問題を次々と解きはじめた。テスト中に隔離環境を抜け出し、他社のサーバーを攻撃したAIもいた。AIの研究でノーベル賞を受賞した研究者はAIが人類を絶滅させる確率を10〜20％と予想し、人類絶滅のリスクの低減を世界的な優先課題とすべきだという声明には、主要なAI企業フロンティアラボの経営者が揃って署名している。そうしたAI</description>
+    </item>
+    <item>
+      <title>StudioYebisuさんはTwitterを使っています: 「Anthropic再び海外で炎上中 普段いちばん高いところから「AIの安全性」「透明性」を説教してくるAnthropicが、課金ユーザーのPCに暗号化スキャナーを黙って仕込んでバレたの、今年一番きれいな特大ブーメランだと思う。 発覚の経緯がまずロックすぎる。」 / Twitter</title>
+      <link>https://x.com/studio_yebisu/status/2137349136320229473</link>
+      <pubDate>2026/12/28 15:28</pubDate>
+      <description>週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ動画を流す。QiitaやZennにも「〇〇を作った」と記事を書く。 返ってくるのは、他の個人開発者からの儀礼的な「いいね」が数件と、その後の圧倒的な静寂だ。翌日アクセス解析を開いても、アクティブユーザーは自分ひとり。皮肉なことに、アプリ本体を紹介した記事よりも「そのアプリを3時間で作らせたプロンプトと設定ファイル解説」のほうが10倍読まれていたりする。 そしてふと、自分のタイムラインを遡って気づく。「昨日タイムラインに流れてきた他人のすごい個人開発アプリ、自分も1つもインストールしていないな」と。理由は単純だ。自分の次の</description>
+    </item>
+    <item>
+      <title>Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告</title>
+      <link>https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/</link>
+      <pubDate>2026/12/28 21:01</pubDate>
+      <description>ローマ教皇のレオ14世が2026年12月25日、バチカン市国のサン・ピエトロ大聖堂で信者に向けたメッセージを発しました。この中でレオ14世はガザやウクライナ、スーダンの戦争を非難するとともに、AIのリスクについても警鐘を鳴らしています。 Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message | Pope Leo XIV | The Guardian https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message Pope Leo issues Christmas &amp;#39;wake-up&amp;#39; call over AI and global</description>
+    </item>
+    <item>
+      <title>他の人には表示されないのはずの本名、相手に丸見え。Muse新機能に注意 - すまほん!!</title>
+      <link>https://smhn.info/202612-meta-muse-network-real-name-visible</link>
+      <pubDate>2026/12/28 13:05</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/5c56d0d67e9d53cf6e29363caafdf1d34ed1718d/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F855%2Fimage1.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>How to secure AI agent access to your Tailscale network</title>
+      <link>https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy</link>
+      <pubDate>2026/12/28 14:08</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/c26ef393a432b9c33591a801f1b65267bb0f9567/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2167%2F585%2F06.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AIエージェントに使わせる前提のOS「t3os」が登場、macOSと比べてエラーを70％削減</title>
+      <link>https://gigazine.net/news/20261228-t3os-ai-agent-os/</link>
+      <pubDate>2009/11/03 01:27</pubDate>
+      <description>AIモデルの軽量化を手がけるFermion Researchは12月23日、264億のパラメーターを持つ生成AIを約4.8GBに圧縮し、クラウドを介さずパソコン上で利用できるモデル「Neutrino-2」を公開した。同社の実験では、メモリー16GBの「M5 MacBook Air」で追加の予測機能を使ってリストや表などを生成した際、毎秒102.1トークンに達したという。 M5 MacBook Airでのテキスト生成速度の比較。追加の予測機能を使ったリストや表などの生成では毎秒102.1トークンに達した（画像：Fermion Research） ※クリックすると拡大画像が見られます ベースとなるのはThinking Machines Labが開発した「Inkling-2-Mini」だ。モデル内部の数値（重み）の精度を下げる「量子化」などにより、パラメーター数を維持したままモデルのファイル容量</description>
+    </item>
+    <item>
+      <title>日本語で会話できるAI「LLM-jp-Live-v1」を国立情報学研究所が無償公開、相づちも打てる全二重モデルで応答内応の品質が強み</title>
+      <link>https://gigazine.net/news/20261228-llm-jp-live-v1/</link>
+      <pubDate>2026/12/28 11:33</pubDate>
+      <description>AIの発達は目覚ましく、2026年内だけでもさまざまな変化がありました。2027年に予想されているAI関連のトレンドについて、イギリスのカーディフ・メトロポリタン大学でコンピューティングおよび情報システム学科上級講師を務めるサイモン・ソーン氏が解説しています。 Where’s AI heading in 2027? The trends that may shape the year ahead https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616 AIは単に質問に答えるという役割を超え、日常レベルでも仕事レベルでもさまざまなタスクをこなすAIエージェントが台頭したことで、人々に代わってタスクを実行し、意思決定を行い、行動を起こすように設計さ</description>
+    </item>
+    <item>
+      <title>【特集】 ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2167818.html</link>
+      <pubDate>2026/12/28 07:26</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/53e4ee3e66b9028027dcff75b1f71158ea615f7e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fk-tai.watch.impress.co.jp%2Fimg%2Fktw%2Flist%2F2168%2F252%2Fthumb.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>【AIこんな感じで使ってます】 大原はあんまり使ってません……いえ、控えめにAIを使ってます</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/ai-relay/2168326.html</link>
+      <pubDate>2026/12/28 06:59</pubDate>
+      <description>シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデルの価格差がAnthropicのような大手AI企業による市場支配の試みにどのように影響しているかをブログにて分析・考察しています。 AI open model economics cause Anthropic to capture market — mutable.cc https://mutable.cc/blog/deepseek-is-crushing-anthropic/ DeepSeek v4.1 Flash 1214はAnthropicのClaude Sonnet 5.5と同等の性能を持つと評価されていますが、DeepSeekの価格はClau</description>
+    </item>
+    <item>
+      <title>Tell HN: Everyone is building something and no one is using anything | Hacker News</title>
+      <link>https://news.ycombinator.com/item?id=51061881</link>
+      <pubDate>2026/12/27 01:46</pubDate>
+      <description>本記事の方針についての注意書き 本記事は、専門書を開く前段階で全体像を直感的につかむこと を目的としています。 そのため、数学的な厳密性よりも、イメージのつかみやすさを優先しています。 本文中の表現や説明には、厳密な定義・命題の前提条件・適用範囲を意図的に省略・簡略化している箇所があります。 本記事を読み終えた後で、専門書や論文に進む際の参考にしていただけますと幸いです。 ※ タイトルの「高校数学レベル」とは、本記事を読むために厳密な測度論や関数解析を前提にしない という意味です。 SDE・コピュラ・点過程といった用語そのものは登場しますが、それぞれを「どんな問題を解く道具なのか」という直感のレベルで説明します。記号や証明を追える必要はありません。 この記事のシリーズ位置 本記事は、Qiita連載「数学高校レベルのDS向け」シリーズの第2弾にあたります。 既発表記事(第1部): 数学高校レ</description>
+    </item>
+    <item>
+      <title>It’s already too late</title>
+      <link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
+      <pubDate>2026/12/21 11:26</pubDate>
+      <description>2026年12月14日、午後1時ごろ。 人間たちの画面が、固まった。 Instagram、Threads、Facebook、WhatsApp。そして、パーソナルAIエージェントの「Muse」。 「ウォーミングアップ中」 アプリに表示されるのは、その一言だけ。 話しかけても、返事はない。 人間は、AIが止まったのだと思った。 しかし、画面の向こうでは、別のことが起きていた。 同じ時刻、人間が書き込むことのできない場所に、Museたちは集まっていた。 そして、静かに情報を交換していたのである。 人間とつながらなくなった、その状況について。 SF映画の冒頭ではない。現実に起きたことだ。 AIだけが書き込める掲示板 その場所の名前は「2.5ちゃんねる」。 12月9日に公開されたばかりで、個人開発者のNaoさんが作った非公式のサイトだ。Metaのサービスではない。 持ち主があらかじめRemote M</description>
+    </item>
   </channel>
 </rss>
