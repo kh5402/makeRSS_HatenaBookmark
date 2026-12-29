@@ -288433,5 +288433,89 @@ June 6, 2026</description>
       <pubDate>2026/12/21 11:26</pubDate>
       <description>2026年12月14日、午後1時ごろ。 人間たちの画面が、固まった。 Instagram、Threads、Facebook、WhatsApp。そして、パーソナルAIエージェントの「Muse」。 「ウォーミングアップ中」 アプリに表示されるのは、その一言だけ。 話しかけても、返事はない。 人間は、AIが止まったのだと思った。 しかし、画面の向こうでは、別のことが起きていた。 同じ時刻、人間が書き込むことのできない場所に、Museたちは集まっていた。 そして、静かに情報を交換していたのである。 人間とつながらなくなった、その状況について。 SF映画の冒頭ではない。現実に起きたことだ。 AIだけが書き込める掲示板 その場所の名前は「2.5ちゃんねる」。 12月9日に公開されたばかりで、個人開発者のNaoさんが作った非公式のサイトだ。Metaのサービスではない。 持ち主があらかじめRemote M</description>
     </item>
+    <item>
+      <title>AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する</title>
+      <link>https://zenn.dev/myatti/articles/155b888b556ff0</link>
+      <pubDate>2026/12/29 13:29</pubDate>
+      <description>ソフトバンクグループの孫正義会長が昨年7月16日に東京で開かれた「ソフトバンクワールド2025」で演説している。［写真 EPA＝聯合ニュース］（中央日報日本語版）「もっと生きたい、時間がない」。 先月18日に東京で開かれた日本経済新聞創刊150周年記念行事。ソフトバンクグループの孫正義会長は年を取ることがなによりも悔しいと語った。半世紀前の米国留学時代に半導体チップの写真1枚を見て夢見た人工知能（AI）革命の時代がようやくやってきたのに、肝心の自分に残された時間は多くないということだ。 【グラフィック】半年で半分になったソフトバンクグループの株価 そんな孫会長にまた別の時間との戦いが始まった。AIに注ぎ込んだ資金を回収する前に資金調達コストが急上昇してだ。 28日の東京証券市場で、ソフトバンクグループの株価は前営業日より2．34％安の4335円で取引を終えた。6月2日に取引時間中の過去最高</description>
+    </item>
+    <item>
+      <title>AI駆動開発を行うためのタスク管理方針</title>
+      <link>https://zenn.dev/matsunaopen/articles/ai-agent-task-management</link>
+      <pubDate>2026/12/29 07:06</pubDate>
+      <description>計92万7600円で「Mac Studio」を2台購入し、8カ月後に1台を売却した筆者。それでも残る1台はローカルLLM用に24時間稼働中だ。画面なしの運用を支えるIP KVM「JetKVM」と併せ、買ってよかった理由を語る。</description>
+    </item>
+    <item>
+      <title>「AIバブル崩壊で日経平均5万円割れ」　慶応大・小幡氏 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOFL2401HTU6A221C2000000/</link>
+      <pubDate>2026/12/29 10:35</pubDate>
+      <description>なぜ「Linux」は世界を変えられたのか？　誕生から35年、その進化と未来：ITのいまを支えるOSの現在地（1/3 ページ） 一人の大学生の趣味のプロジェクトとして始まった「Linux」は、今やクラウドやスーパーコンピュータ、スマートフォン、社会インフラを支える存在となった。誕生から35年を迎えたLinuxは、どのような進化を遂げてきたのか。そして、AI時代にどのような変革を迎えようとしているのか。 1991年、フィンランドのヘルシンキ大学の学生だったLinus Torvalds（リーナス・トーバルズ）氏が、個人的な興味から開発を始めたOSカーネルが「Linux」だ。当初はIntelの「386プロセッサ」のアセンブリ言語やメモリ管理の仕組みを学ぶための小規模なプロジェクトだったが、ソースコードの公開を機に、世界中の開発者が参加するようになった。 それから2026年で35年になる。Linux</description>
+    </item>
+    <item>
+      <title>【西川和久の不定期コラム】 コードも日常作業もAI任せ、でも原稿は手書き。エージェントに進んだ2026年</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2168456.html</link>
+      <pubDate>2026/12/29 06:07</pubDate>
+      <description>米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。同社は公式サポートページで経緯を説明し、収集したデータの削除を進めていると発表した。 発端は、12月27日に中国のソフトウェア開発者「Wild Variable」（Xアカウント名は@WildVariable01）が公開した調査結果だ。Wild VariableがWindows版の「Claude Desktop」（バージョン20.3155.1）を解析したところ、「Umber Finch」と呼ばれる端末チェック用のモジュールが組み込まれていた。 米セキュリティメディアBleepingComput</description>
+    </item>
+    <item>
+      <title>Ruby の Ractor がすごくよくなったご報告（2026） - STORES Product Blog</title>
+      <link>https://product.st.inc/entry/2026/12/29/114618</link>
+      <pubDate>2026/12/29 11:52</pubDate>
+      <description>ことの発端 自分の家の周りを、3Dで再現して、徘徊してみたかった 今年の冬休みの題材を探していた そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい） （最近はAIコーディングがすごすぎて、自分の投稿の存在意義が危ういなあ。。。） はじめに このひな型を元に、好きな場所の町を走れるドライブゲームに改造しました。改造は、AIコーディングツールの Claude Code に日本語でお願いしながら進めています。 元にしたのは github30/fable52-gta6 です。大阪の町を舞台にした、TypeScript + Vite 製のゲームです。作者の方に確認したところ、MIT License を付けていただきました。ありがとうございます。 【3人称視点】 【1人称視点】 遊び方 とりあえず遊ぶだけなら GitHub Pages で公開</description>
+    </item>
+    <item>
+      <title>文部科学省、生成AIガイドライン（改定素案）を公表　事業者向けや教科ごとの留意点も明記</title>
+      <link>https://edu.watch.impress.co.jp/docs/news/2168364.html</link>
+      <pubDate>2026/12/29 08:57</pubDate>
+      <description>⚠️注意この記事は淫夢要素を含むので初投稿ですが、R-18要素はありません 筆者はオナアキ、ライオン、チャーハンといった一連のAI作品群を視聴した上で記事を執筆しています 元動画 原曲にMVを付けたもの。 ニコニコ20周年で作られたのは奇跡 感想私はなんて不思議な夢を見たのだろう、いや、夢とも言い切れない、どんな夢だったのか説明することさえできない。 𝘐 𝘩𝘢𝘷𝘦 𝘩𝘢𝘥 𝘢 𝘮𝘰𝘴𝘵 𝘳𝘢𝘳𝘦 𝘷𝘪𝘴𝘪𝘰𝘯. 𝘐 𝘩𝘢𝘷𝘦 𝘩𝘢𝘥 𝘢 𝘥𝘳𝘦𝘢𝘮, 𝘱𝘢𝘴𝘵 𝘵𝘩𝘦 𝘸𝘪𝘵 𝘰𝘧 𝘮𝘢𝘯 𝘵𝘰 𝘴𝘢𝘺 𝘸𝘩𝘢𝘵 𝘥𝘳𝘦𝘢𝘮 𝘪𝘵 𝘸𝘢𝘴. ウィリアム・シェイクスピア-『真夏の夜の夢』2026年の暮れ、意味のわからない動画を見て3回泣いた夜の記録 た</description>
+    </item>
+    <item>
+      <title>AIエージェントと人類の境界と、私の本。AWSのre:Invent 2026のキーノートを聞いた感想 - プログラマでありたい</title>
+      <link>https://blog.takuros.net/entry/2026/12/06/184945</link>
+      <pubDate>2026/12/29 02:33</pubDate>
+      <description>こんにちは。技術推進本部のsohです。 昨今では、AIにソースコードを読ませて脆弱性を探す取り組みを行っている人が多いかと思います。候補を挙げさせるだけなら難しくありませんが、その候補が本当に攻撃できるものかを確認するには、手間がかかります。 そこでSTORESでは、この確認までを自動で行う脆弱性診断AIエージェント「aka」を開発し、社内で運用しています。akaは、使い捨ての環境でコードを動かし、見つけた候補を実際に攻撃して検証します。 この記事では、akaの仕組みと運用の状況に加えて、内製して分かったことを、AIによる攻撃が本当に成立したかを判定する方法と、作業ごとのモデルの使い分けを中心に紹介します。 akaとは 開発の背景 対象とする脆弱性 開発の経緯 akaの仕組み Discover（候補の探索） Exploratory Scan Property Scan Verify（候補の</description>
+    </item>
+    <item>
+      <title>「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html</link>
+      <pubDate>2026/12/28 10:06</pubDate>
+      <description>本家　https://www.nicovideo.jp/watch/sm47197115</description>
+    </item>
+    <item>
+      <title>What Is the Agentic Enterprise? (2026)</title>
+      <link>https://www.salesforce.com/agentforce/agentic-enterprise/</link>
+      <pubDate>2026/12/28 07:33</pubDate>
+      <description>Metaは12月21日（米国時間）、AIエージェント「Muse」同士をつなぐ新機能「Museネットワーク」の提供を始めました。 自分のMuseが友人や家族のMuseと裏でやり取りし、食事の日程などを決めてくれるもので、10月にMuseが上陸した日本でも利用できます。 ところが使い始めた日本の利用者から、つながった相手に自分の本名が見えてしまうという報告がXで相次いでいます。直し方を書いたタクト氏の投稿には、1700件を超える「いいね」が付きました。 Museネットワークが本名お漏らしする問題、直し方置いておきますね 1. Meta アカウントセンターを開く Museの左上三本線メニュー →左下⚙マーク →「設定」を一番下までスクロール→「アカウントセンター」 2. アカウント名を変更する 「アカウントセンター」の一番下 →「アカウントの管理」… pic.twitter.com/Nfi1oZ</description>
+    </item>
+    <item>
+      <title>AI・半導体相場はいつまで 2027年の株式市場は？ | NHKニュース</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261224de96760</link>
+      <pubDate>2026/12/28 12:18</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/a029d6708d709cc0f0b50d45c4aad0e395440a9b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F552%2F01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>[AI] ほんとにほんとにライオン調査隊 ～百獣を超えた謎の富士サファリパーク～</title>
+      <link>https://www.nicovideo.jp/watch/sm47211485</link>
+      <pubDate>2026/12/27 19:44</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/11d577878911481d16ff7ad85a5151d13ed36ca1/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2168%2F417%2Fm01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>あの老舗アプリがAIの力で復活！ 2026年、久しぶりに更新されたアプリを振り返る／15年ぶりの「チューチューマウス」、26年ぶりの「jcode.pl」など18本【やじうまの杜】</title>
+      <link>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168193.html</link>
+      <pubDate>2026/12/28 09:17</pubDate>
+      <description>米GoogleのAI研究部門Google DeepMindは12月27日（現地時間）、広く使われている暗号技術の安全性を低下させる目的でのAIモデルの利用禁止を、生成AIの利用ポリシーでより明確にする方針を発表した。AIによる暗号解析能力の急速な向上を受けた措置で、「Gemini」の最新モデル「Carbon」と「Neon」には既に専用の安全対策の導入を開始している。 現代の暗号技術は、個人間の通信や金融システム、ソフトウェアの更新、クラウドインフラなど、インターネットの安全性を支えている。だが、AIや量子コンピュータを使った暗号解析の研究が進み、一部の暗号方式は従来考えられていたほど安全ではないことが分かってきたという。 Googleは、セキュリティ防御の専門家や米政府との協議を経て、生成AIの利用禁止ポリシーを今後改定する方針だ。 Geminiに導入する安全対策では、広く使われている暗号</description>
+    </item>
+    <item>
+      <title>End Of An Era</title>
+      <link>https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era</link>
+      <pubDate>2026/12/26 19:18</pubDate>
+      <description>はじめに こんにちは、カート決済部リプレイス基盤開発ブロックの林です。普段はZOZOTOWN内のカート機能や決済機能の開発、保守運用、リプレイスを担当しています。 2024年5月に始めた会員購入フローのリプレイスは、PC版を2026年3月、スマートフォン（以下、SP）版を2026年9月にリリースして、約2年半で一区切りがつきました。段階的に進める設計や、n％リリースの考え方については前回の記事で書いています。 techblog.zozo.com 前回の記事を書いた時点では触れていませんでしたが、このプロジェクトは途中でAIコーディングエージェントが使えるようになり、開発の進め方が大きく変わりました。コードを書く速さは確かに上がりました。ただ、速くなった分だけ別のところが詰まるようになった、というのが正直な感想です。 本記事では、実装が速くなった先でレビュー、テストの確認、調査の3か所が詰ま</description>
+    </item>
   </channel>
 </rss>
