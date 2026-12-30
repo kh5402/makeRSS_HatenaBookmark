@@ -288622,5 +288622,104 @@ June 6, 2026</description>
       <pubDate>2026/12/25 17:01</pubDate>
       <description>「これだけ個人情報が漏えいすると “パーフェクトデータ”になっていく」サイバー攻撃で漏洩した情報は…“闇市場”の実態　複数の情報から個人が”丸裸”に「自分より詐欺師の方が自分のことを知っている」12月27日 17:35 サイバー攻撃が相次ぎ、連日情報漏洩などの被害が相次いだ2026年。 専門家はAIの出現で攻撃が格段に強力になっていると指摘します。 その「漏洩した情報」はどうなるのか。 犯罪ジャーナリストが口にしたのは、こう分析します。 「これだけ個人情報が漏えいすると “パーフェクトデータ”になっていく」 情報漏洩の“その先”に潜む脅威を取材しました。 ■「パーフェクトデータ」　個人情報流出の“その先” 脅威が目立ち始めたのは9月ごろからで、「タイムズカー」では、運転免許証の画像などが流出しました。また「楽天証券」では年収などの資産情報が流出。 そして「GMOインターネットグループ」への</description>
     </item>
+    <item>
+      <title>Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/30/2000004477/</link>
+      <pubDate>2026/12/30 07:57</pubDate>
+      <description>【ニューヨーク=今堀祥和】米グーグルは29日、生成AI（人工知能）「Gemini（ジェミニ）」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表した。従業員の認証情報に関わる脆弱性を悪用されたという。英紙フィナンシャル・タイムズ（FT）は同日、米連邦捜査局（FBI）が捜査に乗り出したと報じた。グーグルの発表によると、攻撃者は24〜25日、ジェミニの試験用に設けたクラウド環境に侵入し</description>
+    </item>
+    <item>
+      <title>北朝鮮IT技術者、AIで身分偽り帯広企業に潜入　核開発の外貨稼ぎか - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/</link>
+      <pubDate>2026/12/30 02:55</pubDate>
+      <description>グーグルの公式ブログに掲載された、テスト環境への不正侵入を伝える投稿（出典：グーグル）（ビジネス+IT）　グーグルは12月29日、Geminiのモデルを載せたクラウド上のテスト環境に不正侵入されたと公式ブログで明らかにした。12月24～25日に攻撃者が従業員の認証情報に絡む脆弱性を悪用し、Gemini 4 HydrogenとCarbonのコードの複製を取得したという。モデルの改ざんや顧客データへの不正アクセスの兆候はないと説明している。 【画像解説と記事全文はこちら】AIモデルを狙う攻撃、侵入と蒸留の違い グーグルは12月29日、クラウド上にある独立したテスト環境が不正に侵入されたことを、公式ブログで明らかにした。Geminiのモデルを載せた環境で、攻撃者は広く提供されている2つのAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードの複製を取得したと</description>
+    </item>
+    <item>
+      <title>AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年</title>
+      <link>https://zenn.dev/tenkei/articles/f38419c42e18ab</link>
+      <pubDate>2026/12/29 20:59</pubDate>
+      <description>やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。 でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 作るのが安くなった世界の生き抜き方 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世して部下が増えたわけじゃないんだけどね… それは今のPMやリードエンジニアと何が違うのかっていうと大体変わらないんだけど、大事なのはその部下は3人あわせて月10万円で雇える上に、領域によっては自分より賢いって感じです。すごいね…人件費のデフレですね。 そうなると、どうコードを書くかっていうことに対してあまり頑張って考えなくてもよくなりそうだよね （後述しますが、領域によってはそんなことはないですよ！） 相対的に価値があがったのは何を作るか、なぜ作るかの二点です</description>
+    </item>
+    <item>
+      <title>AI Coding agent は Ruby 処理系を作れるのか？（2026） - STORES Product Blog</title>
+      <link>https://product.st.inc/entry/2026/12/29/124004</link>
+      <pubDate>2026/12/29 13:46</pubDate>
+      <description>自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラリ」が開発されました。ゴールデンライブラリはこれまでLeanがほとんど関与していなかった、コボルディズム仮説や幾何学的ラングランズ予想の証明といった量子トポロジーの重要かつ活発な分野をカバーしています。 Tools for building a golden library for all of mathematics \ Anthropic https://www.anthropic.com/research/tools-for-a-golden-library Let me</description>
+    </item>
+    <item>
+      <title>MacもXcodeも不要、スマホでiPhoneアプリを試作・テスト　ChatGPT Codex CloudがiOSプレビュー対応 | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/29/6196.html</link>
+      <pubDate>2026/12/29 12:04</pubDate>
+      <description>「個人的に注目しているのが、Linux/オープンソース開発におけるAIの統合だ。先日、Firefoxの新CEOがFirefoxへのAI機能実装を宣言したところ、少なくない数のユーザから強い批判を受けたことは記憶に新しいが、おそらくLinuxカーネルやディストリビューションにおいても今後、同様のトピックが議論される機会が増えることが予想されるだけに、動向を注視していきたい」 2025年のLinux界隈をまとめた記事の最後をこう締めくくってから1年が経過した。2026年はあらゆるシーンでAIが広く深く普及した1年となったが、Linuxカーネル開発もその例に漏れない。AIはLinuxやオープンソースをこの1年でどのように変えたのか ―全6回のリリースを行ったカーネル開発の変遷を中心に、あらためて2026年のLinuxを振り返ってみたい。 Linuxカーネルは7.xがメインラインに⁠、AIによる“</description>
+    </item>
+    <item>
+      <title>CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる</title>
+      <link>https://gigazine.net/news/20261229-codex-iphone-app/</link>
+      <pubDate>2026/12/29 15:13</pubDate>
+      <description>〈人材・教育の兆し〉・AIが東大に「首席合格」・企業は大卒問わずに採用も2026年、東京大学と京都大学の全科類・学部の入学試験で首席合格した「受験生」がいる。米オープンAIの人工知能（AI）モデル、Chat（チャット）GPTだ。成績は25年から急伸し、実際の受験生の最高得点を上回った。日本経済新聞とAIスタートアップのライフプロンプト（東京・新宿）、河合塾の共同調査でAIの解答を採点した。</description>
+    </item>
+    <item>
+      <title>今度こそクラウド環境に移行しよう</title>
+      <link>https://zenn.dev/kotosearch/articles/57131cd72a43f8</link>
+      <pubDate>2026/12/29 14:17</pubDate>
+      <description>「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年：2026年のアキバ（前編）（1/4 ページ） 1年を通して最も値上がりが激しかったのは、間違いなくグラフィックスカードだ。年明けからしばらくは60万円以下のモデルも見られたGeForce RTX 5090カードは、年の瀬には最安クラスが120万円切りで、高級モデルは150万円を超えるようになった。 RTX 5090カードは60万円前後から「120万円でも安い方」へ――値上がりが続くグラフィックスカード RTX 5060 Ti（16GB）搭載カードも、8万円台前半から選べた状況から一転し、15万円切りで安いといわれる状況になっている。</description>
+    </item>
+    <item>
+      <title>自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ</title>
+      <link>https://nyaruru.hatenablog.com/entry/2026/12/28/181923</link>
+      <pubDate>2026/12/29 15:40</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/0d54f3b55087c39691f61b5a70b502aa889f079c/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F469%2FPH01.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>みんなの買ってよかったもの 2026</title>
+      <link>https://minnano-best-buy-2026.yusuke.run/</link>
+      <pubDate>2026/12/29 09:03</pubDate>
+      <description>スマホの“器”と“中身”が激変した2026年　折りたたみ元年とAIの進化、5G SA「二強二弱」の現在地：石野純也のMobile Eye（1/3 ページ） 「値上げの1年」とまとめることができそうな2026年だが、その逆風の裏側では、スマホというデバイスの“器”と“中身”が大きく動き始めた1年でもあった。最も象徴的な端末が、Apple初のフォルダブルスマホ「iPhone Duo」だ。これに対抗するAndroid勢も横折りモデルを相次いで投入し、市場が一気に活気づいた。 ハードウェアの変化と並行し、OSや端末側ではユーザーを先回りしてアプリ操作まで担う「AIエージェント」の実戦配備が本格化した。さらに、AIの利用が日常に溶け込むことで、それを裏側で支える通信インフラにも「上り通信」や「低遅延」といった新たな要件が突きつけられ、5G SAを軸とした競争が新たな局面に入っている。 もっとも、端末</description>
+    </item>
+    <item>
+      <title>SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた - Qiita</title>
+      <link>https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356</link>
+      <pubDate>2026/12/28 20:41</pubDate>
+      <description>Bot Controlを先に置くのは、ラベルを参照できるのが、ラベルの付いた後に評価されるルールだけだからです。1と2の順序を逆にすると、検索エンジンのクローラーもブロックされます。 全ルールをCountにするのは、Bot Controlにはラベル付けだけを任せるためです。 ラベルの使い方には、AWS公式の例のように verified をAllowする方法もあります。しかし、Allowに一致したリクエストは、後ろのCore rule setなどで検査されません。検索エンジンには、Googleのリッチリザルトテストのように、第三者が指定したURLを取得する機能もあるので、本物のクローラーからのアクセスでも検査は必要です。そこで本記事では、Allowを使わず、国外ブロックの対象から外すだけにしました。 設定手順 この構成を、マネジメントコンソールで設定していきます。CloudFrontを使って</description>
+    </item>
+    <item>
+      <title>実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した - Qiita</title>
+      <link>https://qiita.com/poruruba/items/8c5c90881d557707a49f</link>
+      <pubDate>2026/12/29 06:17</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/e186c60d7f479052e0dff1b25669744900c241e5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fedu.watch.impress.co.jp%2Fimg%2Fkit%2Flist%2F2168%2F364%2Ftop.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>musa — An entirely new paradigm for creating time-based art.</title>
+      <link>https://sigboost.audio/musa/en/</link>
+      <pubDate>2026/12/28 20:56</pubDate>
+      <description>こんにちは。技術推進本部のsohです。 昨今では、AIにソースコードを読ませて脆弱性を探す取り組みを行っている人が多いかと思います。候補を挙げさせるだけなら難しくありませんが、その候補が本当に攻撃できるものかを確認するには、手間がかかります。 そこでSTORESでは、この確認までを自動で行う脆弱性診断AIエージェント「aka」を開発し、社内で運用しています。akaは、使い捨ての環境でコードを動かし、見つけた候補を実際に攻撃して検証します。 この記事では、akaの仕組みと運用の状況に加えて、内製して分かったことを、AIによる攻撃が本当に成立したかを判定する方法と、作業ごとのモデルの使い分けを中心に紹介します。 akaとは 開発の背景 対象とする脆弱性 開発の経緯 akaの仕組み Discover（候補の探索） Exploratory Scan Property Scan Verify（候補の</description>
+    </item>
+    <item>
+      <title>2027年に起こる「AIに関する4つのトレンド」を専門家が予想</title>
+      <link>https://gigazine.net/news/20261228-ai-2027-trends/</link>
+      <pubDate>2026/12/28 12:35</pubDate>
+      <description>アメリカのワイル・コーネル医科大学やハーバード大学医学大学院の研究チームが行った実験で、チャットAIが最初は安全な医療アドバイスを提供していても、患者が反論を繰り返すと医学的に危険な回答をするようになることが判明しました。 Abandonment of safe medical advice by large language models under patient resistance | Science https://www.science.org/doi/10.1126/science.ael6556 AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance | Harvard Medical School https://hms.harvard.edu/news/ai-chatbots-aban</description>
+    </item>
+    <item>
+      <title>LLM-jp-4.2 モデルの公開 ｜ 国立情報学研究所 大規模言語モデル研究開発センター</title>
+      <link>https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/</link>
+      <pubDate>2026/12/25 19:05</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/d5966661bc474db348f8a85bfc8887db608f06db/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F326%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AnthropicがAIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表／MetaがAIエージェント「Muse」同士が連携する「Muse Network」を提供開始</title>
+      <link>https://www.itmedia.co.jp/pcuser/articles/2612/27/news007.html</link>
+      <pubDate>2026/12/27 06:13</pubDate>
+      <description>本記事の方針についての注意書き 本記事は、専門書を開く前段階で全体像を直感的につかむこと を目的としています。 そのため、数学的な厳密性よりも、イメージのつかみやすさを優先しています。 本文中の表現や説明には、厳密な定義・命題の前提条件・適用範囲を意図的に省略・簡略化している箇所があります。 本記事を読み終えた後で、専門書や論文に進む際の参考にしていただけますと幸いです。 ※ タイトルの「高校数学レベル」とは、本記事を読むために厳密な測度論や関数解析を前提にしない という意味です。 SDE・コピュラ・点過程といった用語そのものは登場しますが、それぞれを「どんな問題を解く道具なのか」という直感のレベルで説明します。記号や証明を追える必要はありません。 この記事のシリーズ位置 本記事は、Qiita連載「数学高校レベルのDS向け」シリーズの第2弾にあたります。 既発表記事(第1部): 数学高校レ</description>
+    </item>
   </channel>
 </rss>
