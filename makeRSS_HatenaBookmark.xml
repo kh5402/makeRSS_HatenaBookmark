@@ -288790,5 +288790,125 @@ June 6, 2026</description>
                &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/99d5c4b25c331dadf2fafc4c13e908c8a853b827/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F456%2FH00.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
           </description>
     </item>
+    <item>
+      <title>AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた</title>
+      <link>https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay</link>
+      <pubDate>2026/12/30 21:35</pubDate>
+      <description>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介します。1 (記載の内容は 2026 年 12 月 30 日時点のものです。最新の AGENTS.md とは異なる可能性があります。私の AGENTS.md は英語で書いてある部分がありますが、この記事内での引用は日本語に直してあります。) 作業の前提条件を一致させる</description>
+    </item>
+    <item>
+      <title>AIはPCで“やりたいこと”をどう変えたのか？　AIエージェントが広がった2026年を振り返る</title>
+      <link>https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html</link>
+      <pubDate>2026/12/30 17:22</pubDate>
+      <description>「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 『Inverted Angel』の開発者であり大阪大学の特任研究員である若林魁人氏が、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開した。 推理アドベンチャーゲーム『Inverted Angel』の開発者であり、大阪大学の社会技術共創研究センター特任研究員である若林魁人氏は12月15日、「デジタルゲームの体験への生成AI実装の動向とELSI（倫理的・法的・社会的課題）の論点整理」という調査報告書を公開した。これは「リアルタイムにコンテンツを生成するAIが関与するゲーム」において、どのような問題が、どんな種類のゲームで、誰に生じうるかを整理したものだ。 ユーザー側の自由入力をAIが読み</description>
+    </item>
+    <item>
+      <title>AIが進化しても残る難題　「リアルタイム翻訳」は会話に合う訳し方を選べるか</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/30/2000004456/</link>
+      <pubDate>2026/12/30 10:39</pubDate>
+      <description>AI「Claude」を手がけるAnthropic（アンソロピック）は、利用者のコンピューターをスキャンできる追跡用プログラムを、Claudeのデスクトップアプリから削除した。プライバシーの侵害だとする反発と、サブスクリプションの解約を受けた措置だ。 削除されたのは、「Umber Finch」という名のバイナリーコード（コンピューターが直接実行できる形式のプログラム）である。独立系開発者らが米国時間12月26〜27日の週末にオフラインで検証したところ、画面ロックやディスクの暗号化、Windowsのウイルス対策といったセキュリティ設定を、アンソロピックがアプリ更新なしで遠隔から調べられることが判明した。利用者が拒否する手段（オプトアウト）もなかった。 検証したのは、Claude向けの非公式プラグインを手がけるプロジェクト、LiteLoaderCCの開発者たちだ。開発者らによると、Umber F</description>
+    </item>
+    <item>
+      <title>Inside the Mind of a DeepSeek Engineer</title>
+      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+      <pubDate>2026/12/30 12:27</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/0cbeb8411a9a55e895feaa60563f8de3c2719118/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F661%2F01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>アンソロピック、隠しコードで端末情報収集　スパイウエアと批判も - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGN3000H0Q6A231C2000000/</link>
+      <pubDate>2026/12/30 09:20</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/a8d723dc7cd5ea97e2059cdf42af92f9f78e216b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F735%2Fpcw20261224_1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Mac を買い替えたときのメモ 2026 - 大西ブログ</title>
+      <link>https://onishi.hatenablog.com/entry/2026/12/30/075137</link>
+      <pubDate>2026/12/30 07:52</pubDate>
+      <description>初オリジナル曲です。SUNO:https://suno.com/s/cWzJCn1jyRmwlqWPつべ→https://youtu.be/pdBYDyh6i44</description>
+    </item>
+    <item>
+      <title>グーグル、生成ＡＩ「ジェミニ」のコード流出　不正侵入で（ロイター） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/10edcfc0fbf06b4d3b39c8b3ac5432e6f1e3a2e8</link>
+      <pubDate>2026/12/30 11:37</pubDate>
+      <description>AIアニメの進化が止まらない。12月中旬、中国の動画サービス大手・快手（Kuaishou）が動画生成AI「Kling 4.5 Preview」を公開すると、Xには日本風のアニメ映像が次々に投稿された。米国のAIサービス「Higgsfield」が投稿したデモ映像には1万2000件の「いいね」が付き、「カメラワークがやばい」「AIアニメもここまで来たか」といった声が上がっている。 そのデモ映像で筆者が注目しているのは、動きのリズムだ。日本のアニメは、動き出す前に力をためる「タメ」や、絵の間隔を詰めて緩急をつける「ツメ」によって、限られた枚数の絵に独特のテンポを与えてきた。今回の映像では、この緩急に加え、カメラワークもかなりの精度で再現されている。AIが日本のアニメの見せ方を相当に学習し、精度を上げてきていることは間違いないだろう。 しかし、動画生成AIを巡っては、日本の作品やキャラクターの無許</description>
+    </item>
+    <item>
+      <title>CROSS FM問題で、取締役の溝口勇児氏が番組のスポンサーをしていたアカウントに、「だれ笑」と返答してしまう……会長の堀江貴文氏は問題に言及し始める</title>
+      <link>https://togetter.com/li/2791971</link>
+      <pubDate>2026/12/30 12:54</pubDate>
+      <description>グーグルは12月29日、Geminiのモデルを載せたクラウド上のテスト環境に不正侵入されたと公式ブログで明らかにした。12月24～25日に攻撃者が従業員の認証情報に絡む脆弱性を悪用し、Gemini 4 HydrogenとCarbonのコードの複製を取得したという。モデルの改ざんや顧客データへの不正アクセスの兆候はないと説明している。 グーグルは12月29日、クラウド上にある独立したテスト環境が不正に侵入されたことを、公式ブログで明らかにした。Geminiのモデルを載せた環境で、攻撃者は広く提供されている2つのAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードの複製を取得したという。 侵入があったのは2026年12月24日と25日。攻撃者は、従業員の認証情報に絡む脆弱性を悪用したとしている。ブログは、グーグルのセキュリティ・エンジニアリング担当バイス</description>
+    </item>
+    <item>
+      <title>Googleに不正アクセス、AI「Gemini 4」2モデルのコードが流出</title>
+      <link>https://japan.cnet.com/article/35257137/</link>
+      <pubDate>2026/12/30 08:47</pubDate>
+      <description>米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日付で、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。 攻撃は12月24日から25日にかけて発生した。攻撃者は従業員の認証情報に関連する脆弱性を悪用し、Geminiモデルを稼働させていた独立したクラウドテスト環境に侵入。既に広く提供されている上記2つのAIモデルのコードのコピーを入手したという。流出したコードにモデルの重み（学習によって得られたパラメータ）が含まれているかどうかは明らかにしていない。 Googleのセキュリティチームは、攻撃者によるテスト環境へのアクセスを遮断した。現時点で、モデルの改ざんや内部関係者の関与、顧客データ、ユーザーデー</description>
+    </item>
+    <item>
+      <title>リアルな3D人体モデリングが再び脚光。以前は11日かかっていたものが10時間でできてしまった、その検証（CloseBox） | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/29/6193.html</link>
+      <pubDate>2026/12/29 08:39</pubDate>
+      <description>やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。 でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 作るのが安くなった世界の生き抜き方 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世して部下が増えたわけじゃないんだけどね… それは今のPMやリードエンジニアと何が違うのかっていうと大体変わらないんだけど、大事なのはその部下は3人あわせて月10万円で雇える上に、領域によっては自分より賢いって感じです。すごいね…人件費のデフレですね。 そうなると、どうコードを書くかっていうことに対してあまり頑張って考えなくてもよくなりそうだよね （後述しますが、領域によってはそんなことはないですよ！） 相対的に価値があがったのは何を作るか、なぜ作るかの二点です</description>
+    </item>
+    <item>
+      <title>RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に</title>
+      <link>https://zenn.dev/bpf/articles/85034f5e11c30e</link>
+      <pubDate>2026/12/29 15:20</pubDate>
+      <description>AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required. pic.twitter.com/DRPYQUuSJ3— OpenAI Developers (@OpenAIDevs) December 28, 2026 iPhon</description>
+    </item>
+    <item>
+      <title>Removing a fraud prevention test from Claude | Claude Help Center</title>
+      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+      <pubDate>2026/12/29 10:46</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/e186c60d7f479052e0dff1b25669744900c241e5/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fedu.watch.impress.co.jp%2Fimg%2Fkit%2Flist%2F2168%2F364%2Ftop.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AIが書き、直す時代に「人が手放してはいけないもの」――なぜ“ループの上”に立つのか</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news006.html</link>
+      <pubDate>2026/12/28 08:49</pubDate>
+      <description>musa is an entirely new creative tool for making music and video.</description>
+    </item>
+    <item>
+      <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】 - Qiita</title>
+      <link>https://qiita.com/yangon/items/5dee7bc92749e8f714a1</link>
+      <pubDate>2026/12/28 15:06</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/d982d739f5cb5619ae21a68a3f01715511b9031b/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fdevio2024-media.developers.io%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fc_limit%2Cw_1200%2Fv1797662815%2Feyecatch%2Fwlmdpl9ybmc0rcrhzbzi.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている</title>
+      <link>https://gigazine.net/news/20261228-canva-ai-report/</link>
+      <pubDate>2026/12/28 20:17</pubDate>
+      <description>まず先に書いておくとこの自作 IME は残念ながら OSS としては公開せず自分専用です。そもそも IME は個々人が好きに作ればいいと思ってるからです。 さて、自分は長年 ATOK ユーザーなのですが、正直に言って変換結果が残念なことが多いなと感じていました。ただ他になにかいいのがあるわけではないので、正直に言うと「仕方なく」 ATOK を使っていました。 ただ昨今は LLM の恩恵を受ければ自分専用の IME が作れるのではないか？と思い、失敗してもいいのでチャレンジしてみることにしました。 方針macOS のみ対応Swfit で実装するLLM による変換支援をつむ速度が最優先で、品質はその次英語キーボード専用完全オフライン利用できるビルドが簡単、インストールが簡単依存は最小限まずはそもそも IME 素人なので、現時点で思いつくのはこの程度です。 結果色々自分が必要とする機能だけをつぎ</description>
+    </item>
+    <item>
+      <title>北朝鮮の仮想通貨窃盗計画「FaceStealer」の恐るべき実態が明らかに、ビデオ通話からAI製マルウェアを侵入させパスワードなどを抜き出しさらにそのビデオ通話の動画を使って次の犠牲者を誘き出す</title>
+      <link>https://gigazine.net/news/20261228-facestealer/</link>
+      <pubDate>2026/12/28 16:50</pubDate>
+      <description>AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 WARNING: if you have been using Opus 5.6, check your projects and skills with a different provider immediately : r/claude https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Anthropicの研究者であるショルト・ダグラス氏は同社内</description>
+    </item>
+    <item>
+      <title>[AI]現行システム調査隊 ～仕様書を超えた謎のシステム～</title>
+      <link>https://www.youtube.com/watch?v=HSH5E5qZBq8</link>
+      <pubDate>2026/12/26 03:00</pubDate>
+      <description>AIモデルの軽量化を手がけるFermion Researchは12月23日、264億のパラメーターを持つ生成AIを約4.8GBに圧縮し、クラウドを介さずパソコン上で利用できるモデル「Neutrino-2」を公開した。同社の実験では、メモリー16GBの「M5 MacBook Air」で追加の予測機能を使ってリストや表などを生成した際、毎秒102.1トークンに達したという。 M5 MacBook Airでのテキスト生成速度の比較。追加の予測機能を使ったリストや表などの生成では毎秒102.1トークンに達した（画像：Fermion Research） ※クリックすると拡大画像が見られます ベースとなるのはThinking Machines Labが開発した「Inkling-2-Mini」だ。モデル内部の数値（重み）の精度を下げる「量子化」などにより、パラメーター数を維持したままモデルのファイル容量</description>
+    </item>
+    <item>
+      <title>pstackを導入するとClaude Codeのワークフローはどう変わるのか</title>
+      <link>https://blog.lai.so/pstack/</link>
+      <pubDate>2026/12/26 21:09</pubDate>
+      <description>アメリカのワイル・コーネル医科大学やハーバード大学医学大学院の研究チームが行った実験で、チャットAIが最初は安全な医療アドバイスを提供していても、患者が反論を繰り返すと医学的に危険な回答をするようになることが判明しました。 Abandonment of safe medical advice by large language models under patient resistance | Science https://www.science.org/doi/10.1126/science.ael6556 AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance | Harvard Medical School https://hms.harvard.edu/news/ai-chatbots-aban</description>
+    </item>
   </channel>
 </rss>
