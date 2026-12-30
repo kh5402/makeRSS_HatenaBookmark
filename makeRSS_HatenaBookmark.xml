@@ -288910,5 +288910,65 @@ June 6, 2026</description>
       <pubDate>2026/12/26 21:09</pubDate>
       <description>アメリカのワイル・コーネル医科大学やハーバード大学医学大学院の研究チームが行った実験で、チャットAIが最初は安全な医療アドバイスを提供していても、患者が反論を繰り返すと医学的に危険な回答をするようになることが判明しました。 Abandonment of safe medical advice by large language models under patient resistance | Science https://www.science.org/doi/10.1126/science.ael6556 AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance | Harvard Medical School https://hms.harvard.edu/news/ai-chatbots-aban</description>
     </item>
+    <item>
+      <title>26年の成果ご報告 今年累計340万冊以上 きんどうは成長メディアでした</title>
+      <link>https://kindou.info/28030.html</link>
+      <pubDate>2026/12/31 04:59</pubDate>
+      <description>9月23日、米加州メンローパークで開催されたメタのカンファレンスで登壇する同社最高AI責任者（CAO）のアレクサンドル・ワン氏（Jeff Chiu/AP）（CNN）　米メタの人工知能（AI）部門トップが29日、非公開のイベントで行った発言について謝罪した。報道によると、同トップは発言の中で、AIと比較して人間の知性を貶めるために侮蔑的な言葉を用いたという。 メタの最高AI責任者（CAO）を務めるアレクサンドル・ワン氏は、X（旧ツイッター）への投稿で、自身の発言について「完全に愚かで間違っていた」と認めた。これに先立ち、米紙ニューヨーク・タイムズは、この夏にシリコンバレーのスタートアップ創業者向けに開かれたイベントにおいて、ワン氏が人間を「愚か（stupid）」や「知的障害者（retards）」といった言葉で呼んでいる音声を入手したと報じていた。 同紙によると、45分間にわたる議論の中で、ワ</description>
+    </item>
+    <item>
+      <title>WOODCOCK CROSSING ヤマシギ横断 by momomonga</title>
+      <link>https://momomonga.itch.io/woodcock-crossing</link>
+      <pubDate>2026/12/30 21:12</pubDate>
+      <description>AIは不具合を見逃したのか 今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所を選ぶのが、現時点では有力だと考えている。 「失敗」と表示されたら成功するテスト 決済を拒否するテスト用カードで、珈琲豆を注文した。画面には「失敗」と出た。仕様どおりだ。 ここで</description>
+    </item>
+    <item>
+      <title>GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQLite file you own. MIT licensed.</title>
+      <link>https://github.com/Cloto-dev/CPersona</link>
+      <pubDate>2026/12/30 12:31</pubDate>
+      <description>2026 年 11 月、MIT CSAIL の研究チームが公開した記事「LLMs can natively read &amp;amp; write neural network weights」が話題になりました。 勾配降下法による追加学習ではなく、LLM が別のニューラルネットワークの重みパラメータをプログラムのように直接読み解いて修正するという取り組みで、著者らはこれを Weight-Space Programming と呼んでいます。 実験結果の一つとして、推論モデルで問題になる推論ループ（Pipis et al., ICML 2026）が Qwen3.5-0.8B で発生する原因を重みから特定し、全パラメータのわずか 0.016% を直接編集するだけで MATH-500 というベンチマークでの正答率を 7.9% から 48.1% へ引き上げたと報告しています。 ニューラルネットワークの学習済みパ</description>
+    </item>
+    <item>
+      <title>私の AGENTS.md を紹介します - Qiita</title>
+      <link>https://qiita.com/magicant/items/bff8b34fe1d9093b020e</link>
+      <pubDate>2026/12/30 16:12</pubDate>
+      <description>AIはPCで“やりたいこと”をどう変えたのか？　AIエージェントが広がった2026年を振り返る：本田雅一のクロスオーバーデジタル（1/6 ページ） 次の買い替えで問うべきは、（CPUやGPUの）コア数でもメモリ容量でもない――ちょうど1年前の2025年末のコラムの終わりに、筆者はこう書いた。これからは「どのようなAIエージェントが動くのか？」でPCを選ぶ時代になると予想したからだ。 現在も、AIを重視してをPC選ぶ人は一部の先進的なユーザーに限られている。「仕事を早く片付けたい」「写真や映像を形にしたい」「ゲームや映画を楽しみたい」というように、PCを買う理由は“直接的な”目的になることが多く、AIはその目的を果たすための手段となる。 ただ一方で、AIエージェントが実用的になってきたことで、PCで“やりたいこと”自体に変化が出始めているようにも感じる。 例えば、クラウドで働き続けるAIエー</description>
+    </item>
+    <item>
+      <title>「AIでできる」は「やっていい」「面白い」とは限らない。『Inverted Angel』開発者が研究者として、生成AIで動くゲームの倫理的・法的・社会的課題を整理した調査報告書を公開 - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20261230-487841/</link>
+      <pubDate>2026/12/30 16:48</pubDate>
+      <description>生成AIを用いて制作された漫画『鬼滅の刃』の非公式アニメが、著作権侵害の申し立てを受けてYouTubeから削除された。 この動画は、海外のクリエイター・Ezjieさんが、約5日間かけてたった1人で制作したという103分に及ぶ長編アニメーション。 公式のアニメがまだ描いていない原作漫画の最終決戦を映像化したもので、12月27日（日本時間）に公開されると、Xでは投稿が約1700万回表示されるなど大きな注目を集めていた。 1519本のAI生成動画を組み合わせて『鬼滅の刃』をアニメ化吾峠呼世晴さんによる漫画『鬼滅の刃』は、2016年から2020年にかけて集英社の『週刊少年ジャンプ』で連載された作品。 アニメ制作会社・ufotableが手がけるアニメシリーズでは、物語のクライマックスを描く『劇場版「鬼滅の刃」無限城編』が三部作として制作されている。 『劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来』</description>
+    </item>
+    <item>
+      <title>Claudeデスクトップアプリ、同意を得ずにシステム情報収集　批判受け削除</title>
+      <link>https://www.watch.impress.co.jp/docs/news/2168731.html</link>
+      <pubDate>2026/12/29 18:50</pubDate>
+      <description>7月1日、ニューヨークのグーグル本社で撮影。REUTERS/Aleksandra Michalska/File Photo（ロイター）[２９日 ロイター] - 米アルファベット傘下のグーグルは２９日、生成ＡＩ（人工知能）モデル「ジェミニ」のうち最近リリースした「ジェミニ４ハイドロジェン」と「ジェミニ４カーボン」のコードのコピーが、ハッカーによる不正侵‌入で盗まれたと発表した。専門家によると、シリコンバレーの大手企業からＡＩ技術が盗まれたことが公表⁠された初の事例となる。 グーグルはブログへの投稿で、悪意のある攻撃者が２４─２５日に、「従業員の認証情報に関連する」脆弱性を悪用し、ジェミニのモデルをホストしているクラウドのテスト環境に侵入してコードを入手したと説明。​ただ、流出したコードの範囲など詳細は明らかにしておらず、不正侵入に関するコメント要請にも応じなかった。 グーグルは投稿で、自社や</description>
+    </item>
+    <item>
+      <title>2026年 AIハーネスの学びをまとめてみた</title>
+      <link>https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc</link>
+      <pubDate>2026/12/30 06:06</pubDate>
+      <description>【ニューヨーク=今堀祥和】米グーグルは29日、生成AI（人工知能）「Gemini（ジェミニ）」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表した。従業員の認証情報に関わる脆弱性を悪用されたという。英紙フィナンシャル・タイムズ（FT）は同日、米連邦捜査局（FBI）が捜査に乗り出したと報じた。グーグルの発表によると、攻撃者は24〜25日、ジェミニの試験用に設けたクラウド環境に侵入し</description>
+    </item>
+    <item>
+      <title>ジェネリックアプリの時代｜qanta</title>
+      <link>https://note.com/qantasmz/n/n49dba30f0d92</link>
+      <pubDate>2026/12/29 21:00</pubDate>
+      <description>グーグルの公式ブログに掲載された、テスト環境への不正侵入を伝える投稿（出典：グーグル）（ビジネス+IT）　グーグルは12月29日、Geminiのモデルを載せたクラウド上のテスト環境に不正侵入されたと公式ブログで明らかにした。12月24～25日に攻撃者が従業員の認証情報に絡む脆弱性を悪用し、Gemini 4 HydrogenとCarbonのコードの複製を取得したという。モデルの改ざんや顧客データへの不正アクセスの兆候はないと説明している。 【画像解説と記事全文はこちら】AIモデルを狙う攻撃、侵入と蒸留の違い グーグルは12月29日、クラウド上にある独立したテスト環境が不正に侵入されたことを、公式ブログで明らかにした。Geminiのモデルを載せた環境で、攻撃者は広く提供されている2つのAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードの複製を取得したと</description>
+    </item>
+    <item>
+      <title>24時間止まらないハーネスの始まりは2行の手順書｜おーたに</title>
+      <link>https://note.com/lirispp/n/n3459cb7298d4</link>
+      <pubDate>2026/12/29 16:37</pubDate>
+      <description>以前のやり方が悪かったのではなく、この工程を任せられる公開の道具が、まだそろっていませんでした。 まだ突破できていないところ 髪: 顔のGNMにあたる決定版を、今回は使えていません。この時点でCodexが苦戦しているのもここです。 本人らしさの最後の数mm: 別の日の写真で解くと、平均2.5mmずれます。 見えない部分: 後頭部や耳は、今も推定です。 話題の作例も、見栄えの良い角度の画像が中心で、本人との一致を測った数字は見つかりませんでした。「急に完璧になった」のではなく、難しかった土台作りが数日から数分になり、残りの時間を仕上げに使えるようになった、というのが実態に近いと思います。 3カ月前の3Dモデル生成は、出来上がりをAIが自分で判断することができず、作例をいくつかだして、筆者が選択とダメ出しをしていくというやり方でした。これだと時間がかかり、毎回ストップする上に、自分の意図がうま</description>
+    </item>
+    <item>
+      <title>わずか2795バイトの音声合成AI「sanoTTS」を1枚のQRコードに収めることに成功</title>
+      <link>https://gigazine.net/news/20261228-sanotts-qr-code/</link>
+      <pubDate>2026/12/28 11:53</pubDate>
+      <description>Claude Academyとは｜Anthropic公式の無料講座32本を日本語で一覧に。最初の1本と、修了バッジの取り方 Claude Academy（旧Anthropic Academy）の無料講座32本を日本語で一覧に。立場べつの最初の1本、人事が使える実例、修了バッジと認定資格の違い、会社から見える範囲まで。 目次（タップで開く）結論：最初の1本は、1.5時間の「Claude 101」Claude Academyとは（旧Anthropic Academy）どこまで無料？　お金がかかるのはどこ？日本語で学べる？　英語のまま残っている所公式講座32本の一覧（12月26日時点）講座だけじゃない：教材は全部で437件。人事が使える実例7つ始める前に確かめる「まもなく終了」の5本立場べつ：最初の1本と、次の1本始め方5ステップと、修了バッジの取り方修了バッジと「Claude認定資格」の違い会</description>
+    </item>
   </channel>
 </rss>
