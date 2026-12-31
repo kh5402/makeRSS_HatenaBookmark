@@ -289174,5 +289174,50 @@ June 6, 2026</description>
       <pubDate>2026/12/24 19:03</pubDate>
       <description>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. 今回のモデルと, 試した版 Muse Glimmer 1.5 30B は, Meta が重みを公開した約30B のモデルです（Apache 2.0）. 一部だけを使って計算を減らす MoE ではなく, 毎回すべての重みを使う作りなので, VRAM に載りきるかどうかが速さに直結します. 公式の GGUF は 4bit で 14.61 GiB. 12GB には載りません. そこで, 次の版を比べました. 公式 4bit: 14.61 GiB. 載らない分は CPU 側で計算 2bit（IQ2_XS）: 10.23 GiB. 研究グループ ISTA-DASLab が,</description>
     </item>
+    <item>
+      <title>2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先</title>
+      <link>https://note.com/teba_eleven/n/n33d4e23ac125</link>
+      <pubDate>2026/12/31 23:55</pubDate>
+      <description>ポケモンが描かれたマンホール「ポケふた」の写真や場所を集める個人サイトを、2025年後半から作ってきました。この1年の開発と運営を振り返ります。 TL;DR ・趣味で撮りためたポケふたの写真が増え、眠らせておくのはもったいないので、管理したいと思ってサイトを作りました。 ・全国約500基のポケふたの写真が集まり、非公開分も含めた写真は約2万枚になりました。 ・公式ページの停止中、関連サイトへの検索流入と広告収入が一時的に増えました。復旧後はピークから落ち着いた一方、運営費だけは元の水準に戻らず、今は赤字です。 はてブで応援していただけると、開発の励みになります！ ポケふた写真館 ※pokefuta.comは非公式のファンサイトです。以下の金額は2026年12月31日時点で確認した数字で、推定収益と費用は区別して書きます。 利用規約では、投稿の権利は投稿者に残り、サイトの運営・表示・紹介に必</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト</title>
+      <link>https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/</link>
+      <pubDate>2026/12/31 22:25</pubDate>
+      <description>生成AIの普及により、調べ物のやり方は、検索エンジンを使ったキーワード検索からチャットbotへの質問へと移行しつつある。この変化が学習にどのような影響を与えるのかを調べるため、研究チームが「栄養と食事の計画」をテーマにした比較実験を行った。 参加者80人（最終35人）をChatGPTを使うグループと、従来のGoogle検索を使うグループに分けて8日間の学習を行わせた。なおGoogle検索はAIによる要約を無効化させて行った。 その結果、ChatGPTを使ったグループの方がGoogle検索を使うグループよりも学習効果が低い傾向が示された。特に、学んだ知識を応用したり、複数の情報を比較評価したりする力に差が表れた。 ChatGPTを使ったグループの学習効果が低かった背景には、生成AIならではの情報の偏りと、ユーザーの行動変化という2つの要因が関係している可能性を指摘している。 第1に、Chat</description>
+    </item>
+    <item>
+      <title>みんな現状維持が良い。 AIが仕事を奪う恐怖の消費構造</title>
+      <link>https://anond.hatelabo.jp/20261231134748</link>
+      <pubDate>2026/12/31 14:09</pubDate>
+      <description>独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作れることや、安全に運用するための設計の考え方は参考になると思い、記事としてまとめました。 なお、記事内のスクリーンショットはすべてダミーデータで撮影したものです。 受信トレイとメール詳細の画面（ダミーデータ） 自作メールボックスにすると何が嬉しいのか#Gmail などの定番サービスがある中で、あえて自分のメールボックスを Cloudflare 上に作るメリットは大きく 3 つあります。 1. AI で自分好みの便利機能を自由に足せる#Cloudflare の Worker</description>
+    </item>
+    <item>
+      <title>こころとつながる｜認知行動療法のセルフケアツール｜Fig lab</title>
+      <link>https://figlab-practice.shrewdlyre16.chatgpt.site/</link>
+      <pubDate>2026/12/30 22:08</pubDate>
+      <description>こんばんは、きんどうです。 先日、出版社WebメディアのPVが自社サイトでも配信先でも減っている、という分析を読みました。2021年度と比べて中央値で61%*まで落ちているようですね。検索で答えが完結する「ゼロクリック化」や、AIによる要約の影響が話題になっております。 それを受けて、じゃあきんどうはAI時代に対応するぜ！とリニューアル計画を進めていますが、年末のまとめとしてお得意様であります読者殿にメディアとしての現状を共有しておきます。 まずドヤ顔いたしますがWebメディアとしては昨年から大幅成長をしてまして「きんどうはいま伸びております」。これも普段から贔屓にしていただいております皆様のおかげでございます。12/30時点で累計340万冊以上。さすがに今日明日で大きなのきても350万は無理かなぁ……。 では、個人メディアであるkindou.infoについて数字を出していきますね。薄々、</description>
+    </item>
+    <item>
+      <title>「AIくささ」の指摘まとめ 2026年版 - Qiita</title>
+      <link>https://qiita.com/piijey/items/5e60a15028b305d2f285</link>
+      <pubDate>2026/12/30 15:11</pubDate>
+      <description>2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。 Open Notebook https://www.open-notebook.ai/ GitHub - lfnovo/open-notebook https://github.com/lfnovo/open-notebook ・目次 ◆Open Notebookでできること ◆対応AIモデルと運用上の注意点 ◆Open No</description>
+    </item>
+    <item>
+      <title>国立情報学研究所・新井紀子教授「AIは倫理を過小評価、長期視点が欠如」 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUE024920S6A201C2000000/</link>
+      <pubDate>2026/12/30 20:10</pubDate>
+      <description>年末長期休暇に入ったので、ITエンジニア諸氏もそうだと思うがAIエージェントのトークンを燃やして今のAIの現状を調査して驚愕している。 今やコーディングの能力や設計のセンスについては完全にAIが優位となっており、人間が頑張って手書きする意味というのは完全に消失したと言える状況だ。 2027年は運用業務など、エンジニアが手放すことを恐れていた業務に対してもAIに委ねることで大きな成果を出す会社が出てくるだろう。 現時点ではそのような判断をする会社は蛮勇著しく見えるが、あとから見れば正当な決断だったと思われるだろう。 AIに奪われる仕事の順序としては、プログラミング→テスト・検証→障害復旧・運用業務→プランニング(どういう順序で作るか)→プロダクトマネジメント(何を作るか)の順だろう。 なので2027年は開発プロセス全体の勘所を把握しているエンジニアの価値がギリギリ残る年なのだと思う。おそらく</description>
+    </item>
+    <item>
+      <title>メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる（CNN.co.jp） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/1ecf1eab4e21802a8b6b4025bb15b0c3d8630f7e</link>
+      <pubDate>2026/12/30 23:08</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/2baf4cb364876b855fefe5454f354a37ad114c91/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fforest.watch.impress.co.jp%2Fimg%2Fwf%2Flist%2F2168%2F748%2Fwm7.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
   </channel>
 </rss>
