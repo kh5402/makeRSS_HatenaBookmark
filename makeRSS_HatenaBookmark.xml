@@ -289057,5 +289057,122 @@ June 6, 2026</description>
       <pubDate>2026/12/26 22:21</pubDate>
       <description>7年ぶり？に買ってよかったもの記事を書きます。 2025年はマンション買ってリノベしたこともありベストバイ的なものが大量にあったのですが書き損ねた。 今年めっちゃ買ったわけではないものの、諸々のAIのおかげで購入品リストアップ・リンク作成などの工数が大幅に減らせそうだったので書いてみました。 ガジェット・デジタル Dell 4Kモニター U2725QE Google Fitbit Air（Obsidian・ステンレスバックル） Teenage Engineering EP-133 K.O. II（サンプラー） CMF by Nothing Buds Pro 2 Samsung Galaxy Z Fold8（クリーム） Spigen Galaxy Z Fold8 ケース エアスキン・マグフィット CIO ケルベロス 巻き取り式 USB-C ケーブル リール 家電・生活 Shark EVOPO</description>
     </item>
+    <item>
+      <title>無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応</title>
+      <link>https://gigazine.net/news/20261231-crawl4ai/</link>
+      <pubDate>2026/12/31 15:08</pubDate>
+      <description>自分が作ったOSSが、ある日100倍速くなった。使っている人たちも喜んでいる。 うれしい話のはずですが、「ccusage」作者のryoppippiさんはそのとき、こう思ったそうです。 なるほど、じゃあ俺は手でコードを書くのは終わったんだな 2026年5月の話です。今年は、エンジニアの仕事の前提が変わるようなことが、次々に起きた一年でした。 こんにちは。ポッドキャスト「はろーわーるど！」のYuyaです。そんな一年の締めくくりに、特別企画「Fantastic 5 +1」で、AI駆動開発をリードする6人と話しました。 最初に告知したのは、こちらの5人です。 この投稿に「つよ」と返信してくれたのが、冒頭のryoppippiさん。僕が「シークレット枠で是非！」とお誘いして、番外編の「＋1」として登場してもらいました。 ryoppippiさん：ccusage作者、RorkのFounding Engin</description>
+    </item>
+    <item>
+      <title>6年前に書いたAIについてのブコメに、472ページほど追記しました - モフモフ社長の矛盾メモ</title>
+      <link>https://okayasu.hatenablog.jp/entry/2026/12/31/130900</link>
+      <pubDate>2026/12/31 13:59</pubDate>
+      <description>One of the simplest ways to predict the next word is through the bigram language model. It works by constructing a table where every row represents the probability of the next word given the current word. With this table, you can simply look at the current word’s row and sample from it. For example, given the sentence The capital of France is, you can look at the is row and take the next word acco</description>
+    </item>
+    <item>
+      <title>[解説] インムライオン作り隊 ～誰でも作れる簡単な淫ミュアレンジ～</title>
+      <link>https://www.nicovideo.jp/watch/sm47226611</link>
+      <pubDate>2026/12/30 10:10</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/648ce891c60878aba4795a6d4cf36f5a9f4a881e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F642%2F1.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>2026年、AIとソフトウェア開発の現在地｜すてぃお</title>
+      <link>https://note.com/suthio/n/n19184f0b19e5</link>
+      <pubDate>2026/12/31 12:32</pubDate>
+      <description>AIを使って数学の未解決問題を解いたという報告が相次いでいます。コロンビア大学の構造生物学者であるモハメド・アルクライシ氏は、タンパク質の立体構造を予測するAI「AlphaFold」の登場で自身の研究テーマが大きく変わったとして、科学系メディアのQuanta Magazineで数学者にアドバイスを送っています。 A Protein-Folding Expert Would Like a Word With Mathematicians | Quanta Magazine https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ 2026年11月、Anthropicの数学者であるレベント・アルポゲ氏が同社のAI「Claude」と共に数学の難問「</description>
+    </item>
+    <item>
+      <title>PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/31/2000004474/</link>
+      <pubDate>2026/12/31 10:45</pubDate>
+      <description>2026年12月29日08:00 「AIは責任を取れない」で思考停止させないための、有限責任AI制度というアイデア カテゴリガバナンス businesslaw Comment(0) 「AIには責任が取れないから、重要な意思決定を任せるわけにはいかない」 「AIがどれだけ賢くなっても、最後は人間が責任を取らなければならない」 生成AIのビジネス活用に対するガバナンスの議論がかまびすしい昨今、この議論を落ち着かせるためのお決まりの台詞となっているのがこれです。 しかし、2026年末段階ですでにAIは人間の知能を超えつつあるだけでなく、人間がその回答の正しさを直ちには評価・検証できない域にまで達してしまいました。そのような状況下、私には、「AIは責任を取れない」「人間だけが責任を取れる」という前提自体が、新しい制度を考えるうえでの思考停止になってしまっている面もあるように思われて仕方ありません。</description>
+    </item>
+    <item>
+      <title>AIエージェント時代の「育てる」と自責と他責｜a null-sensei</title>
+      <link>https://note.com/goroman/n/n53e578494c6a</link>
+      <pubDate>2026/12/31 09:53</pubDate>
+      <description>アメリカのIT大手「グーグル」の生成AI「Gemini」のプログラムのコードがサイバー攻撃で外部に流出し、グーグルはAIを守るには幅広い連携が必要だと訴えています。 グーグルの親会社が30日までに…</description>
+    </item>
+    <item>
+      <title>グーグル、最新AI「Gemini 4」のコード流出　マスクらAI企業トップ5人が2月に米議会の公聴会へ | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title>
+      <link>https://forbesjapan.com/articles/detail/110247</link>
+      <pubDate>2026/12/31 06:06</pubDate>
+      <description>・垢BAN、無断購入、住所バレなど、MetaのAIエージェント「Muse」のやらかし報告と自衛策をまとめて紹介 ・悪意のある第三者がMuseを操る仕組みや「毒スキル」の危険性、AIにパスワードを見せずにログインさせる方法も解説 ・すでにMuseを使っている人が今日のうちに見直したい6つの設定と、やらかされてしまったときの対処法も こんばんは、スタジオ真榊です。今回は、このところ毎日のように「やらかし報告」が流れてくるMetaのAIエージェント「Muse」（ミューズ）の注意喚起記事です。 先日は、エージェントを騙してマルウェアを実行させる「毒スキル」が蔓延していた件をまとめたばかり。あちらは偽物のスキルさえ入れなければ避けられる話でしたが、Museの場合は、普通に使っているだけで「Googleアカウントがロックされた」「高額なポーチを注文された」「知らない人に住所を教えられた」といった報告が</description>
+    </item>
+    <item>
+      <title>AI 時代の開発と「形式検証」 〜 なぜ今 形式検証なのか 〜 | ドクセル</title>
+      <link>https://www.docswell.com/s/3402128/K3JP6M-2026-12-29-214841</link>
+      <pubDate>2026/12/31 09:11</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/7604b82145049d480cddafce52aa4a90f388e73e/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fpc.watch.impress.co.jp%2Fimg%2Fpcw%2Flist%2F2168%2F677%2Fkaimono.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>2026年、変わったこと・変わらなかったこと - しゅみは人間の分析です</title>
+      <link>https://non117.com/entry/2026/12/31/040905</link>
+      <pubDate>2026/12/31 06:09</pubDate>
+      <description>Model 7は12問すべてで満点を獲得した。五回実験を行い、五回とも全問満点だった。採点にはAIを使用している。さらに、人間の数学者によって11月に解決されたばかりのいくつかの数学の問題についても、CoTを使用せずに独力で解答を導き出した。Mythos 5.2やModel 4が同じ問題を解くために8万〜12万5000トークンの推論を必要とした例さえある。[4] 図2途中の推論を書き出さずに問題を解く能力の推移。Mythos 5.2をゼロとし、それまでの進歩の何年分に相当するかを縦軸にとっている。 METR, 2026　原図 ↗ METRの推計によれば、CoTを使用せずに50％の確率で達成できる仕事の長さ（Time Horizon）は、人間の専門家が同じ仕事に要する時間に換算すると、Mythos 5.2からModel 7で約10〜50倍に伸びた。ちなみに、それ以前のOpus 4.5からMy</description>
+    </item>
+    <item>
+      <title>プログラマ廃業へのカウントダウン</title>
+      <link>https://anond.hatelabo.jp/20261230233652</link>
+      <pubDate>2026/12/31 00:04</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/565d8acabb1783064b94ffb82855342eaf14c929/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Fwww.watch.impress.co.jp%2Fimg%2Fipw%2Flist%2F2168%2F741%2Fg01.jpg');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出</title>
+      <link>https://gigazine.net/news/20261230-google-gemini-attack/</link>
+      <pubDate>2026/12/30 17:00</pubDate>
+      <description>9月23日、米加州メンローパークで開催されたメタのカンファレンスで登壇する同社最高AI責任者（CAO）のアレクサンドル・ワン氏/Jeff Chiu/AP （CNN） 米メタの人工知能（AI）部門トップが29日、非公開のイベントで行った発言について謝罪した。報道によると、同トップは発言の中で、AIと比較して人間の知性を貶めるために侮蔑的な言葉を用いたという。 メタの最高AI責任者（CAO）を務めるアレクサンドル・ワン氏は、X（旧ツイッター）への投稿で、自身の発言について「完全に愚かで間違っていた」と認めた。これに先立ち、米紙ニューヨーク・タイムズは、この夏にシリコンバレーのスタートアップ創業者向けに開かれたイベントにおいて、ワン氏が人間を「愚か（stupid）」や「知的障害者（retards）」といった言葉で呼んでいる音声を入手したと報じていた。 同紙によると、45分間にわたる議論の中で、ワ</description>
+    </item>
+    <item>
+      <title>Claudeデスクトップアプリ、同意を得ずにシステム情報収集　批判受け削除（Impress Watch） - Yahoo!ニュース</title>
+      <link>https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa</link>
+      <pubDate>2026/12/30 06:51</pubDate>
+      <description>Long-term memory for AI agents, in one SQLite file you own. CPersona is an MCP server that lets Claude Code, Codex, Claude Desktop, Cursor, VS Code or any other MCP client remember what you decided, why, and what happened last time — across sessions. 日本語 · Website · Documentation · Getting Started · Tools · Discussions The built-in dashboard, showing a sample store of 72 fictional memories. Every</description>
+    </item>
+    <item>
+      <title>ARTEX と AI 搭載レッド チームツール：防御者が知っておくべきこと</title>
+      <link>https://unit42.paloaltonetworks.com/ja/artex-and-ai-powered-red-teaming-tools/</link>
+      <pubDate>2026/12/30 14:34</pubDate>
+      <description>2026 年 11 月、MIT CSAIL の研究チームが公開した記事「LLMs can natively read &amp;amp; write neural network weights」が話題になりました。 勾配降下法による追加学習ではなく、LLM が別のニューラルネットワークの重みパラメータをプログラムのように直接読み解いて修正するという取り組みで、著者らはこれを Weight-Space Programming と呼んでいます。 実験結果の一つとして、推論モデルで問題になる推論ループ（Pipis et al., ICML 2026）が Qwen3.5-0.8B で発生する原因を重みから特定し、全パラメータのわずか 0.016% を直接編集するだけで MATH-500 というベンチマークでの正答率を 7.9% から 48.1% へ引き上げたと報告しています。 ニューラルネットワークの学習済みパ</description>
+    </item>
+    <item>
+      <title>AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果</title>
+      <link>https://gigazine.net/news/20261230-ai-predict-risk-of-death/</link>
+      <pubDate>2026/12/30 08:25</pubDate>
+      <description>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介します。1 (記載の内容は 2026 年 12 月 30 日時点のものです。最新の AGENTS.md とは異なる可能性があります。私の AGENTS.md は英語で書いてある部分がありますが、この記事内での引用は日本語に直してあります。) 作業の前提条件を一致させる</description>
+    </item>
+    <item>
+      <title>表のブクマを真似してmuseにIMEを作らせたら一日でメインIMEになった</title>
+      <link>https://anond.hatelabo.jp/20261229224136</link>
+      <pubDate>2026/12/29 22:46</pubDate>
+      <description>不正アクセスがあったのは12月24日と25日。GeminiのAIモデルを置いていた独立したクラウド上の試験環境が狙われた。攻撃者は従業員の認証情報に関わる脆弱性を悪用し、2モデルのコードのコピーを入手したという。 2モデルはいずれも11月に一般向けの提供が始まった。Hydrogenは日常的な作業を効率よくこなすモデルとして11月12日に発表された。高度な推論を得意とするCarbonは同月10日に、Geminiアプリの有料プラン「Google AI Ultra」の加入者などへの提供が始まった。 Googleは攻撃者による試験環境へのアクセスを遮断した。モデルの改ざんや内部関係者の関与を示す形跡はなく、未発表の次世代モデルを含む他のモデルにもアクセスされた形跡はないという。 親会社の米Alphabetも同日、米証券取引委員会（SEC）に提出した報告書で不正アクセスについて明らかにした。Goog</description>
+    </item>
+    <item>
+      <title>Mac miniとTailscaleでAIを常時起動する構成のセキュリティ設定を、Tailscale公式ドキュメントで検証 | Velumesh</title>
+      <link>https://velumesh.jp/blog/blog-2026-12-29.html</link>
+      <pubDate>2026/12/29 18:52</pubDate>
+      <description>米Googleは12月29日（現地時間）、サイバー攻撃を受け、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。親会社の米Alphabetは同日付で、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。 攻撃は12月24日から25日にかけて発生した。攻撃者は従業員の認証情報に関連する脆弱性を悪用し、Geminiモデルを稼働させていた独立したクラウドテスト環境に侵入。既に広く提供されている上記2つのAIモデルのコードのコピーを入手したという。流出したコードにモデルの重み（学習によって得られたパラメータ）が含まれているかどうかは明らかにしていない。 Googleのセキュリティチームは、攻撃者によるテスト環境へのアクセスを遮断した。現時点で、モデルの改ざんや内部関係者の関与、顧客データ、ユーザーデー</description>
+    </item>
+    <item>
+      <title>AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢</title>
+      <link>https://gigazine.net/news/20261228-amazon-instinct/</link>
+      <pubDate>2026/12/28 21:19</pubDate>
+      <description>OpenAIが、クラウドAI支援開発環境「Codex Cloud」に、iPhone・iPadアプリをその場で操作して試せるライブプレビューを追加しました。 作りたいアプリを言葉で説明すると、チャットの横に動くプレビューが現れ、触って確かめながら修正を指示できます。 Xcodeのセットアップは不要。iPhoneだけでもiPhoneアプリを試作してテストできるようになりました。 iPhoneで指示、そのままiPhoneでテストCodex Cloudは、コードの作成から実行、テストまでをOpenAIが管理するクラウド上のコンピューターで進めるサービス。 作業はクラウド側で続くため、手元のパソコンがスリープ中でも止まりません。同じタスクをデスクトップ、ウェブ、モバイルで引き継げます。 スマートフォンでは、ChatGPTアプリでCodexを開き、クラウド環境を選んで始めます。 新機能の使い方は、Co</description>
+    </item>
+    <item>
+      <title>AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜</title>
+      <link>https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective</link>
+      <pubDate>2026/12/24 19:03</pubDate>
+      <description>私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. 今回のモデルと, 試した版 Muse Glimmer 1.5 30B は, Meta が重みを公開した約30B のモデルです（Apache 2.0）. 一部だけを使って計算を減らす MoE ではなく, 毎回すべての重みを使う作りなので, VRAM に載りきるかどうかが速さに直結します. 公式の GGUF は 4bit で 14.61 GiB. 12GB には載りません. そこで, 次の版を比べました. 公式 4bit: 14.61 GiB. 載らない分は CPU 側で計算 2bit（IQ2_XS）: 10.23 GiB. 研究グループ ISTA-DASLab が,</description>
+    </item>
   </channel>
 </rss>
