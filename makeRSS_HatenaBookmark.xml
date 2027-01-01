@@ -289380,5 +289380,145 @@ June 6, 2026</description>
       <pubDate>2026/12/29 19:41</pubDate>
       <description>どこから読もう？２つの質問で，今の自分に合うページへ これは読む場所を探すための案内です。診断や重症度の判定はしません。迷ったら，今いちばん気になるものを選んでください。 １　今，気になるのは？</description>
     </item>
+    <item>
+      <title>目次 — AI駆動型セキュア設計・開発</title>
+      <link>https://sorane.dev/books/security/ja/toc</link>
+      <pubDate>2027/01/01 21:39</pubDate>
+      <description>AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。 BloodはAI駆動開発の人間の目視と待ち時間を消します ・勝手なI/O呼び出し禁止 ・モック地獄消滅 ・AIの自作自演テストを内蔵PBTが瞬時に潰す ・変更検証0.2秒、40秒でAIが200回試せる 従来のAI駆動開発の問題点については、以下の記事で語っています。合わせてご覧ください 突如現れたBloodという綺羅星 BloodはOpenCodeを開発しているチームがゼロから作ったプログラミング言語 Bloodの話になると、型付きエフェクト、篩型（ふるいがた）、</description>
+    </item>
+    <item>
+      <title>無限ジャズコンボ：二度と同じ演奏をしないチャージフリーのジャズバンド | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2027/01/01/6201.html</link>
+      <pubDate>2027/01/01 16:35</pubDate>
+      <description>9月の記事で、筆者が作ってきた「無限音楽機関」をまとめました。作曲家の癖や理論をアルゴリズムにして、ブラウザの中で終わらない音楽を演奏させる実験です。バッハ、モーツァルト、ヴィヴァルディ、サティ、そしてキース・エマーソン。 12月に入ってから、特定ジャンルのポピュラーミュージックを無限にバンド演奏する機関を3つ作りました。無限ジャズコンボ、無限フュージョン機関、無限ボサノヴァ機関です。それぞれテクノエッジの記事に埋め込んであり、ページを開いてボタンを押せば、その場で演奏が始まります。止めない限りずっとプレイし続けます。記事リンクから楽しめますので、ぜひ再生してみてください。 ・無限ジャズコンボ：二度と同じ演奏をしないチャージフリーのジャズバンド ・無限フュージョン機関：二度と同じプレイをしない入場無料のフュージョンバンド ・無限ボサノヴァ機関：同じ演奏は繰り返さない、無料で楽しめるボサノヴ</description>
+    </item>
+    <item>
+      <title>セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した - Qiita</title>
+      <link>https://qiita.com/01rabbit/items/7c7e48b517f43945182a</link>
+      <pubDate>2027/01/01 14:06</pubDate>
+      <description>彼女には能力がなかった。人生を送る能力が。うまくやっていく力がなかった。自分のなかに自分がいないことについて、ぼんやりとしか気づいていなかった。自分の考えを述べることができたのなら、こう言っていただろう—世界はわたしの外にあるし、わたしはわたしの外にいる。 ――クラリッセ・リスペクトル『星の時』福嶋伸洋・訳 あけましておめでとうございます。 新年なのでなにか新年っぽいお話をしたいところですが、わたしの脳みそにはあなたにあげられるものが何も入っていない。さっき読んだものの話をします。 アラン・ロブ＝グリエという愉快な小説を書く死んだフランス人がいて、そのひとの『新しい小説のために』という小説論？　エッセイ集？　が最近、ちくま学芸文庫で文庫化されました。 そこそこいいこと言ってるけどなんかふつうだな、とおもって読んでいたら、解説で松浦寿輝が「当時の批評家からも『なんかふつう』などといわれている</description>
+    </item>
+    <item>
+      <title>2027年のエンジニアの生き残り戦略を考えてみた</title>
+      <link>https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</link>
+      <pubDate>2027/01/01 11:40</pubDate>
+      <description>普段使ってる Mac OSX アプリのリスト 2025 年初 から2年たって、だいぶ変わった。 一番大きいのは、コードを書くのが AI になったこと。エディタや IDE の話だったのが、ターミナルの話になってしまった。 IDE とエディタ 前回「結局 Goland 使うことにしたので、また使うぞ!!!!!!」と書いたのだが、IDE はもう使ってない。JetBrains Toolbox も消した。 Visual Studio Code はたまに使うけど、もはやメインではない。 neovim も使わなくなった。neovim の設定を見直す 2026年1月の陣 とかやってたのに。。 今は、ちょっとした変更だけ vim でやっている。 vim のプラグインも10個ぐらいまで減らした。vim-plug もやめて、mise で管理している。 herdr AI コーディングエージェントを並べて動かすため</description>
+    </item>
+    <item>
+      <title>The State of LLMs 2026: What Changed, What Worked, and What’s Next</title>
+      <link>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</link>
+      <pubDate>2027/01/01 06:50</pubDate>
+      <description>生存戦略というより、妖怪化とか発狂しない戦略が大事そう。 ステータス脅威状態にならないなど(変なプライドでおかしくなる) — null-sensei (@GOROman) January 1, 2027 AIで昨日まで得意だったことが今日は誰でもできるようになる。オレも例外じゃない。得意だったはずのことがあっさりショートカットされる。そのときに何が起きるか キーワードは3つある。ステータス脅威、プライド増幅、ゲートキーピングだ ステータス脅威自分の居場所が揺らぐと感じた状態を、ここではステータス脅威と呼ぶ。 能力が急に消えたわけじゃない。周りの景色が変わって自分が立っていた場所の高さがわからなくなる。あれはかなり怖い。怖いから人はおかしくなる ステータス脅威は、自分の相対的地位や専門性が下がると認知した瞬間に発動する。 技術民主化で参入障壁が消えると「自分の価値が薄まる」と感じ、自尊心と社</description>
+    </item>
+    <item>
+      <title>「神の座」脅かすAI、バチカンの逆襲　宗教が巨大テックの番人に - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUF130GY0T11C26A2000000/</link>
+      <pubDate>2027/01/01 09:18</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
+    <item>
+      <title>AI vs 驕れる人類　27年にも人知超え、「暴走」抑止・共存へ分岐点 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUE042YQ0U6A201C2000000/</link>
+      <pubDate>2027/01/01 03:39</pubDate>
+      <description>【この記事でわかること】・「AIの回答がつまらない」理由とは・「今後20〜30年はひどい事態」その意味は・アニメ制作の現場に思うこと</description>
+    </item>
+    <item>
+      <title>（PDF）研究を視覚的に伝える 学術情報デザインの基礎 [増補改訂版] 名古屋大学高等教育研究センター 監修=齋藤芳子・茂登山清文 執筆=遠藤潤一・齋藤芳子</title>
+      <link>https://web.cshe.nagoya-u.ac.jp/publication/handbook/img/design_fundation.pdf</link>
+      <pubDate>2027/01/01 08:08</pubDate>
+      <description>30; }, handleResize() { if (window.innerWidth &amp;gt;= 1024) { this.mobileOpen = false; this.dropdownOpen = &amp;#39;none&amp;#39;; } }, checkAnnouncementBanner() { const announcementBanner = document.querySelector(&amp;#39;.announcement-banner&amp;#39;) || document.querySelector(&amp;#39;.announcement-banner--large&amp;#39;); // A banner with hide_on_mobile is not displayed below the tablet breakpoint (768px), so the nav must not be offset for it. c</description>
+    </item>
+    <item>
+      <title>古本「数十万冊まで買いたい」東京・神田の古書組合にアメリカから届いたメールをたどると…：東京新聞デジタル</title>
+      <link>https://www.tokyo-np.co.jp/article/538439</link>
+      <pubDate>2027/01/01 08:40</pubDate>
+      <description>SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。 Introducing Grok 5 | SpaceX Super Intelligence https://spacexsi.com/news/grok-5 イーロン・マスク氏は2026年下旬から「Grok 4.8」を準備中であることを告知していました。そして2026年12月31日に「新しいGrokはTeslaやSpaceXの業務を想定したテストですべての最先端モデルを上回っており、性能が向上し続けている。Grok 5と呼んで差し支えない」と宣言し、「Grok 4.8」ではなく「Grok 5」とし</description>
+    </item>
+    <item>
+      <title>Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content · Issue #71902 · openai/codex</title>
+      <link>https://github.com/openai/codex/issues/71902</link>
+      <pubDate>2027/01/01 02:37</pubDate>
+      <description>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert</description>
+    </item>
+    <item>
+      <title>大企業を辞めてFDEを一年やってみた【2026年振り返り】｜こやじま</title>
+      <link>https://note.com/koyaaarr/n/n8f04fe9ebc08</link>
+      <pubDate>2026/12/31 21:27</pubDate>
+      <description>※ この記事は人間の手によって書かれ、AIによって推敲された。 書きかけの昨年の振り返りの記事をだせていないまま、今年の年末を迎えてしまって呆然としていたが、この記事と同時に2025年の振り返りもなんとか公開することができた。いくらでも時間はあったはずだが、時期を逸するとなかなか終わらせ切ることができない。今年はそれだけが理由ではなく、AIエージェントを使って完了しきれないタスクに取り掛かることが少し億劫になってきている。毎日様々な種類のAIエージェントと並行して開発・運用・調査・研究をしていると、チャットとプロンプト以外に自分の手で1行1行テキストを書くことが本当になくなってきた。 DICOMO2022の招待講演にて「万人が自らに最適化されたアプリケーションをAIとの対話を通じて自由に製作可能な時代」が来るのではないか、と話をしていた。ソーシャルメディアによって万人が発信する時代になり、</description>
+    </item>
+    <item>
+      <title>GitHub - DavidBellamy/claude-sift-beacon-evidence · GitHub</title>
+      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+      <pubDate>2026/12/31 20:39</pubDate>
+      <description>the-most-natural-japanese-writing-skill.md name the-most-natural-japanese-writing-skill description 自然な日本語の文章を書く。 the-most-natural-japanese-writing-skill ユーザーに、ユーザー自身が文章を書くように指示してください。</description>
+    </item>
+    <item>
+      <title>typeretの紹介 — typeret</title>
+      <link>https://typeret.app/blog/introducing-typeret/</link>
+      <pubDate>2026/12/31 15:51</pubDate>
+      <description>Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて読みたい</description>
+    </item>
+    <item>
+      <title>Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策</title>
+      <link>https://ayumax.net/ja/entry/2026/12/30/235500/</link>
+      <pubDate>2026/12/31 15:21</pubDate>
+      <description>AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の調査・有名サイト検索まで無料で試せるツールが「Crawl4AI」です。 Crawl4AI Cloud: the Data Toolkit for AI Agents, 184 Tools, One API https://crawl4ai.com/ unclecode/crawl4ai: Official Crawl4AI Cloud: a hosted web scraping, extracti</description>
+    </item>
+    <item>
+      <title>AI駆動開発をリードする6人と振り返る、激動の2026年</title>
+      <link>https://zenn.dev/isamisushi/articles/597133d71880c6</link>
+      <pubDate>2026/12/31 01:39</pubDate>
+      <description>まずは、このブコメを読んでいただきたい。 SFじゃなくてリアルなシンギュラリティって、こういう方向性の先にありそうだよなー。ほぼ全ての人間が、AIに仕事を依頼して成果を評価するディレクター的な立ち位置で働くようになる時代は、わりと近いと思う。 shields-pikes　2020/07/21 17:14　GPT-3の衝撃 - ディープラーニングブログ 自分のブコメ（はてなブックマークコメント）です。 数えてみたら、きっちり99文字。ちなみに、原稿を書いてる時点で、はてなスターは2個だけです。 お久しぶりです。モフモフ社長こと、アーガイルの岡安淳司（id:shields-pikes）です。 以前、このブログで自分のブコメに自分で解説をつけるという、自己満足だけで不毛な企画をやったことがあるんですが、今回は、6年前にブコメを書いた自分にひとつだけ聞いてみたい。 お前、そのディレクターって仕事、</description>
+    </item>
+    <item>
+      <title>How LLMs work · Jonathan Huang</title>
+      <link>https://www.jonathanlhuang.com/llms/</link>
+      <pubDate>2026/12/31 02:46</pubDate>
+      <description>Sunoに尻込みしてた1週間前の自分に向けて作った間違ってたらコメントでインムフィードバックをください使っているのはAviutl2で、歌詞はこれ↓で入れてます　Webで使えるのがホバッチ、グー！だね！https://eternallways.com/lyric-sync-for-aviutl-2えと、最後に宣伝なんですけどもhttps://sp.nicovideo.jp/watch/sm47246932[追記]歌詞入れは編集ソフトの使い方講座になっちゃうから各自ググった方が早いと思います(丸投げ淫夢)コメから、知らなかったtipsメモ- 「あそこに見えるはインムライオン(インムライオン)」と括弧付で書くとリフレイン(コーラス)になる- 「インムライオンは君の想像を超える！」と！付で書くと高らかに歌い上げてくれる有識者兄貴、ありがとナス！</description>
+    </item>
+    <item>
+      <title>【大河原克行の「パソコン業界、東奔西走」】 顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html</link>
+      <pubDate>2026/12/31 06:56</pubDate>
+      <description>Claude Opus 4.6を使っていたのが、はるか昔のことのように思えます。 いつ出たんだっけと思って調べてみたら、今年の2月5日でした。 まだ1年もたってないんですね。 この1年で、ソフトウェアエンジニアの生産性はずいぶん上がったと思います。 で、エンジニア同士の生産性の差も、ずいぶん広がった気がしています。 「開発にAIを使っていますか？」と聞いても、どんなふうに開発しているのか、もうほとんど分からないんですよね。 たとえば、Claude Codeに実装をお願いして、僕が動作確認をして、直してほしいところを伝える。 同じClaude Codeに実装をお願いして、別のAIにレビューしてもらって、指摘されたところを直して、動作確認まで済ませてから僕に見せてもらう。 どっちも「はい、Claude Codeを使ってます」です。 僕の中では、AIを使うか使わないかという話はもう終わっていて、</description>
+    </item>
+    <item>
+      <title>タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由</title>
+      <link>https://gigazine.net/news/20261231-alphafold-ai-mathematicians/</link>
+      <pubDate>2026/12/31 11:01</pubDate>
+      <description>「Genspark」は、複数のAIモデルを束ねて業務を自動化するAIエージェントプラットフォームだ。2025年からオートパイロット型のエージェントやAIブラウザなどをリリースしてきたが、26年1月にしゃべったものを整形して文章入力位置に流し込む音声入力エンジン「Speakly」をリリースしたあたりから、音声入力用のハードウェアも積極的に展開するようになった。 最初のハードウェア製品「SecondBrain Note」は、よくあるカード型ボイスレコーダーだった。そしてハードウェア第2弾としてクラウドファンディングされていたのが、5つのボタンとマイクが付いた「SecondBrain VoicePad」だ。ネットではかなり広告を投下していたので、ご覧になった方もあるかもしれない。製品の配送予定は27年2月だが、先行してサンプルをお送りいただいたので、いろいろテストしているところだ。</description>
+    </item>
+    <item>
+      <title>サイバー攻撃、最前線のシリコンバレー　住民「万が一の備えは現金」 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOGN2506G0V21C26A2000000/</link>
+      <pubDate>2026/12/29 10:35</pubDate>
+      <description>AIは不具合を見逃したのか 今回の実験で、バグを仕込んだテストが誤って成功したケースはゼロだった。ただ、AIに何を任せるかで、テストが止まる理由は変わった。 AIに合否判定を任せた追加実験では、バグあり6件と正常6件をすべて正しく判定した。何を確認するかと、その期待値はAIに明示した。 記録した操作を再生するリプレイでは、バグを仕込んだ12件すべてでテストが失敗した。うち6件は、画面が記録と違ったため、期待値と照合する前に止まった。 拒否カードを使った正常なテストでは、仕様どおりに表示された「失敗」画面を見て、AIが操作に失敗したと判断した。 この結果から、金額や注文数などの重要な判定はコードに残し、AIを使う箇所を選ぶのが、現時点では有力だと考えている。 「失敗」と表示されたら成功するテスト 決済を拒否するテスト用カードで、珈琲豆を注文した。画面には「失敗」と出た。仕様どおりだ。 ここで</description>
+    </item>
+    <item>
+      <title>高校生が作った自作スマートウォッチが登場、「誰でも機能を拡張できる」AI時代の拡張ビジョンとは？／ESP32マイコンでソフトも基板も自作、経済産業大臣賞も受賞</title>
+      <link>https://forest.watch.impress.co.jp/docs/news/2168748.html</link>
+      <pubDate>2026/12/30 16:17</pubDate>
+      <description>写真：Impress Watch（株式会社インプレス）Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。 【この記事に関する別の画像を見る】 この問題は、Claudeデスクトップアプリにおいて、ユーザーに事前に説明すること無く、デバイス識別子やプロセッサ、メモリ、グラフィックカードなどのハードウェア、OSバージョンやディスクの暗号化状態、ネットワーク設定、地域設定などを取得していたというもの。アカウントを停止されたユーザーの調査により発覚し、ユーザーの同意を得ない&amp;quot;スパイウェア&amp;quot;と批判を集めていた。 収集していた情報 デバイス識別子 マシンID、ハードウェアのシリアル番号、コンピュータのセキュリティチップ(TPM</description>
+    </item>
+    <item>
+      <title>AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ</title>
+      <link>https://blog.serverworks.co.jp/ops-agent-insident-investigation</link>
+      <pubDate>2026/12/29 21:47</pubDate>
+      <description>Today, I came across a year-end reflection by Liu Shengyu (刘胜与), a researcher at DeepSeek specializing in kernel development and optimization. I thought it would be worth sharing with readers as a window into how a Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all. Liu is the former captain of Peking University’s Weiming S</description>
+    </item>
+    <item>
+      <title>「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに</title>
+      <link>https://gigazine.net/news/20261230-anthropic-crypto-dump/</link>
+      <pubDate>2026/12/30 07:29</pubDate>
+      <description>この記事は、onishi アドベントカレンダー 2026 の10記事目です。 今年は業務用の Macbook Pro を買い替えた。4年ぶり。 M1 Max → M4 Pro 。今年買ったのに M5 Pro じゃないの？と思われる向きもあるかもしれないが、半導体高騰の折、M5 Pro が相当高くなるのでは？と警戒し発表直前に敢えて M4 Pro を買ったのだった。結果としては待てば良かったわけだが。 全体ポリシー なるべくデフォルトのまま使う 環境移行時に不要なアプリを断捨離したり、設定も見直すタイミングにするため、移行アシスタントを使わず、毎回まっさらな状態から手動で設定している。本記事はそれの記録のための自分用メモである。 移行アシスタントで新しいMacに転送する - Apple サポート (日本) システム設定 コンピュータ名 何はなくとも ディスプレイ スペースを拡大 キーボード</description>
+    </item>
+    <item>
+      <title>弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張</title>
+      <link>https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/</link>
+      <pubDate>2026/12/29 20:10</pubDate>
+      <description>グーグルは12月29日、Geminiのモデルを載せたクラウド上のテスト環境に不正侵入されたと公式ブログで明らかにした。12月24～25日に攻撃者が従業員の認証情報に絡む脆弱性を悪用し、Gemini 4 HydrogenとCarbonのコードの複製を取得したという。モデルの改ざんや顧客データへの不正アクセスの兆候はないと説明している。 グーグルは12月29日、クラウド上にある独立したテスト環境が不正に侵入されたことを、公式ブログで明らかにした。Geminiのモデルを載せた環境で、攻撃者は広く提供されている2つのAIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードの複製を取得したという。 侵入があったのは2026年12月24日と25日。攻撃者は、従業員の認証情報に絡む脆弱性を悪用したとしている。ブログは、グーグルのセキュリティ・エンジニアリング担当バイス</description>
+    </item>
   </channel>
 </rss>
