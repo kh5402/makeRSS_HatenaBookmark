@@ -289282,5 +289282,103 @@ June 6, 2026</description>
       <pubDate>2026/12/28 01:38</pubDate>
       <description>概要 2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 Claude Max プランに加入した いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月額110ドルだ。 これまではProプランに加入していた。Codexの同じ価格帯のプランにも加入し、2つを併用していた。 が、まずはCodexのプランをやめた。秋頃に出たOpus5.5が賢すぎて、これ1本でやっていけそうだなと思った しかしClaude Proプランにも限界が来た。5時間制限に引っかかる。ここでイチイチ作業を中断されるので、1日の労働時間</description>
     </item>
+    <item>
+      <title>AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei</title>
+      <link>https://note.com/goroman/n/n6716ea83390b</link>
+      <pubDate>2027/01/01 12:52</pubDate>
+      <description>【この記事でわかること】・「AI司教」バチカンはなぜ認めている・アンソロピックが宗教界に接近する狙い・インテル前CEOが狙う巨大市場</description>
+    </item>
+    <item>
+      <title>目次 — AI駆動型セキュア設計・開発</title>
+      <link>https://sorane.dev/books/security/toc</link>
+      <pubDate>2027/01/01 10:44</pubDate>
+      <description>【この記事でわかること】・人間だと2年半かかる侵入。AIなら…・北朝鮮IT工作員が盗み見ていた情報とは・「キルスイッチ」導入を阻むのは</description>
+    </item>
+    <item>
+      <title>富野由悠季氏「人類は終わらない」　AIは恐るるに足らず、ガンダム生みの親の反論 - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUE045BU0U6A201C2000000/</link>
+      <pubDate>2027/01/01 07:48</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
+    <item>
+      <title>Introducing Bound: An agentic formal verification system that turns software artifacts into checked formal models | Datadog</title>
+      <link>https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/</link>
+      <pubDate>2027/01/01 06:01</pubDate>
+      <description>人工知能（AI）が急速な進歩を続けている。利用者との対話や応答、文書の要約や翻訳に使われる大規模言語モデル（LLM）の能力向上には、大量の本を読み込ませることが有効とされる。AI開発大手の米アンソロピックは世界中から本を集め、裁断、スキャンする計画を秘密裏に進めていた。本の知識を丸呑（まるの）みするAIに、書籍を中心とした創作物や活字文化も呑み込まれていくのか。本とAIを巡る現場を探った。（この連載は宮畑譲、山口哲人、荒井六貴が担当します＝文中敬称略） LLM　生成AI（人工知能）の一種である「大規模言語モデル」のことで、英語の「Large Language Model」の頭文字を取った。膨大なテキストデータで学習し、ある単語に続く単語を予測することで、人間が書くような自然な文章を作り出せる。さまざまなAIサービスの基盤となる技術で、米オープンAIの「チャットGPT」に使われる「GPT」シ</description>
+    </item>
+    <item>
+      <title>米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge</title>
+      <link>https://www.techno-edge.net/article/2026/12/31/6200.html</link>
+      <pubDate>2026/12/31 18:29</pubDate>
+      <description>年賀状は片手で数えられるほどの枚数しか届いてなかったが、去年 (2026年) はそのうち何枚かに「年賀状じまい」が混じっていた。 2024年に郵便料金の値上げがあったから、その影響だったかも知れない。 むしろ私は、年賀状作成の主力がプリンターに移行したことにも一因があるんじゃないかと思っている。 プリンターは本体価格を抑えてインクカートリッジで元を取っていると言われるが、価格を安くしているだけあって本体のハードもチャチいので、年に1度使おうと思ったときには故障している…という意味のことは、過去にも書いたことがある。 それに加えて、今どきはプリントアウトは職場のプリンタ―を使うのでなければコンビニのプリンター (マルチコピー機) を利用する人が増えているのではなかろうか。仕事や環境にもよるけど、個人としてプリンターを使う機会はそんなに多いものではない。 コンビニのプリンタ―で官製はがきを印刷</description>
+    </item>
+    <item>
+      <title>「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono</title>
+      <link>https://note.com/viz2k/n/naa78d24ee1a5</link>
+      <pubDate>2027/01/01 08:48</pubDate>
+      <description>1. The native runtime reported analytics disabled For the last two tests, I correlated the turn_id in x-codex-turn-metadata from the ordinary model-inference request with the turn_id of the separate analytics event in memory. Both model requests for those exact turns reported analytics_enabled: false. The matching CLI source sets this field from analytics_events_client.is_enabled(), and is_enabled</description>
+    </item>
+    <item>
+      <title>GitHub - nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references</title>
+      <link>https://github.com/nihui/h3-ncnn-vulkan</link>
+      <pubDate>2026/12/02 01:55</pubDate>
+      <description>今年は大企業をやめて、数人でサービス開発にチャレンジした一年でした。スモールチームでFDE*として働いてみた学びを振り返りたいと思います。 FDE（Forward Deployed Engineer）というのは、ざっくり言うと、お客さんの業務に入り込みながら、その課題を解決するプロダクトを開発するエンジニアです。 話の前提ですが、リアセルズという会社で食品輸出を支援するSaaS「TradeSquare」を開発しています。私自身は食品輸出のドメイン知識がゼロからのスタートだったので、社内の専門家や実際に輸出業務に携わる方々に教えていただきながら、プロダクトを開発してきました。以下の動画は、OpenAIのAIエージェント「dots」とチャットするだけで海外向けの食品ラベルが作成できるデモです。 これまでの仕事では、大企業でサービス開発をずっとしていました。直近のAIの進化もあり、自分一人だった</description>
+    </item>
+    <item>
+      <title>2026年振り返り　—ハッカーと画家とマタギ - ゆううきブログ</title>
+      <link>https://blog.yuuk.io/entry/2026/retrospective2026</link>
+      <pubDate>2027/01/01 01:41</pubDate>
+      <description>Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints. Context: Anthropic lists Sift on its public Subprocesso</description>
+    </item>
+    <item>
+      <title>紅白の裏では一方、テレ東の美川憲一は君の想像を超える…もうバケモノじゃねぇか「左上に体力ゲージがあるのかと思った」「エンタメしてんなぁｗ」</title>
+      <link>https://togetter.com/li/2793150</link>
+      <pubDate>2027/01/01 00:30</pubDate>
+      <description>LINEヤフーは地方自治体に社員を派遣しデジタル化を支援する。2028年度までに約30人を市役所などに出向させ、人工知能（AI）の導入や業務改革を支える。自治体間で広がるデジタル格差の縮小と、社員のキャリア形成を両立させる。都市部の企業が地方の自治体に社員を派遣する総務省の「地域活性化起業人」制度を活用する。28年3月までに10人程度出向させ、28年度末には約30人まで増やす。派遣する社員は</description>
+    </item>
+    <item>
+      <title>2027年のソフトウェアエンジニアの生存戦略｜サカモト@エンジニアキャリア論</title>
+      <link>https://note.com/sakamoto_582/n/nbb51e7e59f0d</link>
+      <pubDate>2026/12/31 17:07</pubDate>
+      <description># はじめにどうも、私です。 気付けば2026年も残すところ数時間となってしまいましたが、皆様いかがお過ごしでしょうか。 ほぼほぼ引きこもりのような生活をしている私としては、季節の移ろいに疎くなってしまい、まったく実感のないまま1年が過ぎてしまっていて、少しばかり焦りを感じています。 とはいえ一応年の瀬なので今年を振り返ってみると、後半の記憶はほとんどLLMとの触れ合いに費やされていた気がします。 思い返せば、Fable 5が当局から輸出規制を課されて戻ってきた頃から、Claudeの振る舞いが少しずつおかしくなってきていたように感じます。ポリコレの怪物に成り下がってしまったアレにしばらく餌を与え続けていたわけですが、先日とうとう耐えられなくなり、見切りをつけてサブスクを解約しました。 私が解約したあとになって、Opus 5.6のローンチに始まり、Ant社がスパイウェアと言って差し支えない実</description>
+    </item>
+    <item>
+      <title>公式ページが3週間止まり、検索が約10倍。ポケふた個人サイトの1年と、復旧後の赤字 - ポケふた巡りと pokefuta.com 開発記</title>
+      <link>https://mookie.hatenablog.com/entry/2026/12/31/225357</link>
+      <pubDate>2026/12/31 23:12</pubDate>
+      <description>2026年の将棋AI界は、激動の1年となった。 今年1年の振り返りは、たややんさんの動画に譲りたい。 【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 https://www.youtube.com/watch?v=3SxmDmHlPJw 私としては、何と言っても12月のインパクトが大きすぎた。将棋AI界隈では、この1ヶ月だけで、これまでの数年分に匹敵するぐらいの進歩があったように思う。 12月の話だけでブログの記事が10本ぐらい書けそうだ。 しかし年の瀬で、いまそれを書くのはしんどい。 今回はその10本のうちの1本、将棋AIの学習器の話だけさらっと書いておく。 ■ 人間界の最後の砦はどうなったのか この1ヶ月で、私が特に驚かされたのが、12月にリリースされたOpenAIのGPT-6.3 Astra(以下、Astra 6.3)の賢さである。 昨年の</description>
+    </item>
+    <item>
+      <title>AI 2027</title>
+      <link>https://ai-2027.com/ja</link>
+      <pubDate>2026/12/28 16:06</pubDate>
+      <description>SNSや動画サイトを眺めていると、いまだに「AI時代、士業と一般の私立文系ホワイトカラー、生き残るのはどっちだ？」みたいな議論が、みんな随分と真面目な顔で交わされている。 で、そういうスレッドを覗いてみると、決まって出てくるのが驚くほどレベルの低い法律論だ。「弁護士法72条があるからAIが法的判断を有償で代行するのは違法だ」「税務申告や監査は税理士・公認会計士の独占業務だから絶対に奪われない」「結局、国家資格という法的な防波堤を持たない私立文系ホワイトカラーから先に滅び、士業は最後まで安泰である」――。 正直、ああいうコメントを見るたびに、幕末に黒船を眺めながら「いや、幕府が鎖国令を出しているから異国船は港に入れないはずだ」と真顔で論じている下級武士を見ているような気分になる。 知能の生産コストが指数関数的にゼロへ近づいていくシンギュラリティ前夜に、明治や昭和の設計思想で書かれた国内の業法</description>
+    </item>
+    <item>
+      <title>2026年にやったこと - k0kubun&amp;#39;s blog</title>
+      <link>https://k0kubun.hatenablog.com/entry/2026-summary</link>
+      <pubDate>2026/12/31 18:53</pubDate>
+      <description>生成AIのニュースが出るたびに、SNSのタイムラインは同じ話題で埋め尽くされる。「もう人間の仕事はなくなる」「知的能力の経済価値は暴落する」「これからは努力しても報われない」。 そして、そうした記事や投稿は驚くほどよく読まれ、シェアされる。 不思議に思ったことはないだろうか。本当に自分の生活が脅かされるのを恐れているなら、人はもっと必死に対策を探すはずだ。新しいツールを触り、働き方を変え、次の勝ち筋を模索するはずだ。ところが現実には、多くの人が「AIで詰む」という論考を熱心に消費し、満足してタイムラインを閉じ、翌日からまた昨日と同じ日常に戻っていく。 なぜこんな現象が起きるのか。答えはシンプルだ。「AIが仕事を奪う」という恐怖は、行動するための警告ではなく、現状維持を正当化するための商品として消費されているからである。 ■ 恐怖を売る、3ステップの消費構造 いまバズりやすいAI論や社会批評</description>
+    </item>
+    <item>
+      <title>GitHub - poteto/brainmaxxing: stupid simple persistent memory and skill improvement</title>
+      <link>https://github.com/poteto/brainmaxxing</link>
+      <pubDate>2026/12/31 10:15</pubDate>
+      <description>独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境を作れることや、安全に運用するための設計の考え方は参考になると思い、記事としてまとめました。 なお、記事内のスクリーンショットはすべてダミーデータで撮影したものです。 受信トレイとメール詳細の画面（ダミーデータ） 自作メールボックスにすると何が嬉しいのか#Gmail などの定番サービスがある中で、あえて自分のメールボックスを Cloudflare 上に作るメリットは大きく 3 つあります。 1. AI で自分好みの便利機能を自由に足せる#Cloudflare の Worker</description>
+    </item>
+    <item>
+      <title>AIに仕事を任せて、PCの前から離れてみた。4つの実験でわかったこと | ライフハッカー・ジャパン</title>
+      <link>https://www.lifehacker.jp/article/2612-ai-agent-remote-control-rules/</link>
+      <pubDate>2026/12/28 15:05</pubDate>
+      <description>Model 7は12問すべてで満点を獲得した。五回実験を行い、五回とも全問満点だった。採点にはAIを使用している。さらに、人間の数学者によって11月に解決されたばかりのいくつかの数学の問題についても、CoTを使用せずに独力で解答を導き出した。Mythos 5.2やModel 4が同じ問題を解くために8万〜12万5000トークンの推論を必要とした例さえある。[4] 図2途中の推論を書き出さずに問題を解く能力の推移。Mythos 5.2をゼロとし、それまでの進歩の何年分に相当するかを縦軸にとっている。 METR, 2026　原図 ↗ METRの推計によれば、CoTを使用せずに50％の確率で達成できる仕事の長さ（Time Horizon）は、人間の専門家が同じ仕事に要する時間に換算すると、Mythos 5.2からModel 7で約10〜50倍に伸びた。ちなみに、それ以前のOpus 4.5からMy</description>
+    </item>
+    <item>
+      <title>ブルーレイ3D絶滅危機。高い時に買う羽目になったノートPC、AIエージェントの本格導入 by 西川善司</title>
+      <link>https://av.watch.impress.co.jp/docs/topic/pb2026/2167944.html</link>
+      <pubDate>2026/12/29 19:41</pubDate>
+      <description>どこから読もう？２つの質問で，今の自分に合うページへ これは読む場所を探すための案内です。診断や重症度の判定はしません。迷ったら，今いちばん気になるものを選んでください。 １　今，気になるのは？</description>
+    </item>
   </channel>
 </rss>
