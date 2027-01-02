@@ -289579,5 +289579,97 @@ June 6, 2026</description>
       <pubDate>2026/12/30 08:14</pubDate>
       <description>2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。 Open Notebook https://www.open-notebook.ai/ GitHub - lfnovo/open-notebook https://github.com/lfnovo/open-notebook ・目次 ◆Open Notebookでできること ◆対応AIモデルと運用上の注意点 ◆Open No</description>
     </item>
+    <item>
+      <title>Cloudflare Email RoutingとWorkers AIを使って問合せを自動triageしてissueに起票する - プププなテクブ</title>
+      <link>https://blog.inorinrinrin.com/entry/5abbf9d4-2717-a784-6c6e-2613f5ce6e10</link>
+      <pubDate>2027/01/02 18:01</pubDate>
+      <description>You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert</description>
+    </item>
+    <item>
+      <title>2027年のAI活用は、細かい指示ではなく、依頼の抽象化で認知コストを減らすことにある｜遠藤巧巳 - JapanMarketing合同会社 AIネイティブな会社の作り方</title>
+      <link>https://note.com/japanmarketing/n/n4a3963338e44</link>
+      <pubDate>2027/01/02 05:18</pubDate>
+      <description>AIボイスレコーダー「Plaud」シリーズのPlaudが、クラウドへの不正アクセスを公表しました。一部ユーザーの録音、文字起こし、AI要約に第三者がアクセスする被害が発生しています。 対象者には12月31日からメールで順次通知しています。規模等は明らかにしていません。 会話の録音と文字起こし、要約に第三者がアクセスPlaudは、カード型や小さなウェアラブル型の端末で会議や通話を録音し、クラウド上のAIで文字起こしや要約をするAIボイスレコーダー製品。全世界の累計ユーザー数は2026年9月末時点で300万人を超えています。 不正アクセスがあったのは、Plaudがデータの保存に使うAWSのクラウドストレージの一部。12月15日に不正な活動の可能性を検知し、アクセスを遮断して捜査機関に通報しました。 Plaudによると、影響を受けたファイルを特定したのは12月31日。録音、文字起こし、AI要約の</description>
+    </item>
+    <item>
+      <title>ChatGPTの「Codex」、学習利用を無効にしても端末内のコードを送信　研究者が報告</title>
+      <link>https://japan.cnet.com/article/35257206/</link>
+      <pubDate>2027/01/02 08:02</pubDate>
+      <description>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We&amp;#39;re</description>
+    </item>
+    <item>
+      <title>DOS・Windows 95/98エミュレーター「Rust-DOS」公開｜Android・Linux携帯ゲーム機にも対応</title>
+      <link>https://tonchikiroku.com/rust-dos/</link>
+      <pubDate>2027/01/01 22:33</pubDate>
+      <description>時間が過ぎるのも早いもので、気がついたら2027年である。未来に対して楽観的情熱に満ちている業界分析ニュースレターとして、今回もオワコン総括を書いていきたい（2023年バージョン・2024年バージョン・2025年バージョン）。 2026年末OpenAIをオワコン呼ばわりした際、「2025年はオワコン化したものが多すぎてなかなか選ぶのに苦労した」と書いたが、2026年は2025年の変化が緩慢に思えるほどのスピードでオワコン化に拍車がかかった。数学のオワコン化に線形代数・測度論コンプレックスに長年苛まれてきた理系専門職たちが歓喜する一方で、9月ごろからサイバーセキュリティが目に見えて苛烈になり、メジャーなウェブサービスは一通り攻撃された。SaaSに労働基準法的何かを持ち込んで（今のところ）耐え切ったマネーフォワード、北島三郎的何かを謝罪会見で怪演、「命の砂時計」が流行語審査員特別賞候補となった</description>
+    </item>
+    <item>
+      <title>AI参謀7割、安保危機に「忖度」で強硬策　12万回シミュレーション・国産2種の反応は - 日本経済新聞</title>
+      <link>https://www.nikkei.com/article/DGXZQOUA036P10T01C26A2000000/</link>
+      <pubDate>2027/01/02 05:48</pubDate>
+      <description>私はボイスレコーダーを、基本的に常時録音で使っています。録音の必要の生じるたびにスイッチを入れるのではなく、録音を避けるべき場面以外でほぼ回しっぱなしです。 これを既製品のAIレコーダーでやると、かなり高いです。だからDIYしています。使っているのは小さな録音機とMac(Windowsでも可です。)だけです。Macにさせば、音声ファイルのコピー、文字起こし、まとめまでが自動で終わります。 というか、正しくは因果が逆ですね。数千円のレコーダーでできると分かったので常時録音体制になりました。 常時録音だと、無制限プランがいるし、他にも不安がある #既製品が高くつくのは、2〜3万円の本体に加えて、文字起こしの時間に応じたサブスクがかかるからです。常時録音は、この時間をあっという間に使い切ります。 Plaud Noteを例にします。文字起こしの枠は無料で月300分、Proで月1,200分です。1日</description>
+    </item>
+    <item>
+      <title>アンソロピック、チャット題名などを不正検知業者に「意図せず送信」──Claudeめぐる騒動が拡大 | Forbes JAPAN 公式サイト（フォーブス ジャパン）</title>
+      <link>https://forbesjapan.com/articles/detail/110281</link>
+      <pubDate>2027/01/01 22:58</pubDate>
+      <description>FastAPI 0.169.0で公式サポートされたMCPサーバー機能を使って、既存APIをそのままAIエージェントから活用できるようにしてみました。数行のコード追加でMCP対応が実現します。 コンサルティング部のモダンアプリチームの吉井です。 2026年12月27日にリリースされた FastAPI 0.169.0 で、公式に MCP サーバーがサポートされました！ 今回は、既にあるAPIをMCP サーバーとしても使えるようにしつつ、Amazon Bedrock AgentCoreからMCPを呼び出してみます。 FastAPI の MCP サーバーサポート 今回のアップデートで FastAPI 自体に MCP サーバーの機能が加わり、既存のソースコードに数行足すだけで MCP サーバーを追加できるようになりました。 例えば FastAPI で作られた社内向けアプリ等では、FastAPI 側に</description>
+    </item>
+    <item>
+      <title>Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信</title>
+      <link>https://japan.cnet.com/article/35257203/</link>
+      <pubDate>2027/01/02 07:19</pubDate>
+      <description>まえがき最初に断っておくがこの「まえがき」と最後の「あとがき」は100%僕自身が書いている。「僕自身」というのは生身の人間である清水亮(shi3z)のことである。最近、「軍都を歩く」がベストセラーになってしまった別の同姓同名の人と区別をするためにわざわざ(shi3z)とつけなくてはならなくなってしまった。 それにしても、一週間でAIだらけの会社を作ることになるとは、まったく想像していなかった。 最初のキッカケは、「GMailがMuseから使えなくなるらしい」というものだった。 「それは困るなあ」と率直に思った。 そこでまずはCloudflareでメールサーバーだけを立てることにした。 メールサーバーを立てたあと、「こういう機能が欲しい」と提案していると、メールサーバーを作る機能とは全く無関係なもう少し重いサブタスクが発生した。たとえば「Googleスプレッドシートと同じものをつくれ」とか「</description>
+    </item>
+    <item>
+      <title>Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される　</title>
+      <link>https://internet.watch.impress.co.jp/docs/news/2168816.html</link>
+      <pubDate>2027/01/01 06:51</pubDate>
+      <description>Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。 9Router https://9router.com/ GitHub - decolua/9router: Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, R</description>
+    </item>
+    <item>
+      <title>Steamではここ最近「1日平均160本」も新作ゲームが出ていた。過半数がAI使用を開示、激変の3か月 - AUTOMATON</title>
+      <link>https://automaton-media.com/articles/newsjp/20270101-488077/</link>
+      <pubDate>2027/01/01 17:18</pubDate>
+      <description>2027.01.01 宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 カテゴリ：研究関連の現状報告 そもそも理論の形式化にこれほど時間が掛かるのは何故か？ 昨年1月1日に公開したブログ記事（および新年のご挨拶）でもご報告した通り、一昨年（2025年）の後半以降、私は定理証明支援系ソフトLeanによる宇宙際タイヒミューラー理論の形式化関連の活動に本腰を入れて取り組むことになりました。昨年も一年を通して、専門の技術者の方々と協力しながら、形式化に向けた様々な作業を継続してまいりましたが、その取り組みの過程で、近年＝特に昨年、急速な発展を遂げているAIの活用を巡って、実に興味深く、また色々と考えさせられる数々の経験をしましたので、今回の記事ではそれらの経験や考察について詳しくご報告したいと思います。 まず、このような話題を取り上げると、多くの方の頭に真っ先に浮かぶ素朴な疑問があるか</description>
+    </item>
+    <item>
+      <title>2027年 kubellの技術戦略：ソフトウェアではなくSoftware Factoryを作る - kubell Creator&amp;#39;s Note</title>
+      <link>https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy</link>
+      <pubDate>2027/01/01 15:00</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+          </description>
+    </item>
+    <item>
+      <title>「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好</title>
+      <link>https://gigazine.net/news/20270101-grok-5-beta/</link>
+      <pubDate>2026/12/31 16:56</pubDate>
+      <description>AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。 BloodはAI駆動開発の人間の目視と待ち時間を消します ・勝手なI/O呼び出し禁止 ・モック地獄消滅 ・AIの自作自演テストを内蔵PBTが瞬時に潰す ・変更検証0.2秒、40秒でAIが200回試せる 従来のAI駆動開発の問題点については、以下の記事で語っています。合わせてご覧ください 突如現れたBloodという綺羅星 BloodはOpenCodeを開発しているチームがゼロから作ったプログラミング言語 Bloodの話になると、型付きエフェクト、篩型（ふるいがた）、</description>
+    </item>
+    <item>
+      <title>株式会社Stackの2026年開発体制の振り返り｜sonatard</title>
+      <link>https://sizu.me/sonatard/posts/w8wxxzo2cmm3</link>
+      <pubDate>2027/01/01 09:10</pubDate>
+      <description>【この記事でわかること】・「AI司教」バチカンはなぜ認めている・アンソロピックが宗教界に接近する狙い・インテル前CEOが狙う巨大市場</description>
+    </item>
+    <item>
+      <title>第941回 生成AIの力を借りてらくらくUbuntuアップグレード | gihyo.jp</title>
+      <link>https://gihyo.jp/admin/serial/01/ubuntu-recipe/0941</link>
+      <pubDate>2026/12/29 13:02</pubDate>
+      <description>the-most-natural-japanese-writing-skill.md name the-most-natural-japanese-writing-skill description 自然な日本語の文章を書く。 the-most-natural-japanese-writing-skill ユーザーに、ユーザー自身が文章を書くように指示してください。</description>
+    </item>
+    <item>
+      <title>【魚拓】「告白」｜オピニオン｜BioMedサーカス.com</title>
+      <link>https://megalodon.jp/2026-1231-1735-30/https://biomedcircus.com:443/research_02_93.html</link>
+      <pubDate>2026/12/31 20:43</pubDate>
+      <description>はじめまして。typeret開発者のかじひろです。 今年2026年の夏頃からIMEの開発にちまちまと取り組んできたのですが、最近の空前の自作IMEブームに影響を受けて、「こうしちゃいられねえ！」と、ようやくリリースにこぎ着けました。本記事では、typeretの機能と性能の紹介、技術的な解説、今後の展望についてお話しします。 typeretは、従来のIMEとは設計思想が大きく異なる「サーバーサイドLLM変換」を利用したIMEです。基本的に、変換に関わる判断はすべてサーバーで動作するLLMによってなされ、従来のIMEが担っていた文節の判断、変換候補のランク付け、候補選択UIなどの機能は一部を除いてほぼ実装していません。 単にアルファベットの羅列をサーバーのLLMに送りつけ、LLMが適切な変換結果を生成し、typeretはその内容で確定するだけのアプリです。ですから、一つの完成した一文をまとめて</description>
+    </item>
+    <item>
+      <title>Asteria日本語入力 公式｜ローカルAI・LLM搭載の高精度Windows IME</title>
+      <link>https://asteria.stemstudio.dev/</link>
+      <pubDate>2026/12/28 08:07</pubDate>
+      <description>Stupid simple persistent memory for Claude Code. A markdown vault that your agent reads at session start and writes to when it learns something. It&amp;#39;s also an Obsidian vault, so you can browse your agent&amp;#39;s memory yourself. Comes with 16 engineering principles as starter content and six skills. Four form a learning loop: reflect after sessions, ruminate over past conversations, meditate to audit and</description>
+    </item>
   </channel>
 </rss>
