@@ -289558,5 +289558,26 @@ June 6, 2026</description>
       <pubDate>2027/01/01 03:01</pubDate>
       <description>はじめにお久しぶりです。米国西海岸時間でも今年はそろそろ終わりですが、2026年は技術史（あるいは人類史？）に残る年だと思ったので、主に自分のための記録として少し書いてみます。 ここでは在米邦人の生活関連の話題を中心に書いてきましたが、今回は私の本業のソフトウェア開発の話です。私は学生時代から四半世紀以上にわたって、研究者、特に生物学者が使うソフトウェアを作ってきました。その中でも、私が専門としてきたのは、研究者が遺伝子やタンパク質といった生体内の分子に関する各種データを統合して人間が理解できる形に描画し、それを使って分析して理解を深めるためのソフトウェア、つまりコンピュータベースのデータ可視化と呼ばれる分野です。その立場から見て今年が大きな転換点だと思ったのは、AIの性能が一線を越え、プログラミング経験がほぼゼロの人でも、ある程度の規模のソフトウェアを作れるようになったからです。以前から</description>
     </item>
+    <item>
+      <title>開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境</title>
+      <link>https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace</link>
+      <pubDate>2027/01/01 16:17</pubDate>
+      <description>2026年5月、東京大学野球部が東京六大学野球で2017年秋以来9年ぶりの「勝ち点」を挙げた。春季リーグ戦では1997年以来、29年ぶりのことだった。 東大野球部は、全国の強豪校出身者が集まる他の5大学と異なりスポーツ推薦制度がない。過去には引き分けを挟んで5年にわたって94連敗を喫しただけでなく、1998年春から30年近く六大学野球の最下位であり続けている。 そんなチームをグラウンドの外から支えるのが、学生アナリストの組織だ。AIを駆使しながら相手打者の傾向や投手の球質などを分析し、守備位置を含めた戦略面の提案などを行っている。 チーフアナリストは「野球」も「プログラミング」も未経験 東大野球部では2020年12月にアナリスト組織を創設した。当初は少人数の学生が、それぞれの得意分野を生かして分析に取り組む形だった。チームの勝ち負けを大きく左右しかねない重要な役割を担う組織だが、意外にもプ</description>
+    </item>
+    <item>
+      <title>たった一週間でAIだらけ50体の会社ができるまで｜shi3z</title>
+      <link>https://note.com/shi3zblog/n/n62d2d5989d0c</link>
+      <pubDate>2027/01/02 07:31</pubDate>
+      <description>&lt;/p&gt;
+          &lt;p class="entrylist-contents-thumb"&gt;
+               &lt;span style="background-image:url('https://cdn-ak-scissors.b.st-hatena.com/image/square/6b26e57d4125ac750c92d0a4f5250e0454696df4/backend=imagemagick;height=288;version=1;width=512/https%3A%2F%2Finternet.watch.impress.co.jp%2Fimg%2Fiw%2Flist%2F2168%2F816%2F01.png');" data-gtm-click-label="entry-info-thumbnail"&gt;&lt;/span&gt;
+          </description>
+    </item>
+    <item>
+      <title>AI時代のSREとして製造業や安全工学がガチできてるんじゃないかって話 - Qiita</title>
+      <link>https://qiita.com/hayama17/items/2805ab12db75f8f9db70</link>
+      <pubDate>2026/12/30 08:14</pubDate>
+      <description>2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。 Open Notebook https://www.open-notebook.ai/ GitHub - lfnovo/open-notebook https://github.com/lfnovo/open-notebook ・目次 ◆Open Notebookでできること ◆対応AIモデルと運用上の注意点 ◆Open No</description>
+    </item>
   </channel>
 </rss>
